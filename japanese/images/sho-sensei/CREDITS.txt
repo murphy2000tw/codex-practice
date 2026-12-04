@@ -1,6 +1,6 @@
 勝老師單字圖像素材
 
-卡片圖為 384 × 240 的 WebP 教學插圖，均由本站本機提供。
+卡片圖為 384 × 240 的 WebP 或 SVG 教學插圖，均由本站本機提供。
 圖示經過縮放並與自行繪製的背景、圖形及情境組合。日曆與
 數字圖由本站繪製。
 
@@ -20,3 +20,5 @@ https://creativecommons.org/licenses/by/4.0/
 與設計權利屬 Sanrio。角色資料 https://www.sanrio.co.jp/characters/kuromi/
 
 插圖文字使用 DejaVu Sans 與 Noto Sans CJK JP 字型繪製。
+
+未標上課日期的國家、文具與教室補充教材共 15 幅 SVG，均由本站繪製。

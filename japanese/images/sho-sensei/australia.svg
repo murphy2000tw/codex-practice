@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="240" viewBox="0 0 384 240">
+<rect x="0" y="0" width="384" height="240" rx="0" fill="#f3f1e8"/>
+<svg x="48.0" y="48.0" width="288" height="144" viewBox="0 0 240 120" preserveAspectRatio="none">
+<rect x="0" y="0" width="240" height="120" rx="0" fill="#08296b"/>
+<svg width="120" height="60" viewBox="0 0 120 60">
+<path d="M0 0l120 60M120 0L0 60" fill="none" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0l48 24h9L9 0zM120 60L72 36h-9l48 24zM120 0L72 24h9l39-20zM0 60l48-24h-9L0 56z" fill="#ce293c" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 0v60M0 30h120" fill="none" stroke="white" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 0v60M0 30h120" fill="none" stroke="#ce293c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<path d="M60.00,72.00 63.36,83.03 74.07,78.78 67.55,88.28 77.55,94.01 66.05,94.83 67.81,106.22 60.00,97.74 52.19,106.22 53.95,94.83 42.45,94.01 52.45,88.28 45.93,78.78 56.64,83.03Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180.00,11.00 181.68,16.51 187.04,14.39 183.77,19.14 188.77,22.00 183.03,22.41 183.90,28.11 180.00,23.87 176.10,28.11 176.97,22.41 171.23,22.00 176.23,19.14 172.96,14.39 178.32,16.51Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150.00,44.00 151.68,49.51 157.04,47.39 153.77,52.14 158.77,55.00 153.03,55.41 153.90,61.11 150.00,56.87 146.10,61.11 146.97,55.41 141.23,55.00 146.23,52.14 142.96,47.39 148.32,49.51Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M207.00,36.00 208.68,41.51 214.04,39.39 210.77,44.14 215.77,47.00 210.03,47.41 210.90,53.11 207.00,48.87 203.10,53.11 203.97,47.41 198.23,47.00 203.23,44.14 199.96,39.39 205.32,41.51Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180.00,91.00 181.68,96.51 187.04,94.39 183.77,99.14 188.77,102.00 183.03,102.41 183.90,108.11 180.00,103.87 176.10,108.11 176.97,102.41 171.23,102.00 176.23,99.14 172.96,94.39 178.32,96.51Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M193.00,63.00 194.26,66.26 197.76,66.45 195.04,68.66 195.94,72.05 193.00,70.15 190.06,72.05 190.96,68.66 188.24,66.45 191.74,66.26Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</svg>
