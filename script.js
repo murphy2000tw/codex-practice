@@ -3505,7 +3505,7 @@ function playShoSenseiVocabularyWord(word, status) {
 
 function getShoSenseiVocabulary() {
   if (!shoSenseiVocabularyRequest) {
-    shoSenseiVocabularyRequest = fetch("./shoSenseiVocabulary.json?v=6").then((response) => {
+    shoSenseiVocabularyRequest = fetch("./shoSenseiVocabulary.json?v=7").then((response) => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();
     }).catch((error) => {

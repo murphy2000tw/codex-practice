@@ -7,7 +7,11 @@ const { chromium, devices } = require('playwright');
 
 const root = path.resolve(__dirname, '..');
 const words = require('../japanese/shoSenseiVocabulary.json');
-const pictureQuestionCount = 130;
+const supplementIds = [
+  'russia', 'indonesia', 'australia', 'brazil', 'bag', 'textbook', 'electronic-dictionary', 'pencil-case',
+  'notebook', 'curtains', 'trash-bin', 'blackboard', 'door', 'corridor', 'locker',
+];
+const pictureQuestionCount = 145;
 const roundSize = 20;
 const pictureStorageKey = 'japanese-sho-sensei-picture-quiz-v1';
 const wordsByQuizImage = Object.fromEntries(words.map(word => [word.pictureQuizImagePath || word.imagePath, word]));
@@ -21,7 +25,7 @@ const server = http.createServer((request, response) => {
     if (error) return response.writeHead(404).end();
     const type = {
       '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css',
-      '.json': 'application/json', '.webp': 'image/webp',
+      '.json': 'application/json', '.webp': 'image/webp', '.svg': 'image/svg+xml',
     }[path.extname(target)];
     response.writeHead(200, { 'Content-Type': type || 'application/octet-stream' }).end(data);
   });
@@ -101,11 +105,14 @@ async function checkLessonFilters(view) {
   assert.ok(await usage.isEnabled() && await lesson.isEnabled());
   await lesson.selectOption('all');
   assert.deepEqual(await ids(), ['honorific-san', 'nationality-suffix', 'age-suffix']);
+  await usage.selectOption('名詞');
+  const nouns = await ids();
+  assert.ok(supplementIds.every(id => nouns.includes(id) && !latest.includes(id)));
   await usage.selectOption('會話短句');
   assert.ok((await ids()).includes('welcome-home'));
   await usage.selectOption('all');
   assert.equal(new Set(await ids()).size, words.length);
-  assert.equal(await status.textContent(), '共 295 張卡片');
+  assert.equal(await status.textContent(), '共 310 張卡片');
 }
 
 async function checkMultipleLessonDates(browser, url) {
@@ -113,7 +120,7 @@ async function checkMultipleLessonDates(browser, url) {
   try {
     await page.clock.setFixedTime(new Date('2026-12-19T12:00:00+08:00'));
     const name = words.find(word => word.id === 'name');
-    await page.route('**/shoSenseiVocabulary.json?v=6', route => route.fulfill({ json: [
+    await page.route('**/shoSenseiVocabulary.json?v=7', route => route.fulfill({ json: [
       { ...name, lessonDates: ['2026-11-07', '2026-11-28'] },
       { ...words.find(word => word.id === 'wash'), lessonDates: ['2026-11-14'] },
     ] }));
@@ -183,7 +190,7 @@ async function checkPictureQuizQuestions(page) {
     };
   }, words);
   assert.deepEqual(bankIds, eligibleWords.map(word => word.id).sort());
-  assert.deepEqual(baselineIds, bankIds);
+  assert.deepEqual(baselineIds, bankIds.filter(id => !supplementIds.includes(id)));
   assert.deepEqual(labels, { rain: '雨（あめ）', candy: '飴（あめ）', persimmon: '柿（かき）', oyster: '牡蠣（かき）', 'number-10': 'じゅう' });
   assert.deepEqual(fallback.map(options => options.sort()), [['cat', 'dog', 'rain']]);
   assert.equal(skipped, 0);
@@ -524,14 +531,14 @@ async function checkPictureQuizRotation(browser, url) {
 async function checkPictureQuizBankUpdates(browser, url) {
   const page = await browser.newPage();
   try {
-    const additions = words.filter(word => word.pictureQuizEligible && word.category === '動物與昆蟲').slice(0, 6)
-      .map(word => ({ ...word, id: `new-${word.id}`, pictureQuizImagePath: `${word.imagePath}?new` }));
+    const baseline = words.filter(word => !supplementIds.includes(word.id));
+    const additions = words.filter(word => supplementIds.includes(word.id)).slice(0, 6);
     const addedIds = additions.map(word => word.id);
-    const bank = { ...wordsByQuizImage, ...Object.fromEntries(additions.map(word => [word.pictureQuizImagePath, word])) };
+    const priorResults = [{ id: 'old-round', completedAt: '2026-11-28T12:00:00Z', correct: 16, total: 20, accuracy: 80 }];
     let availableAdditions = [];
     let includeApple = true;
     await page.route('**/shoSenseiVocabulary.json*', route => route.fulfill({
-      json: [...words.map(word => word.id === 'apple' && !includeApple ? { ...word, pictureQuizEligible: false } : word),
+      json: [...baseline.map(word => word.id === 'apple' && !includeApple ? { ...word, pictureQuizEligible: false } : word),
         ...availableAdditions],
     }));
     await page.goto(url);
@@ -539,7 +546,7 @@ async function checkPictureQuizBankUpdates(browser, url) {
     const answers = page.locator('[data-picture-quiz-options] .quiz-option');
     await answers.last().waitFor();
     assert.deepEqual((await getPictureProgress(page)).priorityIds, []);
-    await setPictureProgress(page, { practicedIds: ['apple', 'rain'] });
+    await setPictureProgress(page, { practicedIds: ['apple', 'rain'], results: priorResults });
     availableAdditions = additions;
     includeApple = false;
     await page.reload();
@@ -550,7 +557,7 @@ async function checkPictureQuizBankUpdates(browser, url) {
     assert.deepEqual(initial.priorityIds, addedIds);
     assert.ok(!initial.cycleOrder.includes('apple'));
 
-    const [answered] = await solvePictureRound(page, { bank, limit: 1 });
+    const [answered] = await solvePictureRound(page, { limit: 1 });
     assert.ok(addedIds.includes(answered.id));
     const removed = addedIds.find(id => id !== answered.id);
     const pending = addedIds.filter(id => id !== answered.id && id !== removed);
@@ -561,7 +568,7 @@ async function checkPictureQuizBankUpdates(browser, url) {
     const afterRemoval = await getPictureProgress(page);
     assert.deepEqual(afterRemoval.practicedIds, ['rain', answered.id]);
     assert.deepEqual(afterRemoval.priorityIds, pending);
-    assert.deepEqual(afterRemoval.results, []);
+    assert.deepEqual(afterRemoval.results, priorResults);
 
     availableAdditions = additions;
     includeApple = true;
@@ -569,11 +576,11 @@ async function checkPictureQuizBankUpdates(browser, url) {
     await openPictureQuiz(page);
     await answers.last().waitFor();
     assert.deepEqual((await getPictureProgress(page)).priorityIds, pending);
-    const firstFive = (await solvePictureRound(page, { bank, limit: 5 })).map(({ id }) => id);
+    const firstFive = (await solvePictureRound(page, { limit: 5 })).map(({ id }) => id);
     assert.deepEqual(firstFive.slice(0, 4).sort(), pending.sort());
     assert.ok(!addedIds.includes(firstFive[4]));
     assert.deepEqual((await getPictureProgress(page)).priorityIds, []);
-    assert.deepEqual((await getPictureProgress(page)).results, []);
+    assert.deepEqual((await getPictureProgress(page)).results, priorResults);
     console.log('PASS additions get up to four priority slots, retain priority until answered, and remove stale progress by ID');
   } finally {
     await page.close();
@@ -659,7 +666,7 @@ async function checkSmallPictureQuizBank(browser, url) {
       ...(fs.existsSync('/usr/bin/chromium') ? { executablePath: '/usr/bin/chromium' } : {}),
     });
     const url = `http://127.0.0.1:${server.address().port}/project/japanese/`;
-    assert.equal(words.length, 295);
+    assert.equal(words.length, 310);
     assert.equal(new Set(words.map(word => word.imagePath)).size, words.length);
     assert.ok(words.every(word => word.imagePath && typeof word.pictureQuizEligible === 'boolean'));
 
@@ -760,6 +767,7 @@ async function checkSmallPictureQuizBank(browser, url) {
       assert.equal(await card('persimmon').getByRole('status').textContent(), '');
 
       const batchReadings = {
+        ...Object.fromEntries(words.filter(word => supplementIds.includes(word.id)).map(word => [word.id, word.kana])),
         japan: 'にほん', taipei: 'たいぺい', taichung: 'たいちゅう', tainan: 'たいなん',
         hsinchu: 'しんちく', kaohsiung: 'たかお',
         'month-4': 'しがつ', 'month-7': 'しちがつ', 'month-9': 'くがつ',

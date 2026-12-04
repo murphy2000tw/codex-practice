@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="240" viewBox="0 0 384 240">
+<rect x="0" y="0" width="384" height="240" rx="0" fill="#f3f1e8"/>
+<rect x="108" y="28" width="170" height="185" rx="8" fill="#45898a"/>
+<rect x="116" y="29" width="156" height="177" rx="4" fill="#fff9e8"/>
+<path d="M129 59h130" fill="none" stroke="#a3bcc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 76h130" fill="none" stroke="#a3bcc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 93h130" fill="none" stroke="#a3bcc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 110h130" fill="none" stroke="#a3bcc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 127h130" fill="none" stroke="#a3bcc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 144h130" fill="none" stroke="#a3bcc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 161h130" fill="none" stroke="#a3bcc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 178h130" fill="none" stroke="#a3bcc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M129 195h130" fill="none" stroke="#a3bcc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M146 40v158" fill="none" stroke="#d98786" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119 57c-23 2-23-16 0-14" fill="none" stroke="#293f50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119 80c-23 2-23-16 0-14" fill="none" stroke="#293f50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119 103c-23 2-23-16 0-14" fill="none" stroke="#293f50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119 126c-23 2-23-16 0-14" fill="none" stroke="#293f50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119 149c-23 2-23-16 0-14" fill="none" stroke="#293f50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119 172c-23 2-23-16 0-14" fill="none" stroke="#293f50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119 195c-23 2-23-16 0-14" fill="none" stroke="#293f50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="240" viewBox="0 0 384 240">
+<rect x="0" y="0" width="384" height="240" rx="0" fill="#f3f1e8"/>
+<svg x="80.0" y="41.5" width="224" height="157" viewBox="0 0 240 120" preserveAspectRatio="none">
+<rect x="0" y="0" width="240" height="120" rx="0" fill="#168347"/>
+<path d="M20 60l100-52 100 52-100 52z" fill="#ffda36" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="60" r="34" fill="#163c85"/>
+<clipPath id="disc">
+<circle cx="120" cy="60" r="34" fill="white"/>
+</clipPath>
+<g clip-path="url(#disc)">
+<path d="M80 47q38-4 80 28" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M101.00,57.00 101.51,58.30 102.90,58.38 101.82,59.27 102.18,60.62 101.00,59.86 99.82,60.62 100.18,59.27 99.10,58.38 100.49,58.30Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110.00,67.00 110.51,68.30 111.90,68.38 110.82,69.27 111.18,70.62 110.00,69.86 108.82,70.62 109.18,69.27 108.10,68.38 109.49,68.30Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M121.00,70.00 121.51,71.30 122.90,71.38 121.82,72.27 122.18,73.62 121.00,72.86 119.82,73.62 120.18,72.27 119.10,71.38 120.49,71.30Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M132.00,75.00 132.51,76.30 133.90,76.38 132.82,77.27 133.18,78.62 132.00,77.86 130.82,78.62 131.18,77.27 130.10,76.38 131.49,76.30Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M139.00,68.00 139.51,69.30 140.90,69.38 139.82,70.27 140.18,71.62 139.00,70.86 137.82,71.62 138.18,70.27 137.10,69.38 138.49,69.30Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M117.00,78.00 117.51,79.30 118.90,79.38 117.82,80.27 118.18,81.62 117.00,80.86 115.82,81.62 116.18,80.27 115.10,79.38 116.49,79.30Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130.00,52.00 130.51,53.30 131.90,53.38 130.82,54.27 131.18,55.62 130.00,54.86 128.82,55.62 129.18,54.27 128.10,53.38 129.49,53.30Z" fill="white" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</svg>
