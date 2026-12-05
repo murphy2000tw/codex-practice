@@ -52,6 +52,11 @@ function requireNotIn(source, snippet, label) {
 
 function requireEntries(container, expectedEntries, label) {
   const entries = [...container.matchAll(/data-japanese-entry="([^"]+)"/g)].map((match) => match[1]);
+  if (entries.join(',') !== expectedEntries.join(',')) failures.push(`${label} entries are out of order.`);
+  const numbers = [...container.matchAll(/<span class="card-number">(\d+)<\/span>/g)].map((match) => match[1]);
+  if (numbers.join(',') !== expectedEntries.map((_, i) => String(i + 1).padStart(2, '0')).join(',')) {
+    failures.push(`${label} card numbers must follow the entry order.`);
+  }
   const unexpected = entries.filter((entry) => !expectedEntries.includes(entry));
   const missing = expectedEntries.filter((entry) => !entries.includes(entry));
   if (unexpected.length > 0) failures.push(`${label} has unexpected entries: ${unexpected.join(', ')}`);
@@ -96,7 +101,7 @@ if (!entrySection) {
   ['日文學習主入口', '日文學習功能', '單字', '閱讀', '文法', '聽力', '複習中心', 'JLPT 模擬測驗', '進入單字', '進入閱讀', '進入文法', '進入聽力', '開始複習', '進入 JLPT 專區'].forEach((required) => {
     if (!home.includes(required)) failures.push(`Japanese home is missing required entry text: ${required}`);
   });
-  requireEntries(entrySection, ['vocabulary', 'reading', 'grammar', 'listening', 'reviewMenu', 'jlptMock', 'kanaMenu'], 'Japanese main entry section');
+  requireEntries(entrySection, ['vocabulary', 'kanaMenu', 'reading', 'grammar', 'listening', 'reviewMenu', 'jlptMock'], 'Japanese main entry section');
 }
 
 ['分類篩選', '詞性分類', '程度篩選', '搜尋單字', 'id="vocabularyCards"', '測驗題目', 'id="quizContent"', '閱讀練習 第', '閱讀測驗完成', '聽力測驗完成', '播放音訊', '第 1 題 / 10 題', '正確答案：'].forEach((forbidden) => {
