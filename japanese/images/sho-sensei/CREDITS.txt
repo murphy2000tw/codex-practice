@@ -22,3 +22,5 @@ https://creativecommons.org/licenses/by/4.0/
 插圖文字使用 DejaVu Sans 與 Noto Sans CJK JP 字型繪製。
 
 未標上課日期的國家、文具與教室補充教材共 15 幅 SVG，均由本站繪製。
+
+本週補充詞卡使用本站自製 SVG、未使用教材照片或名片圖像。

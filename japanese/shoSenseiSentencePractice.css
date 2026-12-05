@@ -1,0 +1,11 @@
+.sho-sentence-card { max-width: 46rem; }
+.sho-sentence-card h3,
+.sho-sentence-card p { margin: 0; }
+.sho-sentence-pieces { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; }
+.sho-sentence-pieces button { width: auto; min-height: 44px; padding: .55rem .85rem; }
+.sho-sentence-slots { min-height: 3.6rem; padding: .65rem; border: 1px solid var(--border); border-radius: .8rem; }
+.sho-sentence-slot { min-width: 1.75rem; text-align: center; }
+.sho-sentence-star { outline: 2px dotted var(--accent-dark); outline-offset: 2px; border-radius: .4rem; }
+.sho-sentence-feedback:not(:empty) { padding: .6rem .75rem; border-radius: .7rem; background: #fff4ed; }
+.sho-sentence-answer { font-weight: 700; }
+#shoSenseiSentenceSource { min-height: 44px; max-width: 100%; font: inherit; margin: .4rem 0 1rem; }

@@ -1998,6 +1998,114 @@
     "pictureQuizDistractorIds": ["duck", "lemon", "sleep", "moon", "curry-rice", "tree"]
   },
   {
+    "id": "university",
+    "word": "大学",
+    "kana": "だいがく",
+    "meaning": "大學",
+    "category": "人物、場所與交通",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "大学",
+    "imagePath": "images/sho-sensei/university.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "ここは大学です。",
+        "meaning": "這裡是大學。"
+      }
+    ]
+  },
+  {
+    "id": "tokyo",
+    "word": "東京",
+    "kana": "とうきょう",
+    "meaning": "東京",
+    "category": "人物、場所與交通",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "東京",
+    "imagePath": "images/sho-sensei/tokyo.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "東京から来ました。",
+        "meaning": "我從東京來。"
+      }
+    ]
+  },
+  {
+    "id": "osaka",
+    "word": "大阪",
+    "kana": "おおさか",
+    "meaning": "大阪",
+    "category": "人物、場所與交通",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "大阪",
+    "imagePath": "images/sho-sensei/osaka.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "大阪出身です。",
+        "meaning": "我來自大阪。"
+      }
+    ]
+  },
+  {
+    "id": "aichi-prefecture",
+    "word": "愛知県",
+    "kana": "あいちけん",
+    "meaning": "愛知縣",
+    "category": "人物、場所與交通",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "愛知県",
+    "imagePath": "images/sho-sensei/aichi-prefecture.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "愛知県から来ました。",
+        "meaning": "我從愛知縣來。"
+      }
+    ]
+  },
+  {
+    "id": "nagoya-city",
+    "word": "名古屋市",
+    "kana": "なごやし",
+    "meaning": "名古屋市",
+    "category": "人物、場所與交通",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "名古屋市",
+    "imagePath": "images/sho-sensei/nagoya-city.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "名古屋市の出身です。",
+        "meaning": "我來自名古屋市。"
+      }
+    ]
+  },
+  {
+    "id": "come-verb",
+    "word": "来る",
+    "kana": "くる",
+    "meaning": "來（禮貌過去式：来ました）",
+    "category": "人物、場所與交通",
+    "usage": "動詞",
+    "isEarlyMaterial": false,
+    "speechText": "来る",
+    "imagePath": "images/sho-sensei/come-verb.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "台湾から来ました。",
+        "meaning": "我從台灣來。"
+      }
+    ]
+  },
+  {
     "id": "sea",
     "word": "海",
     "kana": "うみ",
@@ -3182,6 +3290,132 @@
     "pictureQuizEligible": false
   },
   {
+    "id": "no-answer",
+    "word": "いいえ",
+    "kana": "いいえ",
+    "meaning": "不、不是（否定回答）",
+    "category": "問候與常用語",
+    "usage": "表達句型",
+    "isEarlyMaterial": false,
+    "speechText": "いいえ",
+    "imagePath": "images/sho-sensei/no-answer.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "いいえ、学生ではありません。",
+        "meaning": "不，我不是學生。"
+      }
+    ]
+  },
+  {
+    "id": "how-old-polite",
+    "word": "おいくつですか。",
+    "kana": "おいくつですか",
+    "meaning": "請問您幾歲？",
+    "category": "問候與常用語",
+    "usage": "會話短句",
+    "isEarlyMaterial": false,
+    "speechText": "おいくつですか。",
+    "imagePath": "images/sho-sensei/how-old-polite.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "おいくつですか。",
+        "meaning": "請問您幾歲？"
+      }
+    ]
+  },
+  {
+    "id": "what-country-polite",
+    "word": "お国は？",
+    "kana": "おくには",
+    "meaning": "請問您來自哪一國？",
+    "category": "問候與常用語",
+    "usage": "會話短句",
+    "isEarlyMaterial": false,
+    "speechText": "お国わ？",
+    "imagePath": "images/sho-sensei/what-country-polite.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "お国は？",
+        "meaning": "請問您來自哪一國？"
+      }
+    ]
+  },
+  {
+    "id": "what-name-polite",
+    "word": "お名前は？",
+    "kana": "おなまえは",
+    "meaning": "請問您叫什麼名字？",
+    "category": "問候與常用語",
+    "usage": "會話短句",
+    "isEarlyMaterial": false,
+    "speechText": "お名前わ？",
+    "imagePath": "images/sho-sensei/what-name-polite.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "お名前は？",
+        "meaning": "請問您叫什麼名字？"
+      }
+    ]
+  },
+  {
+    "id": "what-work-polite",
+    "word": "お仕事は？",
+    "kana": "おしごとは",
+    "meaning": "請問您做什麼工作？",
+    "category": "問候與常用語",
+    "usage": "會話短句",
+    "isEarlyMaterial": false,
+    "speechText": "お仕事わ？",
+    "imagePath": "images/sho-sensei/what-work-polite.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "お仕事は？",
+        "meaning": "請問您做什麼工作？"
+      }
+    ]
+  },
+  {
+    "id": "say-humble",
+    "word": "申す",
+    "kana": "もうす",
+    "meaning": "說（自稱姓名時用「～と申します」）",
+    "category": "問候與常用語",
+    "usage": "動詞",
+    "isEarlyMaterial": false,
+    "speechText": "申す",
+    "imagePath": "images/sho-sensei/say-humble.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "林と申します。",
+        "meaning": "敝姓林。"
+      }
+    ]
+  },
+  {
+    "id": "likewise-nice-to-meet-you",
+    "word": "こちらこそ、よろしくお願いします。",
+    "kana": "こちらこそ、よろしくおねがいします",
+    "meaning": "我才要請您多多指教。",
+    "category": "問候與常用語",
+    "usage": "會話短句",
+    "isEarlyMaterial": false,
+    "speechText": "こちらこそ、よろしくお願いします。",
+    "imagePath": "images/sho-sensei/likewise-nice-to-meet-you.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "こちらこそ、よろしくお願いします。",
+        "meaning": "我才要請您多多指教。"
+      }
+    ]
+  },
+  {
     "id": "monday",
     "word": "月曜日",
     "kana": "げつようび",
@@ -3875,6 +4109,366 @@
     "speechText": "どうりょう",
     "imagePath": "images/sho-sensei/colleague.webp",
     "pictureQuizEligible": false
+  },
+  {
+    "id": "hometown-origin",
+    "word": "出身",
+    "kana": "しゅっしん",
+    "meaning": "出身、來自（某地）",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "出身",
+    "imagePath": "images/sho-sensei/hometown-origin.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "高雄出身です。",
+        "meaning": "我來自高雄。"
+      }
+    ]
+  },
+  {
+    "id": "international-student",
+    "word": "留学生",
+    "kana": "りゅうがくせい",
+    "meaning": "留學生",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "留学生",
+    "imagePath": "images/sho-sensei/international-student.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "彼女は留学生です。",
+        "meaning": "她是留學生。"
+      }
+    ]
+  },
+  {
+    "id": "traveler",
+    "word": "旅行者",
+    "kana": "りょこうしゃ",
+    "meaning": "旅客、旅行者",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "旅行者",
+    "imagePath": "images/sho-sensei/traveler.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "彼は旅行者です。",
+        "meaning": "他是旅客。"
+      }
+    ]
+  },
+  {
+    "id": "taiwanese-person",
+    "word": "台湾人",
+    "kana": "たいわんじん",
+    "meaning": "台灣人",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "台湾人",
+    "imagePath": "images/sho-sensei/taiwanese-person.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "私は台湾人です。",
+        "meaning": "我是台灣人。"
+      }
+    ]
+  },
+  {
+    "id": "japanese-person",
+    "word": "日本人",
+    "kana": "にほんじん",
+    "meaning": "日本人",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "日本人",
+    "imagePath": "images/sho-sensei/japanese-person.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "彼は日本人です。",
+        "meaning": "他是日本人。"
+      }
+    ]
+  },
+  {
+    "id": "chinese-person",
+    "word": "中国人",
+    "kana": "ちゅうごくじん",
+    "meaning": "中國人",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "中国人",
+    "imagePath": "images/sho-sensei/chinese-person.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "彼女は中国人です。",
+        "meaning": "她是中國人。"
+      }
+    ]
+  },
+  {
+    "id": "hong-kong-person",
+    "word": "香港人",
+    "kana": "ホンコンじん",
+    "meaning": "香港人",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "香港人",
+    "imagePath": "images/sho-sensei/hong-kong-person.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "彼女は香港人ですか。",
+        "meaning": "她是香港人嗎？"
+      }
+    ]
+  },
+  {
+    "id": "korean-person",
+    "word": "韓国人",
+    "kana": "かんこくじん",
+    "meaning": "韓國人",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "韓国人",
+    "imagePath": "images/sho-sensei/korean-person.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "キムさんは韓国人です。",
+        "meaning": "金先生是韓國人。"
+      }
+    ]
+  },
+  {
+    "id": "american-person",
+    "word": "アメリカ人",
+    "kana": "アメリカじん",
+    "meaning": "美國人",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "アメリカ人",
+    "imagePath": "images/sho-sensei/american-person.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "エマさんはアメリカ人です。",
+        "meaning": "艾瑪是美國人。"
+      }
+    ]
+  },
+  {
+    "id": "british-person",
+    "word": "イギリス人",
+    "kana": "イギリスじん",
+    "meaning": "英國人",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "イギリス人",
+    "imagePath": "images/sho-sensei/british-person.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "彼はイギリス人ではありません。",
+        "meaning": "他不是英國人。"
+      }
+    ]
+  },
+  {
+    "id": "french-person",
+    "word": "フランス人",
+    "kana": "フランスじん",
+    "meaning": "法國人",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "フランス人",
+    "imagePath": "images/sho-sensei/french-person.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "彼女はフランス人です。",
+        "meaning": "她是法國人。"
+      }
+    ]
+  },
+  {
+    "id": "business-card",
+    "word": "名刺",
+    "kana": "めいし",
+    "meaning": "名片",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "名刺",
+    "imagePath": "images/sho-sensei/business-card.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "これは名刺です。",
+        "meaning": "這是名片。"
+      }
+    ]
+  },
+  {
+    "id": "stock-company",
+    "word": "株式会社",
+    "kana": "かぶしきがいしゃ",
+    "meaning": "股份有限公司",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "株式会社",
+    "imagePath": "images/sho-sensei/stock-company.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "ここは株式会社の本社です。",
+        "meaning": "這裡是股份有限公司的總公司。"
+      }
+    ]
+  },
+  {
+    "id": "sales-headquarters",
+    "word": "営業本部",
+    "kana": "えいぎょうほんぶ",
+    "meaning": "業務總部、營業本部",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "営業本部",
+    "imagePath": "images/sho-sensei/sales-headquarters.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "営業本部です。",
+        "meaning": "這裡是業務總部。"
+      }
+    ]
+  },
+  {
+    "id": "department-head",
+    "word": "部長",
+    "kana": "ぶちょう",
+    "meaning": "部門主管、部長",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "部長",
+    "imagePath": "images/sho-sensei/department-head.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "彼は部長です。",
+        "meaning": "他是部門主管。"
+      }
+    ]
+  },
+  {
+    "id": "branch-office",
+    "word": "支店",
+    "kana": "してん",
+    "meaning": "分店、分行",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "支店",
+    "imagePath": "images/sho-sensei/branch-office.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "ここは銀行の支店です。",
+        "meaning": "這裡是銀行的分行。"
+      }
+    ]
+  },
+  {
+    "id": "loan-section",
+    "word": "融資課",
+    "kana": "ゆうしか",
+    "meaning": "融資部門",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "融資課",
+    "imagePath": "images/sho-sensei/loan-section.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "融資課です。",
+        "meaning": "這裡是融資部門。"
+      }
+    ]
+  },
+  {
+    "id": "section-chief",
+    "word": "課長",
+    "kana": "かちょう",
+    "meaning": "課長、科長",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "課長",
+    "imagePath": "images/sho-sensei/section-chief.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "彼女は課長です。",
+        "meaning": "她是課長。"
+      }
+    ]
+  },
+  {
+    "id": "faculty-of-education",
+    "word": "教育学部",
+    "kana": "きょういくがくぶ",
+    "meaning": "教育學院、教育學部",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "教育学部",
+    "imagePath": "images/sho-sensei/faculty-of-education.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "教育学部です。",
+        "meaning": "這是教育學院。"
+      }
+    ]
+  },
+  {
+    "id": "professor",
+    "word": "教授",
+    "kana": "きょうじゅ",
+    "meaning": "教授",
+    "category": "自我介紹與職業",
+    "usage": "名詞",
+    "isEarlyMaterial": false,
+    "speechText": "教授",
+    "imagePath": "images/sho-sensei/professor.svg",
+    "pictureQuizEligible": false,
+    "examples": [
+      {
+        "sentence": "彼女は大学の教授です。",
+        "meaning": "她是大學教授。"
+      }
+    ]
   },
   {
     "id": "month-1",

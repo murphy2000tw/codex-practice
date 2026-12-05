@@ -9,6 +9,7 @@
   <title>日文學習｜Marco and Vivi學習網</title>
   <meta name="japanese-layout-version" content="2.3">
   <link rel="stylesheet" href="../style.css?v=2.20">
+  <link rel="stylesheet" href="shoSenseiSentencePractice.css?v=1">
 </head>
 <body data-japanese-layout-version="2.3">
   <main class="page-shell">
@@ -686,11 +687,11 @@
           <p class="entry-card-text">選擇 N5、N4 或混合題庫，準備固定 5 題測驗。</p>
           <span class="entry-card-action">設定句子重組測驗</span>
         </button>
-        <button class="word-card entry-card japanese-main-entry-card reading-menu-card is-coming-soon" type="button" disabled>
+        <button class="word-card entry-card japanese-main-entry-card reading-menu-card" type="button" data-japanese-grammar-entry="sho-sensei-sentence-practice">
           <span class="card-number">05</span>
           <h3 class="entry-card-title">勝老師句子重組練習</h3>
-          <p class="entry-card-text">題庫準備中，尚未開放。</p>
-          <span class="entry-card-action">準備中</span>
+          <p class="entry-card-text">用課堂原句和新例句練習，把詞塊排成一句話。</p>
+          <span class="entry-card-action">開始練習</span>
         </button>
         <button class="word-card entry-card japanese-main-entry-card reading-menu-card is-coming-soon" type="button" disabled>
           <span class="card-number">06</span>
@@ -699,6 +700,20 @@
           <span class="entry-card-action">準備中</span>
         </button>
       </div>
+    </section>
+
+    <section id="shoSenseiSentencePracticeView" class="sentence-composition-view" aria-labelledby="sho-sensei-sentence-title" hidden>
+      <button type="button" class="secondary-button sentence-composition-back-button" data-sho-sentence-back>返回文法選單</button>
+      <h2 id="sho-sensei-sentence-title" tabindex="-1">勝老師句子重組練習</h2>
+      <p>每回 10 題。依中文意思，點選詞塊排成句子。點已選的詞塊可以退回；★ 題也要把所有詞塊放好。</p>
+      <label for="shoSenseiSentenceSource">題目來源</label>
+      <select id="shoSenseiSentenceSource">
+        <option value="">全部題目</option>
+        <option>課本原句</option>
+        <option>手寫原句</option>
+        <option>新編例句</option>
+      </select>
+      <div data-sho-sentence-content></div>
     </section>
 
     <section id="japaneseSentenceCompositionView" class="sentence-composition-view" data-japanese-grammar-view="sentence-composition" aria-labelledby="sentence-composition-title" hidden>
@@ -844,7 +859,8 @@
   </script>
   <script src="../japaneseReadingQuestions.js?v=1.0"></script>
   <script src="shoSenseiPictureQuiz.js?v=1.2"></script>
-  <script src="../script.js?v=4.25"></script>
+  <script src="shoSenseiSentencePractice.js?v=1"></script>
+  <script src="../script.js?v=4.26"></script>
   <script src="kanaPractice.js?v=1.0"></script>
   <script src="hiraganaAudio.js?v=1.1"></script>
   <script src="hiraganaChartAudio.js?v=1.0"></script>
