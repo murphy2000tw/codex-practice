@@ -553,6 +553,10 @@ const shoSenseiSentencePracticeView = document.querySelector("#shoSenseiSentence
 const shoSenseiSentencePractice = shoSenseiSentencePracticeView
   ? window.createShoSenseiSentencePractice(shoSenseiSentencePracticeView)
   : null;
+const shoSenseiSentenceExamView = document.querySelector("#shoSenseiSentenceExamView");
+const shoSenseiSentenceExam = shoSenseiSentenceExamView
+  ? window.createShoSenseiSentenceExam(shoSenseiSentenceExamView)
+  : null;
 const japaneseSentenceCompositionView = document.querySelector("#japaneseSentenceCompositionView");
 const sentenceCompositionContent = document.querySelector("#sentenceCompositionContent");
 const backToGrammarMenuFromSentenceCompositionButton = document.querySelector("#backToGrammarMenuFromSentenceComposition");
@@ -3427,7 +3431,7 @@ function renderJapaneseVocabularyView(view = japaneseVocabularyView) {
 
 function normalizeJapaneseGrammarView(view) {
   if (view === "study" || view === "cards") return "practice";
-  if (["menu", "practice", "quiz", "sentence-composition-practice", "sentence-composition-quiz", "sho-sensei-sentence-practice"].includes(view)) return view;
+  if (["menu", "practice", "quiz", "sentence-composition-practice", "sentence-composition-quiz", "sho-sensei-sentence-practice", "sho-sensei-sentence-exam"].includes(view)) return view;
   return "menu";
 }
 
@@ -3453,6 +3457,11 @@ function renderJapaneseGrammarView(view = japaneseGrammarView) {
   if (shoSenseiSentencePracticeView) {
     shoSenseiSentencePracticeView.hidden = currentJapaneseView !== "grammar" || japaneseGrammarView !== "sho-sensei-sentence-practice";
     if (shoSenseiSentencePracticeView.hidden) shoSenseiSentencePractice.stop();
+  }
+
+  if (shoSenseiSentenceExamView) {
+    shoSenseiSentenceExamView.hidden = currentJapaneseView !== "grammar" || japaneseGrammarView !== "sho-sensei-sentence-exam";
+    if (shoSenseiSentenceExamView.hidden) shoSenseiSentenceExam.stop();
   }
 
   if (japaneseSentenceCompositionView) {
@@ -4719,9 +4728,19 @@ shoSenseiSentencePracticeView?.querySelector("[data-sho-sentence-back]").addEven
   returnToJapaneseGrammarMenu();
   document.querySelector('[data-japanese-grammar-entry="sho-sensei-sentence-practice"]')?.focus();
 });
+shoSenseiSentenceExamView?.querySelector("[data-sho-exam-back]").addEventListener("click", () => {
+  if (shoSenseiSentenceExam.hasUnsubmittedAnswers() && !window.confirm("離開會清除本回作答，確定返回文法選單？")) return;
+  returnToJapaneseGrammarMenu();
+  document.querySelector('[data-japanese-grammar-entry="sho-sensei-sentence-exam"]')?.focus();
+});
 japaneseGrammarEntryButtons.forEach((button) => {
   button.addEventListener("click", (event) => {
     event.preventDefault();
+    if (button.dataset.japaneseGrammarEntry === "sho-sensei-sentence-exam") {
+      renderJapaneseGrammarView("sho-sensei-sentence-exam");
+      shoSenseiSentenceExam.open();
+      return;
+    }
     if (button.dataset.japaneseGrammarEntry === "sho-sensei-sentence-practice") {
       renderJapaneseGrammarView("sho-sensei-sentence-practice");
       shoSenseiSentencePractice.start();

@@ -41,7 +41,7 @@ assert.ok(words.some(w => w.word === '留学生'));
       await page.locator('[data-japanese-entry="grammar"]').click();
       const menu = page.locator('#japaneseGrammarMenuView');
       const entry = page.locator('[data-japanese-grammar-entry="sho-sensei-sentence-practice"]');
-      assert.ok(await menu.getByRole('button',{name:/勝老師句子重組測驗/}).isDisabled());
+      assert.ok(await menu.getByRole('button',{name:/勝老師句子重組測驗/}).isEnabled());
       const panel = page.locator('#shoSenseiSentencePracticeView');
       const area = panel.locator('[data-sho-sentence-content]');
       const progress = area.locator('[data-sho-sentence-progress]');
