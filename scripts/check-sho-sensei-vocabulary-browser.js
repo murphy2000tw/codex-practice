@@ -293,6 +293,8 @@ async function checkPictureQuiz(page, activate, mobile) {
 
   await activate(entry);
   await answers.last().waitFor();
+  const beforeAnswer = await restart.boundingBox();
+  assert.ok(beforeAnswer && await next.isHidden());
   assert.equal(await progress.textContent(), `第 1 題／共 ${roundSize} 題`);
   assert.equal(await page.locator(':focus').getAttribute('id'), 'sho-sensei-picture-quiz-title');
   await activate(openHistory);
@@ -356,9 +358,20 @@ async function checkPictureQuiz(page, activate, mobile) {
   assert.equal(await feedback.textContent(), wrongFeedback);
   assert.equal(await image.getAttribute('src'), firstImagePath);
   assert.ok(await next.isVisible());
+  const advance = await next.boundingBox();
+  const answeredRestart = await restart.boundingBox();
+  assert.ok(advance && answeredRestart);
+  assert.equal(answeredRestart.x, beforeAnswer.x);
+  assert.equal(answeredRestart.width, beforeAnswer.width);
+  assert.equal(answeredRestart.y, advance.y);
+  assert.ok(advance.x - (answeredRestart.x + answeredRestart.width) >= 12);
+  assert.ok([advance, answeredRestart].every(box => box.width >= 44 && box.height >= 44));
   await activate(next);
   await assertIdle();
   assert.match(await progress.textContent(), /^第 2 題/);
+  assert.ok(await next.isHidden());
+  const unansweredRestart = await restart.boundingBox();
+  assert.ok(unansweredRestart && unansweredRestart.x + unansweredRestart.width < advance.x);
   assert.equal(await speech.textContent(), '');
 
   optionWords = await getOptionWords();

@@ -2661,6 +2661,27 @@ h1 {
   gap: 12px;
 }
 
+/* Keep the advance target separate from restart, even when advance is hidden. */
+.sho-picture-quiz-question-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sho-picture-quiz-question-actions [data-picture-quiz-restart] {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.sho-picture-quiz-question-actions [data-picture-quiz-next] {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.sho-picture-quiz-question-actions button {
+  min-width: 0;
+  padding-inline: 8px;
+}
+
 .sho-picture-quiz-records {
   display: grid;
   gap: 12px;
