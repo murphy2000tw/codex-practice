@@ -9,3 +9,9 @@
 .sho-sentence-feedback:not(:empty) { padding: .6rem .75rem; border-radius: .7rem; background: #fff4ed; }
 .sho-sentence-answer { font-weight: 700; }
 #shoSenseiSentenceSource { min-height: 44px; max-width: 100%; font: inherit; margin: .4rem 0 1rem; }
+
+.sho-exam-actions { display: flex; justify-content: space-between; align-items: center; gap: .7rem; }
+.sho-exam-actions button { width: auto; min-height: 44px; }
+.sho-exam-mistakes { display: grid; gap: .65rem; }
+.sho-exam-mistakes h4, .sho-exam-mistake h5 { margin: 0; }
+.sho-exam-mistake { display: grid; gap: .35rem; padding: .75rem; border: 1px solid var(--border); border-radius: .8rem; overflow-wrap: anywhere; }
