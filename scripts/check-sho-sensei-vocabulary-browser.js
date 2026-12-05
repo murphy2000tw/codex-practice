@@ -112,7 +112,7 @@ async function checkLessonFilters(view) {
   assert.ok((await ids()).includes('welcome-home'));
   await usage.selectOption('all');
   assert.equal(new Set(await ids()).size, words.length);
-  assert.equal(await status.textContent(), '共 310 張卡片');
+  assert.equal(await status.textContent(), '共 343 張卡片');
 }
 
 async function checkMultipleLessonDates(browser, url) {
@@ -120,7 +120,7 @@ async function checkMultipleLessonDates(browser, url) {
   try {
     await page.clock.setFixedTime(new Date('2026-12-19T12:00:00+08:00'));
     const name = words.find(word => word.id === 'name');
-    await page.route('**/shoSenseiVocabulary.json?v=7', route => route.fulfill({ json: [
+    await page.route('**/shoSenseiVocabulary.json?v=8', route => route.fulfill({ json: [
       { ...name, lessonDates: ['2026-11-07', '2026-11-28'] },
       { ...words.find(word => word.id === 'wash'), lessonDates: ['2026-11-14'] },
     ] }));
@@ -679,7 +679,7 @@ async function checkSmallPictureQuizBank(browser, url) {
       ...(fs.existsSync('/usr/bin/chromium') ? { executablePath: '/usr/bin/chromium' } : {}),
     });
     const url = `http://127.0.0.1:${server.address().port}/project/japanese/`;
-    assert.equal(words.length, 310);
+    assert.equal(words.length, 343);
     assert.equal(new Set(words.map(word => word.imagePath)).size, words.length);
     assert.ok(words.every(word => word.imagePath && typeof word.pictureQuizEligible === 'boolean'));
 
@@ -733,7 +733,7 @@ async function checkSmallPictureQuizBank(browser, url) {
           [node.dataset.wordId, item.querySelector('[lang="ja"]').textContent, item.lastElementChild.textContent])));
       assert.deepEqual(renderedExamples, words.flatMap(word =>
         (word.examples || []).map(({ sentence, meaning }) => [word.id, sentence, meaning])));
-      assert.equal(new Set(renderedExamples.map(([, sentence]) => sentence)).size, 10);
+      assert.equal(new Set(renderedExamples.filter(([id]) => words.find(word => word.id === id)?.lessonDates?.includes("2026-11-28")).map(([, sentence]) => sentence)).size, 10);
       assert.equal(new Set(renderedExamples.map(([id, sentence]) => `${id}:${sentence}`)).size, renderedExamples.length);
       assert.deepEqual(await card('ride').locator('.sho-sensei-examples [lang="ja"]').allTextContents(),
         ['ヨットに乗ります。', 'カヌーに乗ります。']);

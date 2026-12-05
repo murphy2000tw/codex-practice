@@ -38,8 +38,9 @@ cards.forEach(([, attributes, body], i) => {
   requireIncludes(body, '<span class="card-number">0' + (i + 1) + '</span>', 'grammar card number');
   requireIncludes(body, '>' + expectedTitles[i] + '</h3>', 'grammar card title');
   const disabled = /(?:^|\s)disabled(?:\s|$)/.test(attributes);
-  if (disabled !== (i >= 4)) failures.push('Only the two new placeholders should be disabled.');
-  if (i >= 4) {
+  if (disabled !== (i === 5)) failures.push('Only the teacher test placeholder should be disabled.');
+  if (i === 4) requireIncludes(attributes, 'data-japanese-grammar-entry="sho-sensei-sentence-practice"', 'teacher practice route');
+  if (i === 5) {
     requireIncludes(body, '>準備中</span>', 'placeholder status');
     if (attributes.includes('data-japanese-grammar-entry')) failures.push('Placeholder must not route to an existing bank.');
   }
