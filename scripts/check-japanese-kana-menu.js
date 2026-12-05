@@ -234,8 +234,8 @@ async function exerciseSpeechRecovery(page, activate) {
       await page.goto(`http://127.0.0.1:${server.address().port}/japanese/`);
       await page.waitForFunction(() => typeof window.showJapaneseContentView === 'function');
       const mainEntries = await page.locator('#japaneseHomeContent [data-japanese-entry]').evaluateAll((buttons) => buttons.map((button) => button.dataset.japaneseEntry));
-      assert.deepEqual(mainEntries, ['vocabulary', 'reading', 'grammar', 'listening', 'reviewMenu', 'jlptMock', 'kanaMenu']);
-      assert.deepEqual(await page.locator('#japaneseHomeContent .entry-card-title').allTextContents(), ['單字', '閱讀', '文法', '聽力', '複習中心', 'JLPT 模擬測驗', '平片假名']);
+      assert.deepEqual(mainEntries, ['vocabulary', 'kanaMenu', 'reading', 'grammar', 'listening', 'reviewMenu', 'jlptMock']);
+      assert.deepEqual(await page.locator('#japaneseHomeContent .entry-card-title').allTextContents(), ['單字', '平片假名', '閱讀', '文法', '聽力', '複習中心', 'JLPT 模擬測驗']);
       const activate = async (locator, key = 'Enter') => {
         await page.evaluate(() => new Promise(resolve => requestAnimationFrame(resolve)));
         if (mobile) await locator.tap();

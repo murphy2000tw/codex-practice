@@ -31,6 +31,20 @@ function requireIncludes(source, snippet, label) {
 }
 
 const grammarMenu = extractById(html, 'japaneseGrammarMenuView');
+const cards = [...grammarMenu.matchAll(/<button\b([^>]*)>([\s\S]*?)<\/button>/g)];
+const expectedTitles = ['文法練習', '文法測驗', '句子重組練習', '句子重組測驗', '勝老師句子重組練習', '勝老師句子重組測驗'];
+if (cards.length !== expectedTitles.length) failures.push('Grammar menu must have six cards.');
+cards.forEach(([, attributes, body], i) => {
+  requireIncludes(body, '<span class="card-number">0' + (i + 1) + '</span>', 'grammar card number');
+  requireIncludes(body, '>' + expectedTitles[i] + '</h3>', 'grammar card title');
+  const disabled = /(?:^|\s)disabled(?:\s|$)/.test(attributes);
+  if (disabled !== (i >= 4)) failures.push('Only the two new placeholders should be disabled.');
+  if (i >= 4) {
+    requireIncludes(body, '>準備中</span>', 'placeholder status');
+    if (attributes.includes('data-japanese-grammar-entry')) failures.push('Placeholder must not route to an existing bank.');
+  }
+});
+
 const practice = extractById(html, 'japaneseVocabularyStudyView');
 const quiz = extractById(html, 'quizPanel');
 
