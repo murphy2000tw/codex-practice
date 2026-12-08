@@ -1118,7 +1118,9 @@ function renderCurrentWord() {
   const progressControls = createWordProgressControls(currentWord);
 
   vocabularyCard.classList.remove("status-message");
-  vocabularyCard.replaceChildren(cardHeader, details, progressControls);
+  const illustration = typeof createEnglishVocabularyIllustration === "function"
+    ? createEnglishVocabularyIllustration(currentWord) : null;
+  vocabularyCard.replaceChildren(cardHeader, ...(illustration ? [illustration] : []), details, progressControls);
 
   currentProgress.textContent = `隨機顯示：${currentWordIndex + 1} / ${filteredVocabulary.length}`;
   previousWordButton.disabled = currentWordIndex === 0;
