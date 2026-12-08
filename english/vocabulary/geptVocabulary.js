@@ -3,4 +3,5 @@ const geptVocabulary = [
   ...geptVocabularyBeginner002,
   ...geptVocabularyBeginner003,
   ...geptVocabularyBeginner004,
+  ...geptVocabularyBeginner005,
 ];
