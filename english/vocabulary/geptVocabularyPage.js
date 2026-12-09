@@ -4,6 +4,7 @@ const vocabularyCard = document.querySelector("#vocabularyCard");
 const currentProgress = document.querySelector("#currentProgress");
 const subpageTitle = document.querySelector("#subpage-title");
 const practiceOnlyElements = document.querySelectorAll("[data-vocabulary-practice-only]");
+const practiceHeaderElements = document.querySelectorAll("[data-gept-hide-in-practice]");
 const previousWordButton = document.querySelector("#previousWord");
 const nextWordButton = document.querySelector("#nextWord");
 const toggleChineseButton = document.querySelector("#toggleChinese");
@@ -760,6 +761,9 @@ function removeVocabularyModeSwitchBlock() {
 
 function updateModeScopedVisibility() {
   const isCardMode = currentMode === cardMode;
+  practiceHeaderElements.forEach((element) => {
+    element.hidden = isCardMode && initialVocabularyMode !== "entrance";
+  });
 
   practiceOnlyElements.forEach((element) => {
     element.hidden = !isCardMode;
@@ -909,12 +913,11 @@ function getEnglishProgressSummary() {
 }
 
 function renderEnglishProgressSummary() {
-  const summary = getEnglishProgressSummary();
-
   if (!englishProgressTotal || !englishProgressKnown || !englishProgressLearning || !englishProgressNew || !englishProgressCompletion) {
     return;
   }
 
+  const summary = getEnglishProgressSummary();
   englishProgressTotal.textContent = summary.total;
   englishProgressKnown.textContent = summary.known;
   englishProgressLearning.textContent = summary.learning;
@@ -979,10 +982,6 @@ function createWordProgressControls(word) {
   const wrapper = document.createElement("div");
   wrapper.className = "english-word-progress-controls";
 
-  const statusText = document.createElement("p");
-  statusText.className = "english-word-status";
-  statusText.textContent = `狀態：${progressStatusLabels[progress.status] || progressStatusLabels[progressStatusNew]}`;
-
   const details = document.createElement("div");
   details.className = "english-word-progress-actions";
   details.append(
@@ -992,7 +991,7 @@ function createWordProgressControls(word) {
     createWordProgressDetail("測驗答錯", progress.testWrongCount),
   );
 
-  wrapper.append(statusText, details);
+  wrapper.append(details);
   return wrapper;
 }
 
@@ -1084,31 +1083,17 @@ function renderCurrentWord() {
   renderEnglishProgressSummary();
 
   const cardHeader = document.createElement("div");
-  const cardNumber = document.createElement("span");
-  cardNumber.className = "card-number";
-  cardNumber.textContent = `隨機顯示 ${currentWordIndex + 1}`;
-
-  const wordMeta = document.createElement("div");
-  wordMeta.className = "vocabulary-card-meta";
-
-  const levelBadge = document.createElement("span");
-  levelBadge.className = "vocabulary-level-badge";
-  levelBadge.textContent = currentWord.level || "—";
-
-  wordMeta.append(cardNumber, levelBadge);
-
   const wordTitleRow = createEnglishWordWithAudio("h2", currentWord.word, "english-word");
 
   const partOfSpeech = document.createElement("p");
   partOfSpeech.className = "kana english-part-of-speech";
   partOfSpeech.textContent = currentWord.partOfSpeech || "—";
 
-  cardHeader.append(wordMeta, wordTitleRow, partOfSpeech);
+  cardHeader.append(wordTitleRow, partOfSpeech);
 
   const details = document.createElement("div");
   details.className = "vocabulary-details";
   details.append(
-    createVocabularyDetail("分類", currentWord.category),
     createVocabularyDetail("中文意思", currentWord.meaning, "js-chinese-detail"),
     createVocabularyDetail("英文例句", currentWord.example),
     createVocabularyDetail("中文翻譯", currentWord.translation, "js-chinese-detail"),
