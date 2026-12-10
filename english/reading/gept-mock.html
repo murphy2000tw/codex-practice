@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="apple-touch-icon" href="../../app-icon.png">
+  <link rel="icon" type="image/png" href="../../app-icon.png">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <title>GEPT 初級閱讀模擬測驗</title>
+  <link rel="stylesheet" href="../../style.css?v=2.7">
+  <style>
+    #mockApp [hidden]{display:none!important} #mockApp .mock-passage{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8}
+    #mockApp .mock-options{display:grid;gap:10px} #mockApp .mock-option{width:100%;text-align:left;padding:12px;min-height:44px;border:1px solid var(--border);border-radius:12px;background:var(--card);color:var(--text);font:inherit;overflow-wrap:anywhere}
+    #mockApp .mock-option[aria-pressed=true]{border:2px solid var(--accent-dark);background:#fff0e8}
+    #mockApp .mock-nav{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin:12px 0}
+    #mockApp .mock-nav button{min-height:44px;min-width:0;padding:4px;border:1px solid var(--border);border-radius:8px;background:white;color:var(--text);font:inherit}
+    #mockApp .mock-nav button.answered{background:#e0f2e4} #mockApp .mock-nav button[aria-current=true]{outline:2px solid var(--accent-dark)}
+    #mockApp .mock-review{border-top:1px solid var(--border);padding:12px 0;overflow-wrap:anywhere}
+    #mockApp .mock-controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    #mockApp .mock-controls button{flex:1;min-width:110px}
+    #mockApp .mock-toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+    #mockApp .mock-time{font-variant-numeric:tabular-nums;font-weight:bold}
+    @media(max-width:640px){#mockApp .mock-nav{grid-template-columns:repeat(6,minmax(0,1fr))}}
+  </style>
+</head>
+<body>
+<main class="page-shell">
+  <nav class="site-nav" aria-label="主選單">
+    <a class="site-nav-link" href="../../">首頁</a>
+    <a class="site-nav-link" href="../">英文學習</a>
+    <a class="site-nav-link" href="./">閱讀練習</a>
+  </nav>
+  <section class="hero"><p class="eyebrow">GEPT Elementary Reading</p><h1>閱讀模擬測驗</h1><p class="hero-text">初級完整模擬・自編題目，非官方試題</p></section>
+  <section class="quiz-panel" id="mockApp">
+    <section id="mockReady" class="quiz-card">
+      <h2>測驗準備</h2><p>共 30 題，35 分鐘。詞彙 10 題、段落填空 8 題、閱讀理解 12 題。</p>
+      <p>可以跳題、返回修改答案；交卷後才顯示答案與解析。時間到自動交卷，未答不計分。</p>
+      <p>離開或重新整理頁面將放棄本次未交卷測驗。成績僅為練習正確率，不是官方量尺分數。</p>
+      <button id="mockStart" class="answer-button" type="button">開始模擬測驗</button>
+      <p id="mockError" role="alert"></p>
+    </section>
+    <section id="mockRunning" hidden>
+      <div class="mock-toolbar"><strong id="mockSection"></strong><span class="mock-time" id="mockTime" role="timer">35:00</span><span id="mockCount"></span></div>
+      <div id="mockNav" class="mock-nav" aria-label="題號導航"></div>
+      <article class="quiz-card"><h2 id="mockQuestion" tabindex="-1"></h2><p id="mockPassage" class="mock-passage"></p><div id="mockOptions" class="mock-options" role="group" aria-label="答案選項"></div></article>
+      <div class="mock-controls"><button id="mockPrev" class="secondary-button" type="button">上一題</button><button id="mockNext" class="answer-button" type="button">下一題</button><button id="mockSubmit" class="secondary-button" type="button">交卷</button></div>
+      <a id="mockExit" class="secondary-button back-link" href="./">放棄並返回閱讀入口</a>
+    </section>
+    <section id="mockResult" class="quiz-card" hidden aria-live="polite">
+      <h2>測驗結果</h2><p id="mockSummary"></p><ul id="mockBreakdown"></ul><p id="mockSaveNotice" role="status"></p>
+      <details><summary>查看全部答案及解析</summary><div id="mockReview"></div></details>
+      <button id="mockRestart" class="answer-button" type="button">再測一次</button>
+    </section>
+    <section class="quiz-card" id="mockHistory"><h2>最近測驗成績</h2><ul id="mockHistoryList"></ul></section>
+    <a id="mockBack" class="secondary-button back-link" href="./">返回閱讀入口</a>
+  </section>
+</main>
+<script src="../englishLearningProgress.js?v=1.1"></script>
+<script src="readingQuestions.js?v=1.0"></script>
+<script src="geptReadingMockData.js?v=1.0"></script>
+<script src="geptReadingMock.js?v=1.0"></script>
+</body>
+</html>
