@@ -5,7 +5,7 @@ const vm = require("node:vm");
 const rootDir = path.resolve(__dirname, "..");
 
 const expectedQuestionBanks = {
-  "GEPT beginner vocabulary": 2000,
+  "GEPT beginner vocabulary": 2087,
   "article questions": 200,
   "reading articles": 50,
   "reading questions": 200,
@@ -107,6 +107,7 @@ function loadGeptVocabulary() {
     "english/vocabulary/data/geptVocabularyBeginner002.js",
     "english/vocabulary/data/geptVocabularyBeginner003.js",
     "english/vocabulary/data/geptVocabularyBeginner004.js",
+    "english/vocabulary/data/geptVocabularyBeginner005.js",
     "english/vocabulary/geptVocabulary.js",
   ]) {
     runScript(context, file);
