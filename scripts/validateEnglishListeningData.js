@@ -10,6 +10,7 @@ const vocabularyFiles = [
   path.join(vocabularyRoot, "data", "geptVocabularyBeginner002.js"),
   path.join(vocabularyRoot, "data", "geptVocabularyBeginner003.js"),
   path.join(vocabularyRoot, "data", "geptVocabularyBeginner004.js"),
+  path.join(vocabularyRoot, "data", "geptVocabularyBeginner005.js"),
   path.join(vocabularyRoot, "geptVocabulary.js"),
 ];
 
