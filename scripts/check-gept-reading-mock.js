@@ -6,6 +6,25 @@ const root=path.resolve(__dirname,"..");
 const sandbox={window:{}};
 vm.createContext(sandbox);
 for(const filename of ["readingQuestions.js","geptReadingMockData.js","geptReadingMock.js"])vm.runInContext(fs.readFileSync(path.join(root,"english/reading",filename),"utf8"),sandbox);
+
+// Full bank validation, not merely the sampled questions.
+const bank = vm.runInContext(`(()=>{
+  const norm=s=>s.trim().toLowerCase().replace(/\\s+/g," ");
+  const assertRow=(row,offset)=>row.length===(offset?6:5) &&
+    row.every(x=>typeof x==="string"&&x.trim()) &&
+    new Set(row.slice(offset,offset+4).map(norm)).size===4;
+  if(GEPT_MOCK_VOCAB.length!==40||GEPT_MOCK_CLOZE.length!==8||window.readingQuestions.length!==70)throw Error("bank counts");
+  if(new Set(GEPT_MOCK_VOCAB.map(row=>norm(row[0]))).size!==40||GEPT_MOCK_VOCAB.some(row=>!assertRow(row,1)))throw Error("vocabulary integrity");
+  if(new Set(GEPT_MOCK_CLOZE.map(g=>norm(g.passage))).size!==8)throw Error("duplicate cloze");
+  for(const group of GEPT_MOCK_CLOZE){
+    if(group.rows.length!==4||group.rows.some(row=>!assertRow(row,0)))throw Error("cloze options");
+    for(let n=1;n<=4;n++)if(!group.passage.includes("("+n+") ___"))throw Error("missing blank");
+  }
+  return [40,8,70];
+})()`,sandbox);
+assert.equal(JSON.stringify(bank),"[40,8,70]");
+console.log("Full reading mock bank: 40 vocabulary, 8 cloze groups, 70 passages passed.");
+
 const report=vm.runInContext(`(()=>{
   const signatures=new Set();
   for(let i=0;i<100;i++){
