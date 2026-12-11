@@ -63,7 +63,14 @@
         </table>
       </div>
     </section>
+    <section class="entry-section" aria-labelledby="grammar-progress-title">
+      <div class="category-header"><h2 id="grammar-progress-title">英文文法學習紀錄</h2></div>
+      <p>文法專區獨立保存累計及最近紀錄，未併入上方每日及各模組統計。</p>
+      <div id="grammarProgressGrid" class="progress-stat-grid"></div>
+      <a class="secondary-button back-link" href="../grammar/">查看文法練習與歷史成績</a>
+    </section>
   </main>
+  <script src="../grammar/grammarProgress.js?v=1.0"></script>
   <script src="../englishLearningProgress.js?v=1.1"></script>
   <script>
     const statCard = (label, value) => `<article class="progress-stat-card"><span class="progress-stat-label">${label}</span><strong>${value}</strong></article>`;
@@ -79,7 +86,7 @@
     function renderProgressPage() {
       const progress = getEnglishLearningProgress();
       const hasAnyProgress = Object.values(progress.days).some((day) => day.totalQuestions > 0 || day.totalDurationSeconds > 0);
-      document.querySelector("#emptyProgressNotice").hidden = hasAnyProgress;
+      document.querySelector("#emptyProgressNotice").hidden = hasAnyProgress || EnglishGrammarProgress.read().sessions > 0;
 
       const today = getTodayEnglishLearningSummary();
       const hasTodayProgress = today.totalQuestions > 0 || today.totalDurationSeconds > 0;
@@ -118,6 +125,8 @@
       }).join("");
     }
     renderProgressPage();
+    const grammarProgress = EnglishGrammarProgress.read();
+    document.querySelector("#grammarProgressGrid").innerHTML = [statCard("學習次數", grammarProgress.sessions+" 次"), statCard("總題數", grammarProgress.questions+" 題"), statCard("答對", grammarProgress.correct+" 題"), statCard("正確率", calculateEnglishAccuracy(grammarProgress.correct, grammarProgress.questions)), statCard("學習時間", formatEnglishLearningDuration(grammarProgress.seconds))].join("");
   </script>
 </body>
 </html>
