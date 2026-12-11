@@ -131,6 +131,52 @@
     }
     return selected.map(q=>prepare(q,lesson,data,rand));
   }
+  function crossBank(lessons,content,selected,contrasts=[]){
+    const ids=new Set(selected.map(Number));
+    const chosen=lessons.filter(l=>ids.has(l.lesson));
+    if(chosen.length<2)return [];
+    const bank=chosen.flatMap(l=>createBank(l,content.find(d=>d.lesson===l.lesson)));
+    for(const c of contrasts){
+      if(c.requires.every(id=>ids.has(id))){
+        const l=chosen.find(x=>x.lesson===c.requires[0]);
+        bank.push({...c,kind:"compare",source:c.id,lesson:l.lesson,word:l.word,crossLessons:c.requires.slice()});
+      }
+    }
+    return bank;
+  }
+  function createCrossRound(lessons,content,selected,contrasts,kind="mixed",count=20,rand=Math.random){
+    const bank=crossBank(lessons,content,selected,contrasts).filter(q=>kind==="mixed"||q.kind===kind);
+    if(!bank.length)throw Error("Select at least two lessons with available questions");
+    const size=roundSize(bank.length,count);
+    const remaining=shuffle(bank,rand),taken=[],lessonCounts=new Map(),kindCounts=new Map(),usedSources=new Set();
+    while(taken.length<size){
+      // Use the least represented lesson first, then the least represented
+      // question type. Until all seven types appear, prefer unseen types among
+      // those least-represented lessons (with a global fallback if necessary).
+      let minLesson=Infinity;
+      for(const q of remaining)minLesson=Math.min(minLesson,lessonCounts.get(q.lesson)||0);
+      let eligible=remaining.filter(q=>(lessonCounts.get(q.lesson)||0)===minLesson);
+      if(kind==="mixed"){
+        const unused=eligible.filter(q=>!kindCounts.has(q.kind));
+        if(unused.length)eligible=unused;
+        else {
+          const minKind=Math.min(...eligible.map(q=>kindCounts.get(q.kind)||0));
+          eligible=eligible.filter(q=>(kindCounts.get(q.kind)||0)===minKind);
+        }
+      }
+      const source=q=>q.source==="new"?q.id:q.source;
+      const distinct=eligible.filter(q=>!usedSources.has(source(q)));
+      if(distinct.length)eligible=distinct;
+      const q=eligible[0];
+      remaining.splice(remaining.indexOf(q),1);taken.push(q);
+      lessonCounts.set(q.lesson,(lessonCounts.get(q.lesson)||0)+1);
+      kindCounts.set(q.kind,(kindCounts.get(q.kind)||0)+1);usedSources.add(source(q));
+    }
+    return taken.map(q=>{
+      const l=lessons.find(x=>x.lesson===q.lesson),d=content.find(x=>x.lesson===q.lesson);
+      return {...prepare(q,l,d,rand),crossLessons:q.crossLessons||[q.lesson]};
+    });
+  }
   function evaluate(question,response){
     if(question.kind==="reorder"){
       if(!Array.isArray(response)||response.length!==question.tokens.length||new Set(response).size!==response.length)return null;
@@ -147,7 +193,7 @@
     const total=results.length,correct=results.filter(r=>r.correct).length;
     return {total,correct,wrong:total-correct,accuracy:total?Math.round(100*correct/total):0};
   }
-  const api={TYPES,labels,visualKinds,shuffle,visualPool,createBank,prepare,typeCount,createRound,evaluate,summary};
+  const api={TYPES,labels,visualKinds,shuffle,visualPool,createBank,prepare,typeCount,createRound,crossBank,createCrossRound,evaluate,summary};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
   else root.CoreImageryPracticeEngine=api;
 })(typeof window!=="undefined"?window:globalThis);

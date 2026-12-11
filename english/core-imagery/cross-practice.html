@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>跨課綜合練習｜英文核心意象</title>
+  <link rel="stylesheet" href="../../style.css?v=2.7">
+  <link rel="stylesheet" href="core-imagery.css?v=1.2">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../app-icon.png">
+  <link rel="icon" type="image/png" href="../../app-icon.png">
+</head>
+<body>
+<main class="page-shell imagery-page">
+  <nav class="site-nav" aria-label="主選單"><a class="site-nav-link" href="../../">首頁</a><a class="site-nav-link" href="../">英文學習</a><a class="site-nav-link" href="./">核心意象</a><a class="site-nav-link is-active" href="cross-practice.html" aria-current="page">跨課綜合練習</a></nav>
+  <header class="hero imagery-hero">
+    <p class="eyebrow">English Core Imagery · Cross-Lesson Practice</p>
+    <h1>跨課綜合練習</h1>
+    <p class="hero-text">選擇至少兩課或全部 26 課，跨課混合練習。作答後才揭示所屬課程。</p>
+  </header>
+  <noscript><p class="imagery-note">互動練習需要 JavaScript。也可以回到教材閱讀原本的課後題。</p></noscript>
+  <div id="practiceApp" hidden class="imagery-practice-app">
+    <section id="practiceReady" class="imagery-section" aria-labelledby="practiceReadyTitle">
+      <h2 id="practiceReadyTitle" tabindex="-1">設定本輪練習</h2>
+      <div class="imagery-practice-settings">
+        <div><label for="practiceLesson">範圍</label><select id="practiceLesson"><option value="all">全部 26 課</option><option value="first">介系詞與方向（01–12）</option><option value="last">常用動詞（13–26）</option><option value="custom">自訂課程</option></select></div>
+        <div><label for="practiceKind">題型</label><select id="practiceKind"></select></div>
+        <div><label for="practiceSize">題數</label><select id="practiceSize"></select></div>
+      </div>
+      <fieldset id="crossCustom" hidden style="border:1px solid var(--border);border-radius:12px;padding:12px;margin:12px 0"><legend>選擇至少兩課</legend><div class="imagery-practice-actions"><button id="crossSelectAll" class="secondary-button" type="button">全選</button><button id="crossClearAll" class="secondary-button" type="button">清除</button></div><div id="crossLessonChecks" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px"></div></fieldset>
+      <p id="practiceBankInfo" class="imagery-note" role="status"></p>
+      <div class="imagery-practice-actions">
+        <button id="practiceStart" class="answer-button" type="button">開始練習</button>
+        <a id="practiceLessonLink" class="secondary-button" href="./">返回課程列表</a>
+      </div>
+      <p class="imagery-note">跨課抽題優先涵蓋不同課程及題型；題數少於所選課數時，無法涵蓋每一課。本輪不重複題目、不限時，完成後顯示各課及各題型表現，不保存長期成績。</p>
+    </section>
+    <section id="practiceRunning" class="imagery-section" hidden aria-labelledby="practicePrompt">
+      <p id="practiceCounter" class="imagery-card-count" role="status"></p>
+      <progress id="practiceProgress" value="1" max="10" aria-label="本輪練習位置"></progress>
+      <p id="practiceTypeLabel" class="imagery-practice-type"></p>
+      <h2 id="practicePrompt" tabindex="-1"></h2>
+      <p id="practiceSecondary" class="imagery-practice-secondary" lang="en" hidden></p>
+      <p id="practiceHint" class="imagery-note" hidden></p>
+      <div id="practiceArt" class="imagery-practice-art" role="img" hidden></div>
+      <div id="practiceListening" hidden>
+        <p>請先聽英文例句，再選擇圖片。可以重複播放。</p>
+        <div class="imagery-practice-actions">
+          <button id="practicePlay" class="answer-button" type="button">播放英文例句</button>
+          <button id="practiceStop" class="secondary-button" type="button">停止語音</button>
+          <button id="practiceListenHelp" class="secondary-button" type="button" aria-expanded="false" aria-controls="practiceTranscript">改用文字提示</button>
+        </div>
+        <p id="practiceAudioStatus" class="imagery-audio-status" role="status" aria-live="polite"></p>
+        <p id="practiceTranscript" class="imagery-note" hidden lang="en"></p>
+      </div>
+      <div id="practiceChoices" class="imagery-choice-grid" role="group" aria-label="答案選項"></div>
+      <section id="practiceReorder" class="imagery-reorder" hidden aria-label="排列英文句子">
+        <p>依序點選單字，排成原句：</p>
+        <div id="practicePlaced" class="imagery-reorder-placed" aria-live="polite" aria-label="已排列的單字"></div>
+        <div id="practiceTokens" class="imagery-reorder-tokens" role="group" aria-label="待選單字"></div>
+        <div class="imagery-practice-actions">
+          <button id="practiceUndo" class="secondary-button" type="button">退回一字</button>
+          <button id="practiceClear" class="secondary-button" type="button">全部重排</button>
+          <button id="practiceSubmit" class="answer-button" type="button" disabled>確認答案</button>
+        </div>
+      </section>
+      <div id="practiceFeedback" class="imagery-practice-feedback" hidden role="status" aria-live="polite"></div>
+      <div class="imagery-practice-actions">
+        <button id="practiceNext" class="answer-button" type="button" disabled>下一題</button>
+        <button id="practiceQuit" class="secondary-button" type="button">結束本輪</button>
+      </div>
+    </section>
+    <section id="practiceResult" class="imagery-section" hidden aria-labelledby="practiceResultTitle">
+      <h2 id="practiceResultTitle" tabindex="-1">本輪練習結果</h2>
+      <p id="practiceSummary" class="imagery-practice-score" role="status"></p>
+      <p id="practiceHelpSummary" class="imagery-note" hidden></p>
+      <h3>各題型表現</h3>
+      <ul id="practiceTypeScores" class="imagery-type-scores"></ul>
+      <h3>各課表現（跨課辨析題歸入主課）</h3><ul id="crossLessonScores" class="imagery-type-scores"></ul><details id="practiceReviewDetails"><summary>查看本輪答錯題目</summary><div id="practiceReview"></div></details>
+      <div class="imagery-practice-actions">
+        <button id="practiceRetry" class="answer-button" type="button">再練習一輪</button>
+        <button id="practiceBack" class="secondary-button" type="button">返回練習設定</button>
+        <a id="practiceResultLesson" class="secondary-button" href="./">返回課程列表</a>
+      </div>
+      <p class="imagery-note">此為單次練習結果；不會寫入英文學習進度或錯題本。</p>
+    </section>
+  </div>
+  <p id="practiceError" class="imagery-note" role="status" hidden>題庫載入失敗。請重新整理或返回核心意象課程列表。</p>
+  <a class="secondary-button back-link" href="./">返回核心意象課程列表</a>
+</main>
+<script src="../listeningPlaybackDelay.js?v=1.0"></script>
+<script src="coreImagerySpeech.js?v=1.0"></script>
+<script src="flashcardData.js?v=1.0"></script>
+<script src="flashcardArt.js?v=1.0"></script>
+<script src="practiceData.js?v=1.0"></script>
+<script src="crossPracticeData.js?v=1.0"></script>
+<script src="practiceEngine.js?v=1.1"></script>
+<script src="practicePage.js?v=1.1"></script>
+</body>
+</html>

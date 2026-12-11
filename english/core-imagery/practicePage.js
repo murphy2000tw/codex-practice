@@ -1,11 +1,12 @@
 (function(root){
   "use strict";
-  function init(doc,win,lessons,content,engine,art,speech){
+  function init(doc,win,lessons,content,engine,art,speech,contrasts=[]){
     const $=id=>doc.getElementById(id);
     const app=$("practiceApp"),error=$("practiceError");
     if(!app)return;
     try{
       if(!Array.isArray(lessons)||!Array.isArray(content)||!engine||!art||!speech)throw Error("Practice data unavailable");
+      const cross=!!$("crossCustom"),checks=[];
       const ready=$("practiceReady"),running=$("practiceRunning"),result=$("practiceResult");
       const lessonSelect=$("practiceLesson"),kindSelect=$("practiceKind"),sizeSelect=$("practiceSize");
       const choices=$("practiceChoices"),artBox=$("practiceArt"),feedback=$("practiceFeedback");
@@ -27,7 +28,28 @@
         return lessons.find(l=>l.lesson===Number(lessonSelect.value))||lessons[0];
       }
       function dataFor(lesson){return content.find(d=>d.lesson===lesson.lesson);}
+      function selectedIds(){
+        if(!cross)return [selectedLesson().lesson];
+        if(lessonSelect.value==="first")return lessons.filter(l=>l.lesson<=12).map(l=>l.lesson);
+        if(lessonSelect.value==="last")return lessons.filter(l=>l.lesson>=13).map(l=>l.lesson);
+        if(lessonSelect.value==="custom")return checks.filter(c=>c.checked).map(c=>Number(c.value));
+        return lessons.map(l=>l.lesson);
+      }
+      function lessonNames(ids){return ids.map(id=>lessons.find(l=>l.lesson===id)?.word||id).join(" / ");}
       function updateSettings(){
+        if(cross){
+          $("crossCustom").hidden=lessonSelect.value!=="custom";
+          const selected=selectedIds(),count=engine.typeCount(engine.crossBank(lessons,content,selected,contrasts),kindSelect.value);
+          const previous=sizeSelect.value;sizeSelect.replaceChildren();
+          const sizes=[10,20,30,50].filter(n=>n<=count);
+          if(count&&count<10)sizes.push(count);
+          for(const n of sizes)addOption(sizeSelect,n,n+" 題");
+          sizeSelect.value=sizes.map(String).includes(previous)?previous:String(sizes.includes(20)?20:sizes[0]||"");
+          $("practiceStart").disabled=selected.length<2||!count;
+          $("practiceBankInfo").textContent=selected.length<2?"請選擇至少兩課。":`已選 ${selected.length} 課，共 ${count} 道可抽取題目。`;
+          return;
+        }
+
         const lesson=selectedLesson(),data=dataFor(lesson);
         const count=engine.typeCount(engine.createBank(lesson,data),kindSelect.value);
         const previous=sizeSelect.value;
@@ -92,7 +114,7 @@
         speech.stop();
         const question=q();
         locked=false;selectedTokens=[];usedTextHint=false;
-        $("practiceCounter").textContent=`${activeLesson.word} · 第 ${at+1} / ${deck.length} 題`;
+        $("practiceCounter").textContent=`${cross?"跨課綜合":activeLesson.word} · 第 ${at+1} / ${deck.length} 題`;
         $("practiceProgress").max=deck.length;$("practiceProgress").value=at+1;
         $("practiceTypeLabel").textContent=engine.labels[question.kind];
         $("practicePrompt").textContent=question.prompt;
@@ -120,7 +142,7 @@
         const question=q(),scored=engine.evaluate(question,response);
         if(!scored)return;
         speech.stop();locked=true;
-        answers.push({...scored,kind:question.kind,id:question.id,prompt:question.prompt,secondary:question.secondary||"",hint:question.hint||"",explanation:question.explanation,usedTextHint});
+        answers.push({...scored,kind:question.kind,id:question.id,prompt:question.prompt,secondary:question.secondary||"",hint:question.hint||"",explanation:question.explanation,usedTextHint,lesson:question.lesson,crossLessons:question.crossLessons||[question.lesson]});
         if(question.kind==="reorder")drawReorder();
         else for(const button of Array.from(choices.children)){
           const id=button.getAttribute("data-choice-id");
@@ -138,17 +160,21 @@
         feedback.appendChild(element("strong",scored.correct?"答對了！":"再想想，這題答錯了。"));
         feedback.appendChild(element("p","正確答案："+scored.answer));
         feedback.appendChild(element("p",question.explanation));
+        if(cross)feedback.appendChild(element("p","相關課程："+lessonNames(question.crossLessons)));
         feedback.hidden=false;next.disabled=false;next.focus();
       }
       function start(){
         activeLesson=selectedLesson();activeData=dataFor(activeLesson);
-        deck=engine.createRound(activeLesson,activeData,kindSelect.value,sizeSelect.value);
+        if(cross){
+          const ids=selectedIds();if(ids.length<2)return;
+          deck=engine.createCrossRound(lessons,content,ids,contrasts,kindSelect.value,sizeSelect.value);
+        }else deck=engine.createRound(activeLesson,activeData,kindSelect.value,sizeSelect.value);
         at=0;answers=[];setScreen(running);draw();
       }
       function showResult(){
         const summary=engine.summary(answers);
         setScreen(result);
-        $("practiceSummary").textContent=`${activeLesson.word}：答對 ${summary.correct} / ${summary.total} 題（${summary.accuracy}%），答錯 ${summary.wrong} 題。`;
+        $("practiceSummary").textContent=`${cross?"跨課綜合":activeLesson.word}：答對 ${summary.correct} / ${summary.total} 題（${summary.accuracy}%），答錯 ${summary.wrong} 題。`;
         const help=answers.filter(r=>r.usedTextHint).length;
         $("practiceHelpSummary").hidden=!help;
         $("practiceHelpSummary").textContent=help?`有 ${help} 題聽音題使用文字提示。本輪正確率包含這些練習題，不代表純聽力成績。`:"";
@@ -158,6 +184,13 @@
           const rows=answers.filter(r=>r.kind===t.id);
           if(rows.length)scores.appendChild(element("li",`${t.label}：${rows.filter(r=>r.correct).length} / ${rows.length}`));
         }
+        if(cross){
+          const scores=$("crossLessonScores");scores.replaceChildren();
+          for(const l of lessons){
+            const rows=answers.filter(r=>r.lesson===l.lesson);
+            if(rows.length)scores.appendChild(element("li",l.word+"："+rows.filter(r=>r.correct).length+" / "+rows.length));
+          }
+        }
         const review=$("practiceReview");
         review.replaceChildren();
         const wrong=answers.filter(r=>!r.correct);
@@ -165,6 +198,7 @@
         else for(const a of wrong){
           const card=element("article","","imagery-practice-review-card");
           card.appendChild(element("h4",engine.labels[a.kind]+"｜"+a.prompt));
+          if(cross)card.appendChild(element("p","相關課程："+lessonNames(a.crossLessons)));
           if(a.secondary)card.appendChild(element("p",a.secondary));
           if(a.hint)card.appendChild(element("p",a.hint));
           card.appendChild(element("p","你的答案："+a.userAnswer));
@@ -173,7 +207,7 @@
           review.appendChild(card);
         }
         $("practiceReviewDetails").open=wrong.length>0;
-        $("practiceResultLesson").href=activeLesson.page;
+        if(!cross)$("practiceResultLesson").href=activeLesson.page;
         $("practiceResultTitle").focus();
       }
       function returnReady(){
@@ -181,12 +215,23 @@
       }
       const url=new URLSearchParams(win.location.search);
       const initial=lessons.find(l=>l.lesson===Number(url.get("lesson")))||lessons[0];
-      for(const l of lessons)addOption(lessonSelect,l.lesson,`Lesson ${String(l.lesson).padStart(2,"0")} · ${l.word}`);
-      addOption(kindSelect,"mixed","單課綜合（七種題型）");
+      if(!cross)for(const l of lessons)addOption(lessonSelect,l.lesson,`Lesson ${String(l.lesson).padStart(2,"0")} · ${l.word}`);
+      addOption(kindSelect,"mixed",cross?"跨課綜合（七種題型）":"單課綜合（七種題型）");
       for(const t of engine.TYPES)addOption(kindSelect,t.id,t.label);
-      lessonSelect.value=String(initial.lesson);kindSelect.value="mixed";sizeSelect.value="10";updateSettings();
+      if(cross){
+        for(const l of lessons){
+          const label=element("label","");const input=doc.createElement("input");
+          input.type="checkbox";input.value=String(l.lesson);input.checked=l.lesson<=2;
+          input.addEventListener("change",updateSettings);checks.push(input);
+          label.appendChild(input);label.appendChild(element("span"," "+l.word));$("crossLessonChecks").appendChild(label);
+        }
+        $("crossSelectAll").addEventListener("click",()=>{checks.forEach(c=>c.checked=true);updateSettings();});
+        $("crossClearAll").addEventListener("click",()=>{checks.forEach(c=>c.checked=false);updateSettings();});
+        lessonSelect.value="all";
+      }else lessonSelect.value=String(initial.lesson);
+      kindSelect.value="mixed";sizeSelect.value=cross?"20":"10";updateSettings();
       lessonSelect.addEventListener("change",()=>{
-        try{
+        if(!cross)try{
           const params=new URLSearchParams(win.location.search);
           params.set("lesson",String(selectedLesson().lesson).padStart(2,"0"));
           win.history.replaceState(null,"",win.location.pathname+"?"+params.toString());
@@ -217,5 +262,5 @@
   }
   const api={init};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
-  else init(root.document,root,root.CoreImageryCards,root.CoreImageryPracticeData,root.CoreImageryPracticeEngine,root.CoreImageryArt,root.CoreImagerySpeech);
+  else init(root.document,root,root.CoreImageryCards,root.CoreImageryPracticeData,root.CoreImageryPracticeEngine,root.CoreImageryArt,root.CoreImagerySpeech,root.CoreImageryCrossData);
 })(typeof window!=="undefined"?window:globalThis);
