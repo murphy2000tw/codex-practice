@@ -7,8 +7,8 @@ const rootDir = path.resolve(__dirname, "..");
 const expectedQuestionBanks = {
   "GEPT beginner vocabulary": 2087,
   "article questions": 200,
-  "reading articles": 50,
-  "reading questions": 200,
+  "reading articles": 70,
+  "reading questions": 280,
   "fill-in-the-blank questions": 200,
   "Japanese vocabulary cards": 3241,
   "Japanese grammar cards": 290,
