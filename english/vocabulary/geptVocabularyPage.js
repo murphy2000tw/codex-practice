@@ -1104,6 +1104,15 @@ function renderCurrentWord() {
 
   vocabularyCard.classList.remove("status-message");
   vocabularyCard.replaceChildren(cardHeader, details, progressControls);
+  if (typeof EnglishReview !== "undefined") {
+    const save = document.createElement("button");
+    save.type = "button";
+    save.className = "secondary-button";
+    const refresh = () => { save.textContent = EnglishReview.isSaved(currentWord.id) ? "移出生字本" : "加入生字本"; };
+    refresh();
+    save.addEventListener("click", () => { if (EnglishReview.toggleWord(currentWord.id)) refresh(); else save.textContent = "儲存失敗，請重試"; });
+    vocabularyCard.append(save);
+  }
 
   currentProgress.textContent = `隨機顯示：${currentWordIndex + 1} / ${filteredVocabulary.length}`;
   previousWordButton.disabled = currentWordIndex === 0;
@@ -1329,6 +1338,7 @@ function handleListeningAnswer(option) {
   }
 
   selectedListeningAnswer = option;
+  if (typeof EnglishReview !== "undefined" && option !== getVocabularyEnglish(currentListeningWord)) EnglishReview.record("vocabulary-listening", currentListeningWord.id, currentListeningWord.meaning, currentListeningWord.word, currentListeningWord.example, "", option);
   isListeningAnswered = true;
   renderVocabListeningPractice();
 }
@@ -1566,6 +1576,7 @@ function handleVocabListeningTestAnswer(option) {
   const correctMeaning = getVocabularyMeaning(question.word);
   const isCorrect = option === correctMeaning;
   vocabListeningTestSelectedAnswer = option;
+  if (typeof EnglishReview !== "undefined" && !isCorrect) EnglishReview.record("vocabulary-listening-test", question.word.id, question.word.word, correctMeaning, question.word.example, "", option);
   if (isCorrect) {
     vocabListeningTestCorrectCount += 1;
   }

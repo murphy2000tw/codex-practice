@@ -83,6 +83,7 @@ function mountReadingMock() {
   function stop(){running=false;clearInterval(timer);timer=null;}
   function finish(reason){
     if(!running)return;stop();
+    if(typeof EnglishReview!=="undefined") for(const q of questions) if(answers.get(q.id)!==q.answer) EnglishReview.record("reading-mock",q.id,q.question,q.answer,q.explanation,q.passage,answers.get(q.id)??"未答");
     const score=scoreReadingMock(questions,answers), date=new Date().toISOString(), seconds=Math.min(2100,Math.max(0,Math.floor((Date.now()-started)/1000)));
     el("mockSummary").textContent=(reason==="time"?"時間到，自動交卷。":"交卷完成。")+" 答對 "+score.correct+" / 30（"+Math.round(score.correct/30*100)+"%）；答錯 "+score.wrong+"；未答 "+score.unanswered+"。";
     el("mockBreakdown").replaceChildren(...score.sections.map(s=>node("li",s.label+"："+s.correct+"/"+s.total+"（答錯 "+s.wrong+"、未答 "+s.unanswered+"）")));
