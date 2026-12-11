@@ -86,6 +86,7 @@ function checkFillBlankPracticeAnswer() {
 
   const userAnswer = fillBlankPracticeElements.input.value.trim();
   const isCorrect = isFillBlankPracticeCorrect(userAnswer, question);
+  if (!isCorrect && typeof EnglishReview !== "undefined") EnglishReview.record("cloze",question.id,question.blankSentence||question.sentence,question.answer,question.explanation,"",userAnswer);
   fillBlankPracticeAnsweredCurrent = true;
   fillBlankPracticeAnswered += 1;
   if (isCorrect) fillBlankPracticeCorrect += 1;
