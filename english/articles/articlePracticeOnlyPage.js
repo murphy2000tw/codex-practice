@@ -81,6 +81,7 @@ function handleArticlePracticeAnswer(answer) {
   hasAnsweredArticlePracticeQuestion = true;
   articlePracticeAnsweredCount += 1;
   const isCorrect = answer === question.answer;
+  if (!isCorrect && typeof EnglishReview !== "undefined") EnglishReview.record("article",question.id,question.blankSentence||question.sentence,question.answer,question.explanation,"",answer);
   if (isCorrect) articlePracticeCorrectCount += 1;
 
   practiceOptions.querySelectorAll("button").forEach((button) => {
