@@ -1,5 +1,5 @@
 "use strict";
-const labels={vocabulary:"單字",articles:"冠詞",article:"冠詞",reading:"閱讀",cloze:"填空","reading-mock":"GEPT 閱讀模擬","vocabulary-listening":"單字聽力練習","vocabulary-listening-test":"單字聽力測驗","listening:vocabulary":"單字聽力","listening:sentence":"句子聽力","listening:qa":"問答聽力","listening:geptPicture":"看圖辨義","listening:geptQuestionResponse":"GEPT 問答","listening:geptConversation":"簡短對話","listening:geptShortTalk":"短文聽解"};
+const labels={grammar:"英文文法",vocabulary:"單字",articles:"冠詞",article:"冠詞",reading:"閱讀",cloze:"填空","reading-mock":"GEPT 閱讀模擬","vocabulary-listening":"單字聽力練習","vocabulary-listening-test":"單字聽力測驗","listening:vocabulary":"單字聽力","listening:sentence":"句子聽力","listening:qa":"問答聽力","listening:geptPicture":"看圖辨義","listening:geptQuestionResponse":"GEPT 問答","listening:geptConversation":"簡短對話","listening:geptShortTalk":"短文聽解"};
 const catalog=[];
 for(const w of geptVocabulary)catalog.push({category:"vocabulary",id:w.id,question:w.word,answer:w.meaning,explanation:w.example+"\n"+w.translation});
 for(const a of window.articleQuestions||[])for(const category of ["article","articles"])catalog.push({category,id:a.id,question:a.blankSentence||a.sentence,answer:a.answer,explanation:a.explanation});

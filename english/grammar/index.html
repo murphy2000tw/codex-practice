@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英文文法｜GEPT 初級</title><link rel="stylesheet" href="../../style.css?v=2.7"><link rel="manifest" href="../../manifest.webmanifest"><link rel="apple-touch-icon" href="../../app-icon.png">
+<style>
+#grammarApp [hidden]{display:none!important} #grammarApp select{font:inherit;min-height:44px;max-width:100%;width:100%;padding:8px;border:1px solid var(--border);border-radius:8px;background:white;color:var(--text)}
+#grammarApp .grammar-actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0} #grammarApp .grammar-actions button{flex:1;min-width:100px}
+#grammarApp button{min-height:44px} #grammarApp .grammar-choices{display:grid;gap:10px}
+#grammarApp .grammar-choice{min-height:44px;border:1px solid var(--border);border-radius:10px;background:white;color:var(--text);text-align:left;padding:12px;font:inherit;overflow-wrap:anywhere}
+#grammarApp .grammar-choice[aria-pressed=true]{border:2px solid var(--accent-dark);background:#fff0e8}
+#grammarApp .grammar-feedback{margin:12px 0;line-height:1.7} #grammarApp .grammar-rule{padding:12px;background:var(--background);border-radius:12px;line-height:1.7}
+#grammarApp .grammar-review{border-top:1px solid var(--border);padding:12px 0;overflow-wrap:anywhere}
+</style></head><body><main class="page-shell"><nav class="site-nav"><a class="site-nav-link" href="../../">首頁</a><a class="site-nav-link" href="../">英文學習</a><a class="site-nav-link is-active" href="./">英文文法</a></nav>
+<section class="hero"><p class="eyebrow">English Grammar</p><h1>英文文法</h1><p class="hero-text">GEPT 初級文法觀念、例句、分類練習及綜合測驗。</p></section>
+<section id="grammarApp" class="entry-section"><section id="grammarReady">
+<h2>選擇文法主題</h2><label for="grammarTopic">文法分類</label><select id="grammarTopic"></select>
+<div class="grammar-rule" id="grammarLesson"><h3 id="grammarTitle"></h3><p id="grammarRule"></p><p id="grammarExample"></p></div>
+<div class="grammar-actions"><button id="grammarPractice" class="answer-button" type="button">開始練習</button><button id="grammarQuiz" class="secondary-button" type="button">開始測驗</button></div>
+<p>分類每次 6 題，綜合模式每次 10 題；不限時。練習立即顯示答案，測驗完成後才顯示答案及解析。</p></section>
+<section id="grammarRunning" hidden><p id="grammarCount" role="status"></p><h2 id="grammarQuestion" tabindex="-1"></h2><div id="grammarOptions" class="grammar-choices" role="group" aria-label="答案選項"></div><p id="grammarFeedback" class="grammar-feedback" role="status"></p>
+<div class="grammar-actions"><button id="grammarNext" class="answer-button" type="button" disabled>下一題</button><button id="grammarQuit" class="secondary-button" type="button">放棄本次</button></div></section>
+<section id="grammarResult" hidden><h2>完成結果</h2><p id="grammarSummary" role="status"></p><details><summary>查看答案及解析</summary><div id="grammarReview"></div></details><button id="grammarRetry" class="answer-button" type="button">返回選擇主題</button></section>
+<section id="grammarHistory"><h2>最近文法學習紀錄</h2><ul id="grammarHistoryList"></ul></section>
+<a class="secondary-button back-link" href="../">返回英文首頁</a></section></main>
+<script src="../englishReviewStore.js?v=1.0"></script><script src="grammarProgress.js?v=1.0"></script><script src="grammarData.js?v=1.0"></script><script src="grammarPage.js?v=1.0"></script>
+</body></html>
