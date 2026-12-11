@@ -33,7 +33,7 @@
         <button id="practiceStart" class="answer-button" type="button">開始練習</button>
         <a id="practiceLessonLink" class="secondary-button" href="./">返回課程列表</a>
       </div>
-      <p class="imagery-note">跨課抽題優先涵蓋不同課程及題型；題數少於所選課數時，無法涵蓋每一課。本輪不重複題目、不限時，完成後顯示各課及各題型表現，不保存長期成績。</p>
+      <p class="imagery-note">跨課抽題優先涵蓋不同課程及題型；題數少於所選課數時，無法涵蓋每一課。本輪不重複題目、不限時，完成後顯示各課及各題型表現，完成後保存在目前瀏覽器。</p>
     </section>
     <section id="practiceRunning" class="imagery-section" hidden aria-labelledby="practicePrompt">
       <p id="practiceCounter" class="imagery-card-count" role="status"></p>
@@ -73,7 +73,7 @@
     <section id="practiceResult" class="imagery-section" hidden aria-labelledby="practiceResultTitle">
       <h2 id="practiceResultTitle" tabindex="-1">本輪練習結果</h2>
       <p id="practiceSummary" class="imagery-practice-score" role="status"></p>
-      <p id="practiceHelpSummary" class="imagery-note" hidden></p>
+      <p id="practiceSaveStatus" role="status"></p><p id="practiceHelpSummary" class="imagery-note" hidden></p>
       <h3>各題型表現</h3>
       <ul id="practiceTypeScores" class="imagery-type-scores"></ul>
       <h3>各課表現（跨課辨析題歸入主課）</h3><ul id="crossLessonScores" class="imagery-type-scores"></ul><details id="practiceReviewDetails"><summary>查看本輪答錯題目</summary><div id="practiceReview"></div></details>
@@ -82,7 +82,7 @@
         <button id="practiceBack" class="secondary-button" type="button">返回練習設定</button>
         <a id="practiceResultLesson" class="secondary-button" href="./">返回課程列表</a>
       </div>
-      <p class="imagery-note">此為單次練習結果；不會寫入英文學習進度或錯題本。</p>
+      <p class="imagery-note">完成本輪後會保存學習紀錄及錯題；未完成的練習不計入統計。</p>
     </section>
   </div>
   <p id="practiceError" class="imagery-note" role="status" hidden>題庫載入失敗。請重新整理或返回核心意象課程列表。</p>
@@ -95,6 +95,8 @@
 <script src="practiceData.js?v=1.0"></script>
 <script src="crossPracticeData.js?v=1.0"></script>
 <script src="practiceEngine.js?v=1.1"></script>
-<script src="practicePage.js?v=1.1"></script>
+<script src="coreImageryProgress.js?v=1.0"></script>
+<script src="../englishReviewStore.js?v=1.1"></script>
+<script src="practicePage.js?v=1.2"></script>
 </body>
 </html>

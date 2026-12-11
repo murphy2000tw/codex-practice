@@ -15,7 +15,7 @@
   function createDeck(lesson,order,rand=Math.random) {
     return order==="random"?shuffled(lesson.cards,rand):lesson.cards.slice();
   }
-  function init(doc,win,lessons,art,speech) {
+  function init(doc,win,lessons,art,speech,store) {
     const $=id=>doc.getElementById(id);
     const app=$("flashcardApp"), error=$("flashcardError");
     if(!app)return;
@@ -41,6 +41,7 @@
         const audio=$("flashcardAudio");
         audio.replaceChildren();
         speech.makeControls(audio,card.phrase,card.sentence);
+        if(store&&$("flashcardFavorite"))$("flashcardFavorite").replaceChildren(store.favoriteButton(doc,card));
       }
       function setFace(value,focus=false) {
         speech.stop();
@@ -56,6 +57,7 @@
           $("flashcardSentence").textContent="";
           $("flashcardTranslation").textContent="";
           $("flashcardAudio").replaceChildren();
+          $("flashcardFavorite")?.replaceChildren();
         }
         if(focus)heading.focus();
       }
@@ -92,6 +94,8 @@
       previous.addEventListener("click",()=>{if(position>0){position--;render(true);}});
       next.addEventListener("click",()=>{if(position+1<deck.length){position++;render(true);}});
       restart.addEventListener("click",()=>reset(true));
+      const refreshFavorite=()=> $("flashcardFavorite")?.firstElementChild?.refreshFavorite?.();
+      win.addEventListener?.("pageshow",refreshFavorite);win.addEventListener?.("storage",refreshFavorite);
       reset();
       app.hidden=false;
       error.hidden=true;
@@ -102,5 +106,5 @@
   }
   const api={shuffled,parseLesson,createDeck,init};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
-  else init(root.document,root,root.CoreImageryCards,root.CoreImageryArt,root.CoreImagerySpeech);
+  else init(root.document,root,root.CoreImageryCards,root.CoreImageryArt,root.CoreImagerySpeech,root.CoreImageryProgress);
 })(typeof window!=="undefined"?window:globalThis);

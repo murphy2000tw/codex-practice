@@ -69,6 +69,15 @@
       <div id="grammarProgressGrid" class="progress-stat-grid"></div>
       <a class="secondary-button back-link" href="../grammar/">查看文法練習與歷史成績</a>
     </section>
+    <section id="coreImageryProgress" class="entry-section" aria-labelledby="core-imagery-progress-title">
+      <div class="category-header"><h2 id="core-imagery-progress-title">英文核心意象學習紀錄</h2></div>
+      <p>完整完成的單課及跨課練習獨立累計，不併入上方每日及各模組統計。跨課辨析題歸入主課。最近保存 50 輪，以下顯示最近 20 輪。</p>
+      <div id="coreImageryStats" class="progress-stat-grid"></div>
+      <details open><summary>26 課學習表現</summary><div class="progress-table-wrap"><table class="progress-table"><thead><tr><th>課程</th><th>題數</th><th>答對</th><th>正確率</th></tr></thead><tbody id="coreImageryLessons"></tbody></table></div></details>
+      <details><summary>各題型學習表現</summary><div class="progress-table-wrap"><table class="progress-table"><thead><tr><th>題型</th><th>題數</th><th>答對</th><th>正確率</th></tr></thead><tbody id="coreImageryTypes"></tbody></table></div></details>
+      <details><summary>最近練習紀錄</summary><div id="coreImageryHistory"></div></details>
+      <a class="secondary-button back-link" href="../core-imagery/">返回核心意象</a> <a class="secondary-button back-link" href="../review/?mode=core">查看收藏</a> <a class="secondary-button back-link" href="../review/?mode=wrong&amp;category=core-imagery">查看錯題</a>
+    </section>
   </main>
   <script src="../grammar/grammarProgress.js?v=1.0"></script>
   <script src="../englishLearningProgress.js?v=1.1"></script>
@@ -128,5 +137,7 @@
     const grammarProgress = EnglishGrammarProgress.read();
     document.querySelector("#grammarProgressGrid").innerHTML = [statCard("學習次數", grammarProgress.sessions+" 次"), statCard("總題數", grammarProgress.questions+" 題"), statCard("答對", grammarProgress.correct+" 題"), statCard("正確率", calculateEnglishAccuracy(grammarProgress.correct, grammarProgress.questions)), statCard("學習時間", formatEnglishLearningDuration(grammarProgress.seconds))].join("");
   </script>
+  <script src="../core-imagery/coreImageryProgress.js?v=1.0"></script>
+  <script src="../core-imagery/progressView.js?v=1.0"></script>
 </body>
 </html>

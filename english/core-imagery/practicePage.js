@@ -1,6 +1,6 @@
 (function(root){
   "use strict";
-  function init(doc,win,lessons,content,engine,art,speech,contrasts=[]){
+  function init(doc,win,lessons,content,engine,art,speech,contrasts=[],store,reviewStore){
     const $=id=>doc.getElementById(id);
     const app=$("practiceApp"),error=$("practiceError");
     if(!app)return;
@@ -12,6 +12,7 @@
       const choices=$("practiceChoices"),artBox=$("practiceArt"),feedback=$("practiceFeedback");
       const listen=$("practiceListening"),transcript=$("practiceTranscript"),listenHelp=$("practiceListenHelp"),play=$("practicePlay"),audioStatus=$("practiceAudioStatus");
       const reorder=$("practiceReorder"),placedBox=$("practicePlaced"),tokensBox=$("practiceTokens"),undo=$("practiceUndo"),clear=$("practiceClear"),submit=$("practiceSubmit"),next=$("practiceNext");
+      let roundId="",roundSaved=false,roundSequence=0;
       let activeLesson,activeData,deck=[],at=0,answers=[],locked=false,selectedTokens=[],usedTextHint=false;
       const q=()=>deck[at];
       const addOption=(select,value,text)=>{
@@ -169,10 +170,22 @@
           const ids=selectedIds();if(ids.length<2)return;
           deck=engine.createCrossRound(lessons,content,ids,contrasts,kindSelect.value,sizeSelect.value);
         }else deck=engine.createRound(activeLesson,activeData,kindSelect.value,sizeSelect.value);
+        roundId=Date.now().toString(36)+"-"+(++roundSequence)+"-"+Math.random().toString(36).slice(2);roundSaved=false;
         at=0;answers=[];setScreen(running);draw();
       }
       function showResult(){
         const summary=engine.summary(answers);
+        if(!roundSaved&&answers.length===deck.length){
+          roundSaved=true;
+          let ok=!!store?.recordRound({id:roundId,mode:cross?"cross":"single",lessons:[...new Set(deck.flatMap(q=>q.crossLessons||[q.lesson]))],kind:kindSelect.value,answers});
+          let wrongOK=!!reviewStore;
+          for(const a of answers.filter(r=>!r.correct)){
+            const q=deck.find(q=>q.id===a.id);
+            const passage=[q.hint,q.art?.alt?"圖片："+q.art.alt:"",q.choices?"選項："+q.choices.map(c=>c.art?.alt||c.label).join("；"):"",q.tokens?"待排列："+q.tokens.map(t=>t.text).join(" / "):""].filter(Boolean).join("\n");
+            if(!reviewStore?.record("core-imagery",a.id,[q.prompt,q.secondary].filter(Boolean).join(" — "),a.answer,a.explanation,passage,a.userAnswer,q.audio||""))wrongOK=false;
+          }
+          if($("practiceSaveStatus"))$("practiceSaveStatus").textContent=ok&&wrongOK?"已保存本輪學習紀錄及錯題。":"部分紀錄未能儲存，請確認瀏覽器儲存空間或權限。";
+        }
         setScreen(result);
         $("practiceSummary").textContent=`${cross?"跨課綜合":activeLesson.word}：答對 ${summary.correct} / ${summary.total} 題（${summary.accuracy}%），答錯 ${summary.wrong} 題。`;
         const help=answers.filter(r=>r.usedTextHint).length;
@@ -262,5 +275,5 @@
   }
   const api={init};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
-  else init(root.document,root,root.CoreImageryCards,root.CoreImageryPracticeData,root.CoreImageryPracticeEngine,root.CoreImageryArt,root.CoreImagerySpeech,root.CoreImageryCrossData);
+  else init(root.document,root,root.CoreImageryCards,root.CoreImageryPracticeData,root.CoreImageryPracticeEngine,root.CoreImageryArt,root.CoreImagerySpeech,root.CoreImageryCrossData,root.CoreImageryProgress,typeof EnglishReview!=="undefined"?EnglishReview:null);
 })(typeof window!=="undefined"?window:globalThis);
