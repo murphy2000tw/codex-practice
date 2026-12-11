@@ -16,7 +16,7 @@ const flashPage=read("flashcards.html");
 assert.match(read("index.html"),/href="flashcards.html"/);
 assert.match(read("index.html"),/02<\/span>\s*<h2[^>]+>圖像複習卡/);
 assert.match(flashPage,/id="flashcardAnswer" hidden/);
-for(const script of ["../listeningPlaybackDelay.js","coreImagerySpeech.js","flashcardData.js","flashcardArt.js","flashcardPage.js"])assert.ok(flashPage.includes(`src="${script}?v=1.0"`));
+for(const script of ["../listeningPlaybackDelay.js","coreImagerySpeech.js","flashcardData.js","flashcardArt.js","flashcardPage.js"])assert.ok(flashPage.includes(`src="${script}?v=${script==="flashcardPage.js"?"1.1":"1.0"}"`));
 const sourceExamples=[];
 for(const [index,lesson] of lessons.entries()) {
   assert.equal(lesson.lesson,index+1);

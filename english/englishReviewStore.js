@@ -12,10 +12,10 @@ const EnglishReview = (() => {
     const s=load(); if(Object.hasOwn(s.words,id))delete s.words[id];else s.words[id]=new Date().toISOString();
     return save(s);
   }
-  function record(category,id,question,answer,explanation="",passage="",userAnswer=""){
+  function record(category,id,question,answer,explanation="",passage="",userAnswer="",audio=""){
     if(!id||!category||!question||!answer)return false;
     const s=load(),k="extra:"+category+":"+id,old=object(s.extra[k]);
-    s.extra[k]={category,id,question:String(question),answer:String(answer),explanation:String(explanation||""),passage:String(passage||""),userAnswer:String(userAnswer||""),wrongCount:count(old.wrongCount)+1,date:new Date().toISOString()};
+    s.extra[k]={category,id,question:String(question),answer:String(answer),explanation:String(explanation||""),passage:String(passage||""),userAnswer:String(userAnswer||""),audio:String(audio||""),wrongCount:count(old.wrongCount)+1,date:new Date().toISOString()};
     return save(s);
   }
   function listWords(vocab){
