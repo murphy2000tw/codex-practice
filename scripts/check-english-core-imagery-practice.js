@@ -21,7 +21,7 @@ assert.match(html,/id="practiceReorder"[^>]*hidden/);
 assert.match(html,/id="practiceListening"[^>]*hidden/);
 assert.match(html,/id="practiceTranscript"[^>]*hidden/);
 assert.ok(!/localStorage|EnglishReview|englishLearningProgress/.test(read("practicePage.js")));
-for(const script of ["../listeningPlaybackDelay.js","coreImagerySpeech.js","flashcardData.js","flashcardArt.js","practiceData.js","practiceEngine.js","practicePage.js"])assert.ok(html.includes(`src="${script}?v=1.0"`));
+for(const script of ["../listeningPlaybackDelay.js","coreImagerySpeech.js","flashcardData.js","flashcardArt.js","practiceData.js","practiceEngine.js","practicePage.js"])assert.ok(html.includes(`src="${script}?v=${["practiceEngine.js","practicePage.js"].includes(script)?"1.1":"1.0"}"`));
 for(let i=0;i<26;i++){
   const lesson=lessons[i],d=data[i];
   assert.equal(lesson.lesson,i+1);assert.equal(d.lesson,i+1);
