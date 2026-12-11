@@ -29,7 +29,7 @@ for (let n = 1; n <= words.length; n++) {
   assert.ok(html.includes(`<h1 lang="en">${word}</h1>`));
   assert.ok(html.includes(`data-lesson="${num(n)}"`));
   assert.ok(html.includes('name="viewport" content="width=device-width, initial-scale=1"'));
-  assert.ok(html.includes('core-imagery.css?v=1.1'));
+  assert.ok(html.includes('core-imagery.css?v=1.2'));
   assert.ok(html.includes('核心記憶：'));
   assert.equal(count(html, /data-example-id="/g), 30);
   assert.equal(count(html, /data-question-id="/g), 6);
