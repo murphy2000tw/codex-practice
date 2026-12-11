@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>圖像複習卡｜英文核心意象</title>
+  <link rel="stylesheet" href="../../style.css?v=2.7">
+  <link rel="stylesheet" href="core-imagery.css?v=1.1">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../../app-icon.png">
+  <link rel="icon" type="image/png" href="../../app-icon.png">
+</head>
+<body>
+  <main class="page-shell imagery-page">
+    <nav class="site-nav" aria-label="主選單"><a class="site-nav-link" href="../../">首頁</a><a class="site-nav-link" href="../">英文學習</a><a class="site-nav-link" href="./">核心意象</a><a class="site-nav-link is-active" href="flashcards.html" aria-current="page">圖像複習卡</a></nav>
+    <header class="hero imagery-hero">
+      <p class="eyebrow">English Core Imagery · Visual Flashcards</p>
+      <h1>圖像複習卡</h1>
+      <p class="hero-text">先觀察畫面、想出英文片語，再翻面聽發音與核對例句。每課 10 張圖卡，共 260 張。</p>
+    </header>
+    <noscript><p class="imagery-note">翻卡功能需要 JavaScript，仍可返回課程列表閱讀原教材。</p></noscript>
+    <section id="flashcardApp" class="imagery-section imagery-flash-app" hidden aria-label="圖像複習卡操作">
+      <div class="imagery-flash-settings">
+        <div><label for="flashcardLesson">選擇課程</label><select id="flashcardLesson"></select></div>
+        <div><label for="flashcardOrder">複習順序</label><select id="flashcardOrder"><option value="ordered">依序複習</option><option value="random">隨機複習</option></select></div>
+      </div>
+      <p id="flashcardCount" class="imagery-card-count" role="status"></p>
+      <progress id="flashcardProgress" max="10" value="1" aria-label="本輪卡片位置"></progress>
+      <article class="imagery-flash-card" aria-labelledby="flashcardHeading">
+        <h2 id="flashcardHeading" tabindex="-1">觀察圖片</h2>
+        <div id="flashcardArt" class="imagery-flash-art" role="img"></div>
+        <p id="flashcardPrompt" class="imagery-prompt">這張圖想表達什麼英文片語？</p>
+        <button id="flashcardFlip" class="answer-button imagery-flip-button" type="button" aria-expanded="false" aria-controls="flashcardAnswer">翻面看答案</button>
+        <section id="flashcardAnswer" hidden aria-label="圖卡答案">
+          <p id="flashcardPhrase" class="imagery-flash-phrase" lang="en"></p>
+          <p id="flashcardMeaning" class="imagery-flash-meaning"></p>
+          <div class="imagery-flash-example">
+            <p id="flashcardSentence" lang="en"></p>
+            <p id="flashcardTranslation"></p>
+          </div>
+          <div id="flashcardAudio"></div>
+        </section>
+      </article>
+      <div class="imagery-flash-navigation">
+        <button id="flashcardPrevious" class="secondary-button" type="button">上一張</button>
+        <button id="flashcardNext" class="answer-button" type="button">下一張</button>
+      </div>
+      <div class="imagery-flash-navigation">
+        <button id="flashcardRestart" class="secondary-button" type="button">重新開始本課</button>
+        <a id="flashcardLessonLink" class="secondary-button" href="01-on.html">返回本課教材</a>
+      </div>
+      <p class="imagery-note">這是圖像自我複習，沒有計分或自動記錄。每輪依選定順序顯示 10 張，每張都可以反覆翻面、重聽。</p>
+    </section>
+    <p id="flashcardError" class="imagery-note" role="status" hidden>圖卡載入失敗，請重新整理或返回課程列表。</p>
+    <a class="secondary-button" href="./">返回核心意象課程列表</a>
+  </main>
+  <script src="../listeningPlaybackDelay.js?v=1.0"></script>
+  <script src="coreImagerySpeech.js?v=1.0"></script>
+  <script src="flashcardData.js?v=1.0"></script>
+  <script src="flashcardArt.js?v=1.0"></script>
+  <script src="flashcardPage.js?v=1.0"></script>
+</body>
+</html>
