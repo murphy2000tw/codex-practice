@@ -30,16 +30,24 @@ function mountGrammarPage(){
   }
   function render(){
     const q=questions[index];el("grammarCount").textContent=(mode==="quiz"?"測驗":"練習")+"："+(index+1)+"/"+questions.length+"｜"+q.topic;
-    el("grammarQuestion").textContent=q.question;el("grammarFeedback").textContent="";el("grammarOptions").replaceChildren();el("grammarNext").disabled=true;
+    el("grammarQuestion").textContent=q.question;el("grammarFeedback").className="grammar-feedback";el("grammarFeedback").textContent="";el("grammarOptions").replaceChildren();el("grammarNext").disabled=true;
     el("grammarNext").textContent=index===questions.length-1?"完成":"下一題";
     for(const option of q.options){
       const b=node("button",option);b.type="button";b.className="grammar-choice";b.setAttribute("aria-pressed","false");
       b.addEventListener("click",()=>{
         if(!running||answers.length!==index)return;
         answers.push(option);
-        for(const control of el("grammarOptions").children){control.disabled=true;control.setAttribute("aria-pressed",String(control===b));}
+        for(const control of el("grammarOptions").children){
+          control.disabled=true;
+          control.setAttribute("aria-pressed",String(control===b));
+          if(mode!=="practice") continue;
+          if(control.textContent===q.answer) control.className+=" is-correct";
+          else if(control===b) control.className+=" is-wrong";
+        }
         if(mode==="practice"){
-          el("grammarFeedback").textContent=(option===q.answer?"答對！":"正確答案："+q.answer)+"。"+q.explanation;
+          const correct=option===q.answer;
+          el("grammarFeedback").className="grammar-feedback "+(correct?"is-correct":"is-wrong");
+          el("grammarFeedback").textContent=(correct?"答對！":"答錯了，正確答案是 "+q.answer+"。")+q.explanation;
         }else el("grammarFeedback").textContent="已作答，完成後顯示解析。";
         el("grammarNext").disabled=false;
       });el("grammarOptions").append(b);
@@ -57,7 +65,21 @@ function mountGrammarPage(){
     const saved=EnglishGrammarProgress.record({mode,topic:ENGLISH_GRAMMAR_TOPICS.find(t=>t.id===select.value)?.title||"綜合文法",total:questions.length,correct,seconds:Math.max(0,Math.floor((Date.now()-started)/1000))});
     if(typeof EnglishReview!=="undefined")questions.forEach((q,i)=>{if(q.answer!==answers[i])EnglishReview.record("grammar",q.id,q.question,q.answer,q.explanation,"",answers[i]);});
     el("grammarSummary").textContent="答對 "+correct+"/"+questions.length+"（"+Math.round(correct/questions.length*100)+"%）。"+(saved?"已保存成績。":"儲存失敗。");
-    el("grammarReview").replaceChildren(...questions.map((q,i)=>{const a=node("article","");a.className="grammar-review";a.append(node("h3",q.question),node("p","作答："+answers[i]+"｜正解："+q.answer),node("p",q.explanation));return a;}));
+    el("grammarReview").replaceChildren(...questions.map((q,i)=>{
+      const a=node("article","");
+      a.className="grammar-review";
+      const correct=answers[i]===q.answer;
+      const choice=node("p",(correct?"答對！":"答錯了。")+"你的答案："+answers[i]);
+      choice.className="answer-review "+(correct?"is-correct":"is-wrong");
+      a.append(node("h3",q.question),choice);
+      if(!correct){
+        const key=node("p","正確答案："+q.answer);
+        key.className="answer-review is-correct";
+        a.append(key);
+      }
+      a.append(node("p",q.explanation));
+      return a;
+    }));
     history();show("grammarResult");
   }
   select.addEventListener("change",lesson);el("grammarPractice").addEventListener("click",()=>start("practice"));el("grammarQuiz").addEventListener("click",()=>start("quiz"));

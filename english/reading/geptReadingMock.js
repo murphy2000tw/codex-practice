@@ -91,7 +91,17 @@ function mountReadingMock() {
       const article=node("article","");article.className="mock-review";
       article.append(node("h3",(i+1)+". "+q.question));
       if(q.passage){const p=node("p",q.passage);p.className="mock-passage";article.append(p);}
-      article.append(node("p","作答："+(answers.get(q.id)??"未答")+"｜正解："+q.answer),node("p",q.explanation));return article;
+      const correct=answers.get(q.id)===q.answer;
+      const choice=node("p",answers.has(q.id)?(correct?"答對！":"答錯了。")+"你的答案："+answers.get(q.id):"未答");
+      choice.className="answer-review "+(correct?"is-correct":"is-wrong");
+      article.append(choice);
+      if(!correct){
+        const key=node("p","正確答案："+q.answer);
+        key.className="answer-review is-correct";
+        article.append(key);
+      }
+      article.append(node("p",q.explanation));
+      return article;
     }));
     el("mockResult").querySelector("details").open=false;
     let saved=true;

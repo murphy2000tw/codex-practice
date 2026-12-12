@@ -1,0 +1,53 @@
+/* English answer states. Only pages with answer controls load these rules. */
+.is-correct,
+.imagery-choice.imagery-choice-correct {
+  --answer-border: #32834c;
+  --answer-bg: #edf8f1;
+  --answer-text: #205b38;
+}
+
+.is-wrong,
+.imagery-choice.imagery-choice-wrong {
+  --answer-border: #b93a37;
+  --answer-bg: #fff0ef;
+  --answer-text: #902420;
+}
+
+:is(.quiz-option, .quiz-feedback, .imagery-practice-feedback, .answer-review, .fill-blank-answer-input):is(.is-correct, .is-wrong),
+#grammarApp .grammar-choice:is(.is-correct, .is-wrong),
+#grammarFeedback:is(.is-correct, .is-wrong),
+.imagery-choice:is(.imagery-choice-correct, .imagery-choice-wrong) {
+  border: 2px solid var(--answer-border);
+  background: var(--answer-bg);
+  color: var(--answer-text);
+  opacity: 1;
+  box-shadow: none;
+}
+
+.imagery-choice:is(.imagery-choice-correct, .imagery-choice-wrong) .imagery-choice-letter,
+.quiz-option:is(.is-correct, .is-wrong) .gept-picture-letter { color: inherit; }
+
+.answer-review, #grammarFeedback:is(.is-correct, .is-wrong) {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+}
+
+/* Blue marks a selection only, with no indication of its correctness. */
+#grammarApp .grammar-choice[aria-pressed=true]:not(.is-correct):not(.is-wrong),
+#mockApp .mock-option[aria-pressed=true],
+#listeningContent .quiz-option[aria-pressed=true],
+#mockApp .mock-nav button.answered {
+  background: #eaf3ff;
+  color: #174575;
+  border: 2px solid #356ca5;
+  box-shadow: none;
+}
+
+#grammarApp .grammar-choice:disabled,
+.quiz-option:disabled, .imagery-choice:disabled, .fill-blank-answer-input:disabled {
+  opacity: 1;
+  -webkit-text-fill-color: currentColor;
+}

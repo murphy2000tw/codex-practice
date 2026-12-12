@@ -72,6 +72,7 @@ function getCurrentQuestion() {
 }
 
 function clearFeedback() {
+  answerInput.classList.remove("is-correct", "is-wrong");
   if (feedback) feedback.className = "quiz-feedback fill-blank-feedback";
   if (feedback) feedback.textContent = "";
   if (explanation) explanation.textContent = "";
@@ -231,6 +232,7 @@ function handleCheckAnswer() {
   recordResult(question, userAnswer, isCorrect ? "correct" : "wrong");
   answerInput.disabled = true;
   checkButton.disabled = true;
+  answerInput.classList.add(isCorrect ? "is-correct" : "is-wrong");
   feedback.className = `quiz-feedback fill-blank-feedback ${isCorrect ? "is-correct" : "is-wrong"}`;
   feedback.textContent = isCorrect ? "答對了！" : `答錯了，正確答案是：${question.answer}`;
   scheduleNextQuestion();
