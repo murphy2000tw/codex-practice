@@ -8,6 +8,7 @@
   <link rel="manifest" href="../../manifest.webmanifest">
   <title>學習進度｜英文學習</title>
   <link rel="stylesheet" href="../../style.css?v=1.9">
+  <link rel="stylesheet" href="mockTrends.css?v=1.0">
 </head>
 <body>
   <main class="page-shell">
@@ -20,7 +21,7 @@
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">English Progress</p>
       <h1 id="page-title">學習進度</h1>
-      <p class="hero-text">查看每天練習、測驗和各單元使用情形。</p>
+      <p class="hero-text">查看每日練習與各單元紀錄，或直接前往<a href="#mockTrends">模擬測驗成績與趨勢</a>。</p>
     </section>
 
     <section id="emptyProgressNotice" class="entry-section progress-empty-state" hidden>
@@ -34,6 +35,25 @@
       </div>
       <p id="todayNoData" class="progress-empty-message" hidden>今天還沒有學習紀錄，完成一次練習或測驗後就會出現在這裡。</p>
       <div id="todayProgressGrid" class="progress-stat-grid"></div>
+    </section>
+
+    <section class="entry-section" id="mockTrends" aria-labelledby="mockTrendsTitle">
+      <div class="category-header">
+        <h2 id="mockTrendsTitle">GEPT 初級模擬測驗成績與趨勢</h2>
+      </div>
+      <p>本機瀏覽器各自保留最近 50 次聽力和 20 次閱讀成績。正確率僅供練習參考，非官方量尺分數。</p>
+      <div class="mock-columns">
+        <article id="listeningTrends" aria-labelledby="listeningTrendsTitle">
+          <h3 id="listeningTrendsTitle">聽力模擬</h3>
+          <div id="listeningScores"></div>
+          <a class="secondary-button back-link" href="../listening/quiz.html?type=geptFullMock">前往聽力模擬</a>
+        </article>
+        <article id="readingTrends" aria-labelledby="readingTrendsTitle">
+          <h3 id="readingTrendsTitle">閱讀模擬</h3>
+          <div id="readingScores"></div>
+          <a class="secondary-button back-link" href="../reading/gept-mock.html">前往閱讀模擬</a>
+        </article>
+      </div>
     </section>
 
     <section class="entry-section" aria-labelledby="daily-progress-title">
@@ -139,5 +159,6 @@
   </script>
   <script src="../core-imagery/coreImageryProgress.js?v=1.0"></script>
   <script src="../core-imagery/progressView.js?v=1.0"></script>
+  <script src="mockTrends.js?v=1.0"></script>
 </body>
 </html>

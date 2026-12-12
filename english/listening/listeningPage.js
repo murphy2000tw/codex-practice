@@ -1509,13 +1509,21 @@ function getMockAvailableCounts() {
   }, {});
 }
 
+function createMockTrendsLink() {
+  const link = document.createElement("a");
+  link.className = "secondary-button back-link";
+  link.href = "../progress/#listeningTrends";
+  link.textContent = "查看聽力成績趨勢";
+  return link;
+}
+
 function renderMockHistory(container) {
   const results = loadMockResults();
   const history = document.createElement("div");
   history.className = "quiz-ready-details";
   const heading = document.createElement("h4");
   heading.textContent = "查看模擬測驗紀錄";
-  history.append(heading);
+  history.append(heading, createMockTrendsLink());
   if (!results.attempts.length) {
     const empty = document.createElement("p");
     empty.textContent = "目前尚無模擬測驗紀錄。";
@@ -1842,7 +1850,7 @@ function renderMockCompletePanel() {
   homeLink.className = "secondary-button";
   homeLink.href = getListeningEntryHref();
   homeLink.textContent = "回聽力入口頁";
-  actions.append(retryButton, homeLink);
+  actions.append(retryButton, createMockTrendsLink(), homeLink);
   card.append(title, summary, createMockSectionSummary(sectionStats), createMockResultList(), actions);
   listeningContent.replaceChildren(card);
 }
