@@ -44,6 +44,7 @@ function updateFillBlankPracticeStatus() {
 }
 
 function clearFillBlankPracticeFeedback() {
+  fillBlankPracticeElements.input.classList.remove("is-correct", "is-wrong");
   fillBlankPracticeElements.feedback.className = "quiz-feedback fill-blank-feedback";
   fillBlankPracticeElements.feedback.textContent = "";
   fillBlankPracticeElements.explanation.textContent = "";
@@ -95,6 +96,7 @@ function checkFillBlankPracticeAnswer() {
   fillBlankPracticeElements.check.disabled = true;
   fillBlankPracticeElements.next.disabled = false;
   fillBlankPracticeElements.next.textContent = fillBlankPracticeIndex >= fillBlankPracticeOrder.length - 1 ? "回到第一題" : "下一題";
+  fillBlankPracticeElements.input.classList.add(isCorrect ? "is-correct" : "is-wrong");
   fillBlankPracticeElements.feedback.className = `quiz-feedback fill-blank-feedback ${isCorrect ? "is-correct" : "is-wrong"}`;
   fillBlankPracticeElements.feedback.textContent = isCorrect ? "答對了！" : `答錯了，正確答案是：${question.answer}`;
   fillBlankPracticeElements.explanation.textContent = question.explanation || "";

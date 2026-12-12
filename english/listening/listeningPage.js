@@ -1740,7 +1740,11 @@ function handleMockAnswer(selectedButton, entry) {
     type: entry.type,
     result: isCorrect ? "correct" : "wrong",
   });
-  applyListeningAnswerFeedback(selectedButton, correctAnswer);
+  // Keep full mock answers private until the final review.
+  listeningContent.querySelectorAll(".gept-quiz-option").forEach(button => {
+    button.disabled = true;
+    button.setAttribute("aria-pressed", String(button === selectedButton));
+  });
 
   window.setTimeout(EnglishListeningPlayback.guard(() => {
     const nextIndex = mockQuestionIndex + 1;
@@ -1795,7 +1799,18 @@ function createMockResultList() {
     const correctAnswer = formatAnswerForReview(result.item, result.correctAnswer, result.type);
     const transcriptText = `${result.type === listeningTypeGeptPicture ? "聽力文字" : getMockTranscriptLabel(result.type)}：${result.question}｜`;
     const detail = document.createElement("span");
-    detail.textContent = `第 ${result.order} 題｜${result.sectionLabel}｜${transcriptText}你的答案：${userAnswer}｜正確答案：${correctAnswer}｜結果：${result.result === "correct" ? "答對" : "答錯，請確認正確答案"}`;
+    detail.textContent = `第 ${result.order} 題｜${result.sectionLabel}｜${transcriptText}`;
+    const correct = result.result === "correct";
+    const choice = document.createElement("span");
+    choice.className = "answer-review " + (correct ? "is-correct" : "is-wrong");
+    choice.textContent = (correct ? "答對！" : "答錯了。") + "你的答案：" + userAnswer;
+    detail.append(choice);
+    if (!correct) {
+      const key = document.createElement("span");
+      key.className = "answer-review is-correct";
+      key.textContent = "正確答案：" + correctAnswer;
+      detail.append(key);
+    }
     item.append(detail, createListeningResultReplayButton(result));
     list.append(item);
   });
