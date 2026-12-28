@@ -493,6 +493,7 @@ const CATEGORY_FILTERS = [
   { id: "adverb", label: "副詞", matches: ["副詞"] },
   { id: "number-counter", label: "數字／量詞", matches: ["數詞", "數量詞"] },
   { id: "expression", label: "表達句型", matches: ["感嘆詞"] },
+  { id: "suffix", label: "接尾詞", matches: ["接尾詞"] },
 ];
 const LEVEL_FILTERS = [
   { id: "all", label: "全部程度", level: null },
@@ -2643,8 +2644,10 @@ function getActiveCategory() {
   return CATEGORY_FILTERS.find((category) => category.id === activeCategoryId) ?? CATEGORY_FILTERS[0];
 }
 
+const VOCABULARY_LEVEL_FILTERS = [...LEVEL_FILTERS, { id: "supplemental", label: "補充", level: "補充" }];
+
 function getActiveLevel() {
-  return LEVEL_FILTERS.find((level) => level.id === activeLevelId) ?? LEVEL_FILTERS[0];
+  return VOCABULARY_LEVEL_FILTERS.find((level) => level.id === activeLevelId) ?? VOCABULARY_LEVEL_FILTERS[0];
 }
 
 function getActiveGrammarCategory() {
@@ -2724,6 +2727,8 @@ function wordMatchesSearch(word, query) {
     word.example,
     word.exampleKana,
     word.exampleMeaning,
+    ...(word.aliases ?? []),
+    ...(word.additionalExamples ?? []).flatMap(({ sentence, meaning }) => [sentence, meaning]),
   ];
 
   return searchableFields.some((field) => normalizeSearchText(field).includes(query));
@@ -2994,6 +2999,10 @@ function createCard(word, index) {
       ${createDetailRow("例句", word.example)}
       ${createDetailRow("例句假名", word.exampleKana)}
       ${createDetailRow("中文翻譯", word.exampleMeaning)}
+      ${createDetailRow("其他寫法", word.aliases?.join("、"))}
+      ${(word.additionalExamples ?? []).map(({ sentence, meaning }) =>
+        createDetailRow("補充例句", sentence) + createDetailRow("中文翻譯", meaning)
+      ).join("")}
     </div>
   `;
 
@@ -4577,7 +4586,7 @@ function renderCategoryFilters() {
     return button;
   });
 
-  const levelButtons = LEVEL_FILTERS.map((level) => {
+  const levelButtons = VOCABULARY_LEVEL_FILTERS.map((level) => {
     const button = createFilterButton(level.label, () => applyLevel(level.id));
     button.dataset.levelId = level.id;
     return button;
