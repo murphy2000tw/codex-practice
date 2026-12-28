@@ -1,0 +1,280 @@
+{
+  "sourceCommit": "927093f2b3c8f114c8c376720682704770cda3f8",
+  "baselineVocabulary": 3396,
+  "verbRelated": 587,
+  "inventory": [
+    {
+      "bank": "grammar",
+      "file": "grammar.json",
+      "items": 290,
+      "questions": 130
+    },
+    {
+      "bank": "reading",
+      "file": "japaneseReadingQuestions.js",
+      "items": 105,
+      "questions": 150
+    },
+    {
+      "bank": "listening",
+      "file": "script.js:JAPANESE_LISTENING_QUESTIONS",
+      "items": 100,
+      "questions": 100
+    },
+    {
+      "bank": "sentence",
+      "file": "japaneseSentenceCompositionQuestions.json",
+      "items": 60,
+      "questions": 60
+    },
+    {
+      "bank": "sho-sentence",
+      "file": "japanese/shoSenseiSentencePractice.json",
+      "items": 56,
+      "questions": 56
+    },
+    {
+      "bank": "jlpt-auto",
+      "file": "japaneseJlptVocabularyAutoQuestions.json",
+      "items": 72,
+      "questions": 72
+    },
+    {
+      "bank": "jlpt-semantic",
+      "file": "japaneseJlptVocabularySemanticQuestions.json",
+      "items": 36,
+      "questions": 36
+    },
+    {
+      "bank": "jlpt-grammar",
+      "file": "japaneseJlptGrammarFormSelectionQuestions.json",
+      "items": 24,
+      "questions": 24
+    },
+    {
+      "bank": "jlpt-legacy",
+      "file": "japaneseJlptVocabularyGrammarQuestions.json",
+      "items": 40,
+      "questions": 40
+    },
+    {
+      "bank": "jlpt-reading-n5",
+      "file": "japaneseJlptReadingN5Questions.json",
+      "items": 8,
+      "questions": 12
+    },
+    {
+      "bank": "jlpt-reading-n4",
+      "file": "japaneseJlptReadingQuestions.json",
+      "items": 105,
+      "questions": 150
+    }
+  ],
+  "uniqueSurfaceForms": 2284,
+  "confirmedExactAliasIds": 953,
+  "distinctStatuses": {
+    "grammar-element-or-homophone": 39,
+    "grammar-element": 5,
+    "reading": 258,
+    "unmatched": 285,
+    "exact": 952,
+    "fragment-or-single-word-review": 99,
+    "possible-inflection": 578,
+    "ambiguous-possible-inflection": 35,
+    "name": 16,
+    "alias": 2,
+    "ambiguous-reading": 9,
+    "instruction-or-grammar-review": 6
+  },
+  "byBank": {
+    "grammar": {
+      "occurrences": 5405,
+      "forms": 812,
+      "matchedIds": 322,
+      "status": {
+        "grammar-element-or-homophone": 2315,
+        "exact": 1124,
+        "possible-inflection": 580,
+        "unmatched": 554,
+        "ambiguous-possible-inflection": 97,
+        "fragment-or-single-word-review": 274,
+        "name": 9,
+        "alias": 12,
+        "instruction-or-grammar-review": 45,
+        "reading": 289,
+        "ambiguous-reading": 15,
+        "grammar-element": 91
+      }
+    },
+    "reading": {
+      "occurrences": 9922,
+      "forms": 1206,
+      "matchedIds": 630,
+      "status": {
+        "exact": 4210,
+        "grammar-element-or-homophone": 3423,
+        "name": 73,
+        "possible-inflection": 809,
+        "fragment-or-single-word-review": 302,
+        "grammar-element": 219,
+        "unmatched": 636,
+        "ambiguous-possible-inflection": 84,
+        "ambiguous-reading": 3,
+        "reading": 151,
+        "alias": 12
+      }
+    },
+    "listening": {
+      "occurrences": 590,
+      "forms": 274,
+      "matchedIds": 136,
+      "status": {
+        "exact": 190,
+        "grammar-element-or-homophone": 216,
+        "possible-inflection": 82,
+        "unmatched": 44,
+        "reading": 27,
+        "fragment-or-single-word-review": 21,
+        "ambiguous-possible-inflection": 5,
+        "alias": 1,
+        "grammar-element": 3,
+        "ambiguous-reading": 1
+      }
+    },
+    "sentence": {
+      "occurrences": 528,
+      "forms": 274,
+      "matchedIds": 121,
+      "status": {
+        "reading": 16,
+        "grammar-element-or-homophone": 197,
+        "exact": 165,
+        "unmatched": 38,
+        "possible-inflection": 73,
+        "ambiguous-possible-inflection": 12,
+        "name": 3,
+        "fragment-or-single-word-review": 16,
+        "grammar-element": 5,
+        "alias": 2,
+        "ambiguous-reading": 1
+      }
+    },
+    "sho-sentence": {
+      "occurrences": 244,
+      "forms": 99,
+      "matchedIds": 57,
+      "status": {
+        "exact": 88,
+        "grammar-element-or-homophone": 116,
+        "name": 4,
+        "possible-inflection": 22,
+        "unmatched": 6,
+        "fragment-or-single-word-review": 2,
+        "reading": 5,
+        "ambiguous-possible-inflection": 1
+      }
+    },
+    "jlpt-auto": {
+      "occurrences": 1228,
+      "forms": 486,
+      "matchedIds": 196,
+      "status": {
+        "exact": 331,
+        "grammar-element-or-homophone": 379,
+        "ambiguous-possible-inflection": 18,
+        "reading": 285,
+        "possible-inflection": 115,
+        "fragment-or-single-word-review": 41,
+        "unmatched": 48,
+        "ambiguous-reading": 7,
+        "grammar-element": 1,
+        "name": 1,
+        "alias": 2
+      }
+    },
+    "jlpt-semantic": {
+      "occurrences": 1782,
+      "forms": 436,
+      "matchedIds": 192,
+      "status": {
+        "exact": 612,
+        "grammar-element-or-homophone": 585,
+        "possible-inflection": 212,
+        "reading": 62,
+        "fragment-or-single-word-review": 67,
+        "unmatched": 214,
+        "grammar-element": 5,
+        "ambiguous-possible-inflection": 24,
+        "ambiguous-reading": 1
+      }
+    },
+    "jlpt-grammar": {
+      "occurrences": 432,
+      "forms": 180,
+      "matchedIds": 61,
+      "status": {
+        "exact": 103,
+        "possible-inflection": 70,
+        "unmatched": 36,
+        "grammar-element-or-homophone": 157,
+        "ambiguous-possible-inflection": 9,
+        "reading": 21,
+        "name": 2,
+        "fragment-or-single-word-review": 25,
+        "grammar-element": 9
+      }
+    },
+    "jlpt-legacy": {
+      "occurrences": 206,
+      "forms": 117,
+      "matchedIds": 36,
+      "status": {
+        "exact": 42,
+        "reading": 28,
+        "grammar-element-or-homophone": 80,
+        "fragment-or-single-word-review": 11,
+        "ambiguous-reading": 6,
+        "possible-inflection": 19,
+        "unmatched": 17,
+        "ambiguous-possible-inflection": 2,
+        "grammar-element": 1
+      }
+    },
+    "jlpt-reading-n5": {
+      "occurrences": 458,
+      "forms": 154,
+      "matchedIds": 17,
+      "status": {
+        "exact": 32,
+        "grammar-element-or-homophone": 166,
+        "possible-inflection": 47,
+        "fragment-or-single-word-review": 19,
+        "name": 2,
+        "unmatched": 24,
+        "reading": 150,
+        "ambiguous-reading": 6,
+        "grammar-element": 6,
+        "ambiguous-possible-inflection": 4,
+        "alias": 2
+      }
+    },
+    "jlpt-reading-n4": {
+      "occurrences": 8148,
+      "forms": 1176,
+      "matchedIds": 624,
+      "status": {
+        "exact": 3649,
+        "grammar-element-or-homophone": 2774,
+        "name": 71,
+        "possible-inflection": 628,
+        "fragment-or-single-word-review": 258,
+        "grammar-element": 141,
+        "unmatched": 412,
+        "ambiguous-possible-inflection": 75,
+        "ambiguous-reading": 2,
+        "reading": 128,
+        "alias": 10
+      }
+    }
+  }
+}
