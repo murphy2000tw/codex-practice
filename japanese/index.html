@@ -8,7 +8,7 @@
   <link rel="manifest" href="../manifest.webmanifest">
   <title>日文學習｜Marco and Vivi學習網</title>
   <meta name="japanese-layout-version" content="2.3">
-  <link rel="stylesheet" href="../style.css?v=2.20">
+  <link rel="stylesheet" href="../style.css?v=2.21">
   <link rel="stylesheet" href="shoSenseiSentencePractice.css?v=2">
 </head>
 <body data-japanese-layout-version="2.3">
@@ -35,7 +35,7 @@
         <button class="word-card entry-card japanese-main-entry-card" type="button" data-japanese-entry="vocabulary" aria-pressed="false">
           <span class="card-number">01</span>
           <h3 class="entry-card-title">單字</h3>
-          <p class="entry-card-text">瀏覽勝老師單字，或進行單字練習與測驗。</p>
+          <p class="entry-card-text">瀏覽單字，或進行單字練習與測驗。</p>
           <span class="entry-card-action">進入單字</span>
         </button>
         <button class="word-card entry-card japanese-main-entry-card" type="button" data-japanese-entry="kanaMenu" aria-pressed="false">
@@ -524,142 +524,27 @@
       <div>
         <p id="japanese-feature-eyebrow" class="eyebrow">Japanese Vocabulary</p>
         <h2 id="vocabulary-page-title">日文單字</h2>
-        <p id="japanese-feature-description" class="feature-page-description">瀏覽勝老師單字，或進行單字練習與測驗。</p>
+        <p id="japanese-feature-description" class="feature-page-description">瀏覽單字，或進行單字練習與測驗。</p>
       </div>
       <button class="secondary-button" type="button" data-japanese-back-home>返回日文首頁</button>
     </section>
 
     <section id="japaneseVocabularyMenuView" class="vocabulary-menu-view" data-japanese-vocabulary-view="menu" aria-labelledby="vocabulary-page-title">
       <div class="entry-grid vocabulary-menu-grid">
-        <button class="word-card entry-card japanese-main-entry-card vocabulary-menu-card" type="button" data-japanese-vocabulary-entry="sho-sensei">
-          <span class="card-number">01</span>
-          <h3 class="entry-card-title">勝老師單字</h3>
-          <p class="entry-card-text">日文單字庫</p>
-          <span class="entry-card-action">瀏覽單字</span>
-        </button>
-        <button class="word-card entry-card japanese-main-entry-card vocabulary-menu-card" type="button" data-japanese-vocabulary-entry="picture-quiz">
-          <span class="card-number">02</span>
-          <h3 class="entry-card-title">看圖選字練習</h3>
-          <p class="entry-card-text">看圖片，選出對應的日文單字。</p>
-          <span class="entry-card-action">開始練習</span>
-        </button>
         <button class="word-card entry-card japanese-main-entry-card vocabulary-menu-card" type="button" data-japanese-vocabulary-entry="practice">
-          <span class="card-number">03</span>
+          <span class="card-number">01</span>
           <h3 class="entry-card-title">單字練習</h3>
           <p class="entry-card-text">可瀏覽單字、搜尋、分類、複習例句。</p>
           <span class="entry-card-action">開始單字練習</span>
         </button>
         <button class="word-card entry-card japanese-main-entry-card vocabulary-menu-card" type="button" data-japanese-vocabulary-entry="quiz">
-          <span class="card-number">04</span>
+          <span class="card-number">02</span>
           <h3 class="entry-card-title">單字測驗</h3>
           <p class="entry-card-text">開始單字測驗，檢查記憶狀況。</p>
           <span class="entry-card-action">開始單字測驗</span>
         </button>
       </div>
     </section>
-
-    <section id="japaneseShoSenseiVocabularyView" data-japanese-vocabulary-view="sho-sensei" aria-labelledby="sho-sensei-vocabulary-title" hidden>
-      <button id="backToVocabularyMenuFromShoSensei" class="secondary-button vocabulary-back-menu-button" type="button">返回單字選單</button>
-      <h2 id="sho-sensei-vocabulary-title" tabindex="-1">勝老師單字</h2>
-      <div class="sho-sensei-filters">
-        <label class="filter-label" for="shoSenseiLessonFilter">
-          上課週次
-          <select id="shoSenseiLessonFilter" disabled>
-            <option value="latest">最新一週</option>
-            <option value="all">全部週次</option>
-            <option value="early">初期教材</option>
-          </select>
-        </label>
-        <label class="filter-label" for="shoSenseiUsageFilter">
-          詞類／用法
-          <select id="shoSenseiUsageFilter" disabled>
-            <option value="all">全部</option>
-          </select>
-        </label>
-      </div>
-      <div class="sho-sensei-overview">
-        <p id="shoSenseiVocabularyLoadStatus" class="category-count" role="status"></p>
-        <a href="images/sho-sensei/CREDITS.txt">圖片來源與授權</a>
-      </div>
-      <div id="shoSenseiVocabularyCards"></div>
-      <template id="shoSenseiVocabularyCardTemplate">
-        <article class="word-card sho-sensei-card">
-          <img alt="" width="384" height="240" loading="lazy" decoding="async">
-          <h4 lang="ja"></h4>
-          <p class="sho-sensei-kana" lang="ja"></p>
-          <p class="sho-sensei-meaning"></p>
-          <ul class="sho-sensei-examples" aria-label="例句" hidden></ul>
-          <button class="secondary-button sho-sensei-play-button" type="button">發音</button>
-          <p class="sho-sensei-speech-status" role="status"></p>
-        </article>
-      </template>
-    </section>
-
-    <div id="japaneseShoSenseiPictureQuizView" data-japanese-vocabulary-view="picture-quiz" hidden>
-      <p class="sho-picture-quiz-storage" data-picture-quiz-storage role="status"></p>
-      <section data-picture-quiz-exercise aria-labelledby="sho-sensei-picture-quiz-title">
-        <button class="secondary-button vocabulary-back-menu-button" type="button" data-picture-quiz-back>返回單字選單</button>
-        <div class="sho-picture-quiz-heading">
-          <h2 id="sho-sensei-picture-quiz-title" tabindex="-1">看圖選字練習</h2>
-          <button class="secondary-button" type="button" data-picture-quiz-open-history>歷史成績</button>
-        </div>
-        <div class="quiz-card sho-picture-quiz-card">
-          <p data-picture-quiz-progress role="status"></p>
-          <div data-picture-quiz-question hidden>
-            <p class="quiz-prompt-label" tabindex="-1">看圖片，選出對應的日文單字。</p>
-            <img alt="本題插圖" width="384" height="240">
-            <div class="sho-picture-quiz-options" data-picture-quiz-options></div>
-            <p data-picture-quiz-speech role="status"></p>
-            <p data-picture-quiz-feedback role="status"></p>
-          </div>
-          <div class="sho-picture-quiz-actions sho-picture-quiz-question-actions">
-            <button class="secondary-button" type="button" data-picture-quiz-restart hidden>重新開始</button>
-            <button class="answer-button" type="button" data-picture-quiz-next hidden>下一題</button>
-          </div>
-        </div>
-      </section>
-      <section data-picture-quiz-result aria-labelledby="sho-sensei-picture-result-title" hidden>
-        <button class="secondary-button vocabulary-back-menu-button" type="button" data-picture-quiz-back>返回單字選單</button>
-        <div class="quiz-card sho-picture-quiz-card">
-          <h2 id="sho-sensei-picture-result-title" tabindex="-1">本回成績</h2>
-          <p class="sho-picture-quiz-score" data-picture-quiz-score></p>
-          <div class="sho-picture-quiz-actions">
-            <button class="answer-button" type="button" data-picture-quiz-again>再練一回</button>
-            <button class="secondary-button" type="button" data-picture-quiz-open-history>歷史成績</button>
-          </div>
-          <h3>錯題回顧</h3>
-          <p data-picture-quiz-perfect hidden>全部答對</p>
-          <div class="sho-picture-quiz-records" data-picture-quiz-mistakes></div>
-        </div>
-      </section>
-      <section data-picture-quiz-history aria-labelledby="sho-sensei-picture-history-title" hidden>
-        <div class="feature-page-header">
-          <div>
-            <h2 id="sho-sensei-picture-history-title" tabindex="-1">歷史成績</h2>
-            <p class="feature-page-description">保留此瀏覽器最近完成的 20 筆成績。</p>
-          </div>
-          <button class="secondary-button" type="button" data-picture-quiz-history-back>返回上一層</button>
-        </div>
-        <p data-picture-quiz-no-history>尚無完成紀錄。完成一回看圖選字練習後，成績會顯示在這裡。</p>
-        <div class="sho-picture-quiz-records" data-picture-quiz-history-list></div>
-      </section>
-      <template data-picture-quiz-option>
-        <div class="sho-picture-quiz-option">
-          <button class="quiz-option" type="button" lang="ja"></button>
-          <button class="secondary-button sho-picture-quiz-listen" type="button">聽發音</button>
-        </div>
-      </template>
-      <template data-picture-quiz-mistake>
-        <article class="sentence-composition-card sho-picture-quiz-mistake">
-          <h4></h4>
-          <img alt="本題插圖" width="384" height="240" loading="lazy">
-          <p>你選的答案：<span lang="ja"></span></p>
-          <p>正確答案：<span lang="ja"></span></p>
-          <button class="secondary-button sho-picture-quiz-listen" type="button">聽發音</button>
-          <p class="sho-picture-quiz-review-speech" role="status"></p>
-        </article>
-      </template>
-    </div>
 
     <section id="japaneseGrammarMenuView" class="reading-menu-view" data-japanese-grammar-view="menu" aria-labelledby="grammar-menu-title" hidden>
       <div class="entry-grid reading-menu-grid">
@@ -864,10 +749,9 @@
     window.JAPANESE_JLPT_READING_N4_URL = "../japaneseJlptReadingQuestions.json?v=17c2";
   </script>
   <script src="../japaneseReadingQuestions.js?v=1.0"></script>
-  <script src="shoSenseiPictureQuiz.js?v=1.2"></script>
   <script src="shoSenseiSentencePractice.js?v=1"></script>
   <script src="shoSenseiSentenceExam.js?v=1"></script>
-  <script src="../script.js?v=4.28"></script>
+  <script src="../script.js?v=4.29"></script>
   <script src="kanaPractice.js?v=1.0"></script>
   <script src="hiraganaAudio.js?v=1.1"></script>
   <script src="hiraganaChartAudio.js?v=1.0"></script>

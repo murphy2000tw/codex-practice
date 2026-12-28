@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { chromium, devices } = require('playwright');
 const bank = require('../japanese/shoSenseiSentencePractice.json');
-const words = require('../japanese/shoSenseiVocabulary.json');
+const words = require('../vocabulary.json');
 const root = path.resolve(__dirname, '..');
 const sources = ['課本原句', '手寫原句', '新編例句'];
 const answer = q => (q.prefix || '') + q.parts.join('') + (q.suffix || '');
@@ -13,10 +13,7 @@ assert.deepEqual(sources.map(source => bank.filter(q => q.source === source).len
 assert.deepEqual(bank.filter(q => q.starIndex !== undefined).map(answer),
   ['私は教師ではありません。', '林さんも台中出身ですか。', 'リリーさんはイギリスから来ました。']);
 assert.ok(bank.some(q => answer(q) === '柔らかいまくらで寝ます。'));
-assert.equal(words.length, 343);
 assert.equal(new Set(words.map(w => w.id)).size, words.length);
-assert.equal(new Set(words.map(w => w.word)).size, words.length);
-assert.equal(words.filter(w => w.pictureQuizEligible).length, 145);
 assert.ok(words.some(w => w.word === '留学生'));
 
 (async () => {
@@ -94,12 +91,11 @@ assert.ok(words.some(w => w.word === '留学生'));
       assert.ok(await panel.isHidden());
       await page.goto('http://local-quiz.test/japanese/', {waitUntil:'domcontentloaded'});
       await page.locator('[data-japanese-entry="vocabulary"]').click();
-      await page.locator('[data-japanese-vocabulary-entry="sho-sensei"]').click();
-      await page.locator('#shoSenseiLessonFilter').selectOption('all');
-      const card=page.locator('[data-word-id="international-student"]');
-      assert.ok(await card.isVisible());
-      assert.equal(await card.locator('h4').innerText(),'留学生');
-      assert.equal(await card.locator('img').evaluate(async el=>{el.loading='eager';await el.decode();return el.naturalWidth;}),384);
+      await page.locator('[data-japanese-vocabulary-entry="practice"]').click();
+      await page.locator('#wordSearch').fill('留学生');
+      const word = page.locator('#vocabularyCards .japanese-word').filter({ hasText: /^留学生$/ });
+      await word.waitFor({ state: 'visible' });
+      assert.equal(await word.count(), 1);
       assert.deepEqual(errors,[]);
       console.log(`PASS ${opts.viewport.width}px: original and new questions, grading, filters, navigation, vocabulary`);
     } finally { await browser.close(); }

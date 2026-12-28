@@ -546,8 +546,6 @@ const quizPanel = document.querySelector("#quizPanel");
 const japaneseVocabularyMenuView = document.querySelector("#japaneseVocabularyMenuView");
 const japaneseVocabularyStudyView = document.querySelector("#japaneseVocabularyStudyView");
 const japaneseVocabularyEntryButtons = document.querySelectorAll("[data-japanese-vocabulary-entry]");
-const japaneseShoSenseiVocabularyView = document.querySelector("#japaneseShoSenseiVocabularyView");
-const japaneseShoSenseiPictureQuizView = document.querySelector("#japaneseShoSenseiPictureQuizView");
 const japaneseGrammarMenuView = document.querySelector("#japaneseGrammarMenuView");
 const japaneseGrammarEntryButtons = document.querySelectorAll("[data-japanese-grammar-entry]");
 const shoSenseiSentencePracticeView = document.querySelector("#shoSenseiSentencePracticeView");
@@ -726,14 +724,6 @@ function renderJapaneseView(view) {
   const normalizedView = normalizeJapaneseView(view);
   const nextView = getJapaneseViewElement(normalizedView) ? normalizedView : "home";
   const panelView = ["listeningMenu", "listeningPractice", "listeningQuiz"].includes(nextView) ? "listening" : (["reviewMenu", "vocabularyBook", "mistakeBook"].includes(nextView) ? "review" : nextView);
-  if (panelView !== "vocabulary" && japaneseShoSenseiVocabularyView && !japaneseShoSenseiVocabularyView.hidden) {
-    japaneseShoSenseiVocabularyView.hidden = true;
-    stopShoSenseiVocabularySpeech();
-  }
-  if (panelView !== "vocabulary" && japaneseShoSenseiPictureQuizView && !japaneseShoSenseiPictureQuizView.hidden) {
-    japaneseShoSenseiPictureQuizView.hidden = true;
-    shoSenseiPictureQuiz.close();
-  }
   if (currentJapaneseView === "listeningPractice" && panelView !== "listening") resetJapaneseListeningPractice();
   if (currentJapaneseView === "listeningQuiz" && panelView !== "listening") cancelJapaneseListeningSpeech("quiz");
   if (japaneseHiraganaPanel) japaneseHiraganaPanel.hidden = panelView !== "hiragana";
@@ -763,7 +753,7 @@ function renderJapaneseView(view) {
     japaneseFeatureTitle.textContent = isGrammarView ? "日文文法" : "日文單字";
     japaneseFeatureDescription.textContent = isGrammarView
       ? "文法區保留文法練習與文法測驗入口；練習模式可查看說明，測驗模式專注作答。"
-      : "瀏覽勝老師單字，或進行單字練習與測驗。";
+      : "瀏覽單字，或進行單字練習與測驗。";
   }
   if (japaneseReadingPanel) japaneseReadingPanel.hidden = panelView !== "reading";
   if (japaneseListeningPanel) japaneseListeningPanel.hidden = panelView !== "listening";
@@ -3404,7 +3394,7 @@ function switchGrammarQuizType(type) {
 
 function normalizeJapaneseVocabularyView(view) {
   if (view === "study" || view === "cards") return "practice";
-  if (["menu", "practice", "quiz", "sho-sensei", "picture-quiz", "sentence-composition-practice", "sentence-composition-quiz"].includes(view)) return view;
+  if (["menu", "practice", "quiz"].includes(view)) return view;
   return "menu";
 }
 
@@ -3413,17 +3403,6 @@ function renderJapaneseVocabularyView(view = japaneseVocabularyView) {
   const isMenuView = japaneseVocabularyView === "menu";
   const isPracticeView = japaneseVocabularyView === "practice";
   const isQuizView = japaneseVocabularyView === "quiz";
-
-  if (japaneseShoSenseiVocabularyView) {
-    const showShoSensei = japaneseVocabularyView === "sho-sensei" && currentJapaneseView === "vocabulary";
-    if (!showShoSensei && !japaneseShoSenseiVocabularyView.hidden) stopShoSenseiVocabularySpeech();
-    japaneseShoSenseiVocabularyView.hidden = !showShoSensei;
-  }
-  if (japaneseShoSenseiPictureQuizView) {
-    const showPictureQuiz = japaneseVocabularyView === "picture-quiz" && currentJapaneseView === "vocabulary";
-    if (!showPictureQuiz && !japaneseShoSenseiPictureQuizView.hidden) shoSenseiPictureQuiz.close();
-    japaneseShoSenseiPictureQuizView.hidden = !showPictureQuiz;
-  }
 
   if (japaneseVocabularyMenuView) {
     japaneseVocabularyMenuView.hidden = !isMenuView || currentJapaneseView !== "vocabulary";
@@ -3505,186 +3484,6 @@ function returnToJapaneseGrammarMenu() {
   activeMode = "grammar";
   resetJapaneseSentenceCompositionState();
   renderJapaneseGrammarView("menu");
-}
-
-const shoSenseiVocabularySpeechController = japaneseShoSenseiVocabularyView
-  ? createJapaneseGeneralListeningSpeechController(getJapaneseListeningSpeechProvider())
-  : null;
-let shoSenseiVocabularySpeechStatus = null;
-let shoSenseiVocabularyRequest = null;
-
-function stopShoSenseiVocabularySpeech() {
-  shoSenseiVocabularySpeechController?.cancel();
-  if (shoSenseiVocabularySpeechStatus) shoSenseiVocabularySpeechStatus.textContent = "";
-  shoSenseiVocabularySpeechStatus = null;
-}
-
-function playShoSenseiVocabularyWord(word, status) {
-  stopShoSenseiVocabularySpeech();
-  shoSenseiVocabularySpeechStatus = status;
-  shoSenseiVocabularySpeechController.requestPlayback(word.id, word.speechText, (state) => {
-    if (state === "preparing" || state === "waiting-voice") status.textContent = "準備發音…";
-    else if (state === "playing") status.textContent = "播放中…";
-    else if (state === "ended") status.textContent = "";
-    else status.textContent = "無法播放日文語音，請檢查裝置語音設定或再試一次。";
-  });
-}
-
-function getShoSenseiVocabulary() {
-  if (!shoSenseiVocabularyRequest) {
-    shoSenseiVocabularyRequest = fetch("./shoSenseiVocabulary.json?v=8").then((response) => {
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      return response.json();
-    }).catch((error) => {
-      shoSenseiVocabularyRequest = null;
-      throw error;
-    });
-  }
-  return shoSenseiVocabularyRequest;
-}
-
-function createShoSenseiVocabularyCard(word, template) {
-  const card = template.content.firstElementChild.cloneNode(true);
-  card.dataset.wordId = word.id;
-  const image = card.querySelector("img");
-  if (word.imagePath) image.src = word.imagePath;
-  else image.hidden = true;
-  card.querySelector("h4").textContent = [word.word, ...(word.variants || [])].join("／");
-  card.querySelector(".sho-sensei-kana").textContent = word.kana;
-  card.querySelector(".sho-sensei-meaning").textContent = word.meaning;
-  if (word.examples?.length) {
-    const examples = card.querySelector(".sho-sensei-examples");
-    for (const { sentence, meaning } of word.examples) {
-      const example = document.createElement("li");
-      const japanese = document.createElement("p");
-      japanese.lang = "ja";
-      japanese.textContent = sentence;
-      const chinese = document.createElement("p");
-      chinese.textContent = meaning;
-      example.append(japanese, chinese);
-      examples.append(example);
-    }
-    examples.hidden = false;
-  }
-  const button = card.querySelector("button");
-  button.setAttribute("aria-label", `發音：${word.word}`);
-  const status = card.querySelector(".sho-sensei-speech-status");
-  button.addEventListener("click", () => playShoSenseiVocabularyWord(word, status));
-  return card;
-}
-
-function createShoSenseiVocabularyView(view) {
-  const cards = view.querySelector("#shoSenseiVocabularyCards");
-  const status = view.querySelector("#shoSenseiVocabularyLoadStatus");
-  const template = view.querySelector("#shoSenseiVocabularyCardTemplate");
-  const lessonFilter = view.querySelector("#shoSenseiLessonFilter");
-  const usageFilter = view.querySelector("#shoSenseiUsageFilter");
-  let words;
-  let latestDate;
-  let visibleCards = new Map();
-
-  function renderCards() {
-    const lesson = lessonFilter.value === "latest" ? latestDate ?? "early" : lessonFilter.value;
-    const usage = usageFilter.value;
-    const categories = new Map();
-    const nextCards = new Map();
-    for (const word of words) {
-      if (usage !== "all" && word.usage !== usage) continue;
-      if (lesson === "early") {
-        if (!(word.isEarlyMaterial ?? !word.lessonDates?.length)) continue;
-      } else if (lesson !== "all" && !word.lessonDates?.includes(lesson)) {
-        continue;
-      }
-
-      const card = visibleCards.get(word.id) ?? createShoSenseiVocabularyCard(word, template);
-      nextCards.set(word.id, card);
-      if (!categories.has(word.category)) categories.set(word.category, []);
-      categories.get(word.category).push(card);
-    }
-
-    const playingCard = shoSenseiVocabularySpeechStatus?.closest(".sho-sensei-card");
-    if (playingCard && !nextCards.has(playingCard.dataset.wordId)) stopShoSenseiVocabularySpeech();
-
-    const sections = document.createDocumentFragment();
-    for (const [category, matchingCards] of categories) {
-      const section = document.createElement("section");
-      section.className = "sho-sensei-category";
-      const heading = document.createElement("h3");
-      heading.textContent = category;
-      const grid = document.createElement("div");
-      grid.className = "cards-grid";
-      grid.append(...matchingCards);
-      section.append(heading, grid);
-      sections.append(section);
-    }
-    cards.replaceChildren(sections);
-    visibleCards = nextCards;
-    status.textContent = nextCards.size ? `共 ${nextCards.size} 張卡片` : "共 0 張卡片，請調整篩選條件。";
-  }
-
-  lessonFilter.addEventListener("change", renderCards);
-  usageFilter.addEventListener("change", renderCards);
-
-  return async function open() {
-    lessonFilter.value = "latest";
-    usageFilter.value = "all";
-    if (words) {
-      renderCards();
-      return;
-    }
-    if (cards.getAttribute("aria-busy") === "true") return;
-
-    cards.setAttribute("aria-busy", "true");
-    status.textContent = "正在載入單字…";
-    try {
-      words = await getShoSenseiVocabulary();
-      const dates = [...new Set(words.flatMap((word) => word.lessonDates ?? []))].sort().reverse();
-      latestDate = dates[0];
-      const earlyOption = lessonFilter.options[lessonFilter.options.length - 1];
-      for (const date of dates) lessonFilter.add(new Option(date, date), earlyOption);
-
-      const usages = new Set(words.map((word) => word.usage));
-      const usageLabels = CATEGORY_FILTERS.slice(1).map(({ label }) => label)
-        .concat("代名詞", "時間詞", "會話短句", "接尾詞");
-      for (const label of usageLabels) {
-        if (usages.has(label)) usageFilter.add(new Option(label, label));
-      }
-
-      renderCards();
-      lessonFilter.disabled = false;
-      usageFilter.disabled = false;
-    } catch (_error) {
-      status.textContent = "無法載入單字，請返回單字選單後再試。";
-    } finally {
-      cards.removeAttribute("aria-busy");
-    }
-  };
-}
-
-const openShoSenseiVocabulary = japaneseShoSenseiVocabularyView
-  ? createShoSenseiVocabularyView(japaneseShoSenseiVocabularyView)
-  : null;
-
-const shoSenseiPictureQuiz = japaneseShoSenseiPictureQuizView ? createShoSenseiPictureQuiz(japaneseShoSenseiPictureQuizView, {
-  loadWords: getShoSenseiVocabulary,
-  shuffle: shuffleJapaneseJlptArray,
-  playWord: playShoSenseiVocabularyWord,
-  stopSpeech: stopShoSenseiVocabularySpeech,
-  onBack() {
-    returnToJapaneseVocabularyMenu();
-    japaneseVocabularyMenuView.querySelector('[data-japanese-vocabulary-entry="picture-quiz"]').focus();
-  },
-}) : null;
-
-if (japaneseShoSenseiVocabularyView) {
-  japaneseShoSenseiVocabularyView.querySelector("#backToVocabularyMenuFromShoSensei").addEventListener("click", () => {
-    returnToJapaneseVocabularyMenu();
-    japaneseVocabularyMenuView.querySelector('[data-japanese-vocabulary-entry="sho-sensei"]').focus();
-  });
-  window.addEventListener("pagehide", stopShoSenseiVocabularySpeech);
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) stopShoSenseiVocabularySpeech();
-  });
 }
 
 function openJapaneseVocabularyPractice() {
@@ -4715,17 +4514,6 @@ if (backToGrammarMenuFromSentenceCompositionButton) {
 japaneseVocabularyEntryButtons.forEach((button) => {
   button.addEventListener("click", (event) => {
     event.preventDefault();
-    if (button.dataset.japaneseVocabularyEntry === "sho-sensei") {
-      renderJapaneseVocabularyView("sho-sensei");
-      japaneseShoSenseiVocabularyView.querySelector("#sho-sensei-vocabulary-title").focus();
-      openShoSenseiVocabulary();
-      return;
-    }
-    if (button.dataset.japaneseVocabularyEntry === "picture-quiz") {
-      renderJapaneseVocabularyView("picture-quiz");
-      shoSenseiPictureQuiz.start();
-      return;
-    }
     if (button.dataset.japaneseVocabularyEntry === "quiz") {
       openJapaneseVocabularyQuiz();
       return;
