@@ -391,7 +391,10 @@
     "partOfSpeech": "名詞",
     "example": "友達と話します。",
     "exampleKana": "ともだちとはなします。",
-    "exampleMeaning": "和朋友說話。"
+    "exampleMeaning": "和朋友說話。",
+    "aliases": [
+      "友だち"
+    ]
   },
   {
     "id": 36,
@@ -2813,7 +2816,10 @@
     "partOfSpeech": "動詞",
     "example": "電気をつけます。",
     "exampleKana": "でんきをつけます。",
-    "exampleMeaning": "開燈。"
+    "exampleMeaning": "開燈。",
+    "aliases": [
+      "付ける"
+    ]
   },
   {
     "id": 252,
@@ -10508,7 +10514,10 @@
     "partOfSpeech": "疑問詞",
     "example": "これは何ですか。",
     "exampleKana": "これはなんですか。",
-    "exampleMeaning": "這是什麼？"
+    "exampleMeaning": "這是什麼？",
+    "aliases": [
+      "なん"
+    ]
   },
   {
     "id": 939,
@@ -10849,7 +10858,10 @@
     "partOfSpeech": "い形容詞",
     "example": "これは良いです。",
     "exampleKana": "これはいいです。",
-    "exampleMeaning": "這個很好。"
+    "exampleMeaning": "這個很好。",
+    "aliases": [
+      "よい"
+    ]
   },
   {
     "id": 970,
@@ -11410,7 +11422,10 @@
     "partOfSpeech": "動詞",
     "example": "朝の電車はとても込みます。",
     "exampleKana": "あさのでんしゃはとてもこみます。",
-    "exampleMeaning": "早上的電車很擁擠。"
+    "exampleMeaning": "早上的電車很擁擠。",
+    "aliases": [
+      "混む"
+    ]
   },
   {
     "id": 1021,
@@ -13772,7 +13787,10 @@
     "partOfSpeech": "名詞",
     "example": "試験の申し込みをしました。",
     "exampleKana": "しけんのもうしこみをしました。",
-    "exampleMeaning": "完成了考試報名。"
+    "exampleMeaning": "完成了考試報名。",
+    "aliases": [
+      "申込"
+    ]
   },
   {
     "id": 1233,
@@ -37607,5 +37625,2104 @@
     "example": "彼女は大学の教授です。",
     "exampleKana": "",
     "exampleMeaning": "她是大學教授。"
+  },
+  {
+    "id": 3397,
+    "level": "補充",
+    "word": "本文",
+    "kana": "ほんぶん",
+    "meaning": "正文；本文",
+    "partOfSpeech": "名詞",
+    "example": "本文を読んでください。",
+    "exampleKana": "ほんぶんをよんでください。",
+    "exampleMeaning": "請閱讀本文。"
+  },
+  {
+    "id": 3398,
+    "level": "補充",
+    "word": "内容",
+    "kana": "ないよう",
+    "meaning": "內容",
+    "partOfSpeech": "名詞",
+    "example": "話の内容を確認します。",
+    "exampleKana": "はなしのないようをかくにんします。",
+    "exampleMeaning": "確認談話的內容。"
+  },
+  {
+    "id": 3399,
+    "level": "補充",
+    "word": "文章",
+    "kana": "ぶんしょう",
+    "meaning": "文章；文字篇章",
+    "partOfSpeech": "名詞",
+    "example": "短い文章を書きます。",
+    "exampleKana": "みじかいぶんしょうをかきます。",
+    "exampleMeaning": "寫一篇短文。"
+  },
+  {
+    "id": 3400,
+    "level": "補充",
+    "word": "最も",
+    "kana": "もっとも",
+    "meaning": "最；最為",
+    "partOfSpeech": "副詞",
+    "example": "これが最も安いです。",
+    "exampleKana": "これがもっともやすいです。",
+    "exampleMeaning": "這個是最便宜的。"
+  },
+  {
+    "id": 3401,
+    "level": "補充",
+    "word": "欲しい",
+    "kana": "ほしい",
+    "meaning": "想要",
+    "partOfSpeech": "い形容詞",
+    "example": "新しいかばんが欲しいです。",
+    "exampleKana": "あたらしいかばんがほしいです。",
+    "exampleMeaning": "我想要新的包包。",
+    "aliases": [
+      "ほしい"
+    ]
+  },
+  {
+    "id": 3402,
+    "level": "補充",
+    "word": "所",
+    "kana": "ところ",
+    "meaning": "地方；場所",
+    "partOfSpeech": "名詞",
+    "example": "静かな所に住んでいます。",
+    "exampleKana": "しずかなところにすんでいます。",
+    "exampleMeaning": "我住在安靜的地方。",
+    "aliases": [
+      "ところ"
+    ]
+  },
+  {
+    "id": 3403,
+    "level": "補充",
+    "word": "後",
+    "kana": "あと",
+    "meaning": "之後；後面",
+    "partOfSpeech": "名詞",
+    "example": "食事の後で散歩します。",
+    "exampleKana": "しょくじのあとでさんぽします。",
+    "exampleMeaning": "飯後散步。",
+    "aliases": [
+      "あと"
+    ]
+  },
+  {
+    "id": 3404,
+    "level": "補充",
+    "word": "表現",
+    "kana": "ひょうげん",
+    "meaning": "表達；表現；用語",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "この表現を覚えます。",
+    "exampleKana": "このひょうげんをおぼえます。",
+    "exampleMeaning": "學會這個表達方式。"
+  },
+  {
+    "id": 3405,
+    "level": "補充",
+    "word": "初めて",
+    "kana": "はじめて",
+    "meaning": "第一次",
+    "partOfSpeech": "副詞",
+    "example": "初めて日本へ行きます。",
+    "exampleKana": "はじめてにほんへいきます。",
+    "exampleMeaning": "第一次去日本。"
+  },
+  {
+    "id": 3406,
+    "level": "補充",
+    "word": "何時",
+    "kana": "なんじ",
+    "meaning": "幾點",
+    "partOfSpeech": "疑問詞",
+    "example": "今、何時ですか。",
+    "exampleKana": "いま、なんじですか。",
+    "exampleMeaning": "現在幾點？"
+  },
+  {
+    "id": 3407,
+    "level": "補充",
+    "word": "時刻",
+    "kana": "じこく",
+    "meaning": "時刻",
+    "partOfSpeech": "名詞",
+    "example": "電車の時刻を調べます。",
+    "exampleKana": "でんしゃのじこくをしらべます。",
+    "exampleMeaning": "查詢電車的時刻。"
+  },
+  {
+    "id": 3408,
+    "level": "補充",
+    "word": "パスポート",
+    "kana": "ぱすぽーと",
+    "meaning": "護照",
+    "partOfSpeech": "名詞",
+    "example": "旅行にはパスポートが必要です。",
+    "exampleKana": "りょこうにはぱすぽーとがひつようです。",
+    "exampleMeaning": "旅行需要護照。"
+  },
+  {
+    "id": 3409,
+    "level": "補充",
+    "word": "今夜",
+    "kana": "こんや",
+    "meaning": "今晚",
+    "partOfSpeech": "名詞",
+    "example": "今夜は早く寝ます。",
+    "exampleKana": "こんやははやくねます。",
+    "exampleMeaning": "今晚早點睡。"
+  },
+  {
+    "id": 3410,
+    "level": "補充",
+    "word": "閉店",
+    "kana": "へいてん",
+    "meaning": "結束營業；關店",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "店は午後八時に閉店します。",
+    "exampleKana": "みせはごごはちじにへいてんします。",
+    "exampleMeaning": "店家晚上八點打烊。"
+  },
+  {
+    "id": 3411,
+    "level": "補充",
+    "word": "開店",
+    "kana": "かいてん",
+    "meaning": "開門營業；開店",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "店は朝九時に開店します。",
+    "exampleKana": "みせはあさくじにかいてんします。",
+    "exampleMeaning": "店家早上九點開門營業。"
+  },
+  {
+    "id": 3412,
+    "level": "補充",
+    "word": "パック",
+    "kana": "ぱっく",
+    "meaning": "包裝盒；一盒",
+    "partOfSpeech": "名詞",
+    "example": "卵を一パック買います。",
+    "exampleKana": "たまごをいちぱっくかいます。",
+    "exampleMeaning": "買一盒雞蛋。"
+  },
+  {
+    "id": 3413,
+    "level": "補充",
+    "word": "もっと",
+    "kana": "もっと",
+    "meaning": "更加；更多",
+    "partOfSpeech": "副詞",
+    "example": "もっとゆっくり話してください。",
+    "exampleKana": "もっとゆっくりはなしてください。",
+    "exampleMeaning": "請說得再慢一點。"
+  },
+  {
+    "id": 3414,
+    "level": "補充",
+    "word": "行う",
+    "kana": "おこなう",
+    "meaning": "舉行；進行",
+    "partOfSpeech": "動詞",
+    "example": "学校で交流会を行います。",
+    "exampleKana": "がっこうでこうりゅうかいをおこないます。",
+    "exampleMeaning": "在學校舉行交流會。"
+  },
+  {
+    "id": 3415,
+    "level": "補充",
+    "word": "本棚",
+    "kana": "ほんだな",
+    "meaning": "書架",
+    "partOfSpeech": "名詞",
+    "example": "本を本棚に戻します。",
+    "exampleKana": "ほんをほんだなにもどします。",
+    "exampleMeaning": "把書放回書架。"
+  },
+  {
+    "id": 3416,
+    "level": "補充",
+    "word": "茶道",
+    "kana": "さどう",
+    "meaning": "茶道",
+    "partOfSpeech": "名詞",
+    "example": "茶道を習っています。",
+    "exampleKana": "さどうをならっています。",
+    "exampleMeaning": "正在學習茶道。"
+  },
+  {
+    "id": 3417,
+    "level": "補充",
+    "word": "筆者",
+    "kana": "ひっしゃ",
+    "meaning": "作者；撰文者",
+    "partOfSpeech": "名詞",
+    "example": "筆者の考えを読み取ります。",
+    "exampleKana": "ひっしゃのかんがえをよみとります。",
+    "exampleMeaning": "理解作者的想法。"
+  },
+  {
+    "id": 3418,
+    "level": "補充",
+    "word": "予報",
+    "kana": "よほう",
+    "meaning": "預報",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "天気予報を見ます。",
+    "exampleKana": "てんきよほうをみます。",
+    "exampleMeaning": "看天氣預報。"
+  },
+  {
+    "id": 3419,
+    "level": "補充",
+    "word": "おかげ",
+    "kana": "おかげ",
+    "meaning": "多虧；受惠於",
+    "partOfSpeech": "名詞",
+    "example": "先生のおかげで合格しました。",
+    "exampleKana": "せんせいのおかげでごうかくしました。",
+    "exampleMeaning": "多虧老師，我通過了考試。"
+  },
+  {
+    "id": 3420,
+    "level": "補充",
+    "word": "これから",
+    "kana": "これから",
+    "meaning": "從現在開始；接下來",
+    "partOfSpeech": "副詞",
+    "example": "これから昼ご飯を食べます。",
+    "exampleKana": "これからひるごはんをたべます。",
+    "exampleMeaning": "接下來要吃午餐。"
+  },
+  {
+    "id": 3421,
+    "level": "補充",
+    "word": "フラッシュ",
+    "kana": "ふらっしゅ",
+    "meaning": "閃光燈；閃光",
+    "partOfSpeech": "名詞",
+    "example": "フラッシュを使わないでください。",
+    "exampleKana": "ふらっしゅをつかわないでください。",
+    "exampleMeaning": "請不要使用閃光燈。"
+  },
+  {
+    "id": 3422,
+    "level": "補充",
+    "word": "まとめる",
+    "kana": "まとめる",
+    "meaning": "集中整理；彙整；合併",
+    "partOfSpeech": "動詞",
+    "example": "週末にまとめて買い物をします。",
+    "exampleKana": "しゅうまつにまとめてかいものをします。",
+    "exampleMeaning": "週末集中採買。"
+  },
+  {
+    "id": 3423,
+    "level": "補充",
+    "word": "まま",
+    "kana": "まま",
+    "meaning": "維持原來狀態",
+    "partOfSpeech": "名詞",
+    "example": "窓を開けたまま寝ました。",
+    "exampleKana": "まどをあけたままねました。",
+    "exampleMeaning": "窗戶開著就睡了。"
+  },
+  {
+    "id": 3424,
+    "level": "補充",
+    "word": "やめる",
+    "kana": "やめる",
+    "meaning": "停止；不再做",
+    "partOfSpeech": "動詞",
+    "example": "夜更かしをやめます。",
+    "exampleKana": "よふかしをやめます。",
+    "exampleMeaning": "不再熬夜。"
+  },
+  {
+    "id": 3425,
+    "level": "補充",
+    "word": "やる",
+    "kana": "やる",
+    "meaning": "做；進行",
+    "partOfSpeech": "動詞",
+    "example": "今日の宿題をやります。",
+    "exampleKana": "きょうのしゅくだいをやります。",
+    "exampleMeaning": "做今天的作業。"
+  },
+  {
+    "id": 3426,
+    "level": "補充",
+    "word": "以降",
+    "kana": "いこう",
+    "meaning": "以後；自此之後",
+    "partOfSpeech": "名詞",
+    "example": "午後三時以降に来てください。",
+    "exampleKana": "ごごさんじいこうにきてください。",
+    "exampleMeaning": "請下午三點以後來。"
+  },
+  {
+    "id": 3427,
+    "level": "補充",
+    "word": "屋内",
+    "kana": "おくない",
+    "meaning": "室內；屋內",
+    "partOfSpeech": "名詞",
+    "example": "雨の日は屋内で遊びます。",
+    "exampleKana": "あめのひはおくないであそびます。",
+    "exampleMeaning": "下雨天在室內玩。"
+  },
+  {
+    "id": 3428,
+    "level": "補充",
+    "word": "言う",
+    "kana": "いう",
+    "meaning": "說；表示",
+    "partOfSpeech": "動詞",
+    "example": "名前を言ってください。",
+    "exampleKana": "なまえをいってください。",
+    "exampleMeaning": "請說出姓名。"
+  },
+  {
+    "id": 3429,
+    "level": "補充",
+    "word": "思う",
+    "kana": "おもう",
+    "meaning": "想；認為",
+    "partOfSpeech": "動詞",
+    "example": "明日は晴れると思います。",
+    "exampleKana": "あしたははれるとおもいます。",
+    "exampleMeaning": "我想明天會放晴。"
+  },
+  {
+    "id": 3430,
+    "level": "補充",
+    "word": "次回",
+    "kana": "じかい",
+    "meaning": "下次",
+    "partOfSpeech": "名詞",
+    "example": "次回は金曜日です。",
+    "exampleKana": "じかいはきんようびです。",
+    "exampleMeaning": "下次是星期五。"
+  },
+  {
+    "id": 3431,
+    "level": "補充",
+    "word": "昼前",
+    "kana": "ひるまえ",
+    "meaning": "中午以前",
+    "partOfSpeech": "名詞",
+    "example": "昼前に駅へ行きます。",
+    "exampleKana": "ひるまえにえきへいきます。",
+    "exampleMeaning": "中午前去車站。"
+  },
+  {
+    "id": 3432,
+    "level": "補充",
+    "word": "曜日",
+    "kana": "ようび",
+    "meaning": "星期；一週中的某一天",
+    "partOfSpeech": "名詞",
+    "example": "曜日を確認します。",
+    "exampleKana": "ようびをかくにんします。",
+    "exampleMeaning": "確認星期幾。"
+  },
+  {
+    "id": 3433,
+    "level": "補充",
+    "word": "いただく",
+    "kana": "いただく",
+    "meaning": "領受；吃喝的謙讓語",
+    "partOfSpeech": "動詞",
+    "example": "先生から本をいただきました。",
+    "exampleKana": "せんせいからほんをいただきました。",
+    "exampleMeaning": "從老師那裡收到一本書。",
+    "aliases": [
+      "頂く"
+    ]
+  },
+  {
+    "id": 3434,
+    "level": "補充",
+    "word": "かかる",
+    "kana": "かかる",
+    "meaning": "花費（時間或金錢）；需要",
+    "partOfSpeech": "動詞",
+    "example": "駅まで十分かかります。",
+    "exampleKana": "えきまでじゅっぷんかかります。",
+    "exampleMeaning": "到車站需要十分鐘。",
+    "aliases": [
+      "掛かる"
+    ]
+  },
+  {
+    "id": 3435,
+    "level": "補充",
+    "word": "バッグ",
+    "kana": "ばっぐ",
+    "meaning": "包包；袋子",
+    "partOfSpeech": "名詞",
+    "example": "バッグに本を入れます。",
+    "exampleKana": "ばっぐにほんをいれます。",
+    "exampleMeaning": "把書放進包包裡。"
+  },
+  {
+    "id": 3436,
+    "level": "補充",
+    "word": "エコバッグ",
+    "kana": "えこばっぐ",
+    "meaning": "環保購物袋",
+    "partOfSpeech": "名詞",
+    "example": "買い物にエコバッグを持って行きます。",
+    "exampleKana": "かいものにえこばっぐをもっていきます。",
+    "exampleMeaning": "帶環保購物袋去買東西。"
+  },
+  {
+    "id": 3437,
+    "level": "補充",
+    "word": "干す",
+    "kana": "ほす",
+    "meaning": "晾曬",
+    "partOfSpeech": "動詞",
+    "example": "洗濯物を外に干します。",
+    "exampleKana": "せんたくものをそとにほします。",
+    "exampleMeaning": "把洗好的衣物晾在外面。"
+  },
+  {
+    "id": 3438,
+    "level": "補充",
+    "word": "置く",
+    "kana": "おく",
+    "meaning": "放置",
+    "partOfSpeech": "動詞",
+    "example": "机の上に本を置きます。",
+    "exampleKana": "つくえのうえにほんをおきます。",
+    "exampleMeaning": "把書放在桌上。"
+  },
+  {
+    "id": 3439,
+    "level": "補充",
+    "word": "当日",
+    "kana": "とうじつ",
+    "meaning": "當天",
+    "partOfSpeech": "名詞",
+    "example": "当日は早く来てください。",
+    "exampleKana": "とうじつははやくきてください。",
+    "exampleMeaning": "當天請早點來。"
+  },
+  {
+    "id": 3440,
+    "level": "補充",
+    "word": "別に",
+    "kana": "べつに",
+    "meaning": "另外；分開；並不特別（接否定）",
+    "partOfSpeech": "副詞",
+    "example": "別に置いてください。",
+    "exampleKana": "べつにおいてください。",
+    "exampleMeaning": "請分開放置。"
+  },
+  {
+    "id": 3441,
+    "level": "補充",
+    "word": "夜中",
+    "kana": "よなか",
+    "meaning": "半夜",
+    "partOfSpeech": "名詞",
+    "example": "夜中に目が覚めました。",
+    "exampleKana": "よなかにめがさめました。",
+    "exampleMeaning": "半夜醒來了。"
+  },
+  {
+    "id": 3442,
+    "level": "補充",
+    "word": "だめ",
+    "kana": "だめ",
+    "meaning": "不行；不可以",
+    "partOfSpeech": "な形容詞",
+    "example": "ここで走ってはだめです。",
+    "exampleKana": "ここではしってはだめです。",
+    "exampleMeaning": "不可以在這裡奔跑。",
+    "aliases": [
+      "駄目"
+    ]
+  },
+  {
+    "id": 3443,
+    "level": "補充",
+    "word": "よろしい",
+    "kana": "よろしい",
+    "meaning": "可以；好的（較禮貌）",
+    "partOfSpeech": "い形容詞",
+    "example": "こちらでよろしいですか。",
+    "exampleKana": "こちらでよろしいですか。",
+    "exampleMeaning": "選這個可以嗎？"
+  },
+  {
+    "id": 3444,
+    "level": "補充",
+    "word": "わけ",
+    "kana": "わけ",
+    "meaning": "理由；道理",
+    "partOfSpeech": "名詞",
+    "example": "遅れたわけを話します。",
+    "exampleKana": "おくれたわけをはなします。",
+    "exampleMeaning": "說明遲到的原因。",
+    "aliases": [
+      "訳"
+    ]
+  },
+  {
+    "id": 3445,
+    "level": "補充",
+    "word": "日帰り",
+    "kana": "ひがえり",
+    "meaning": "當天往返",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "日帰りで旅行します。",
+    "exampleKana": "ひがえりでりょこうします。",
+    "exampleMeaning": "當天往返旅行。"
+  },
+  {
+    "id": 3446,
+    "level": "補充",
+    "word": "目覚まし",
+    "kana": "めざまし",
+    "meaning": "鬧鐘；喚醒",
+    "partOfSpeech": "名詞",
+    "example": "目覚ましが鳴りました。",
+    "exampleKana": "めざましがなりました。",
+    "exampleMeaning": "鬧鐘響了。"
+  },
+  {
+    "id": 3447,
+    "level": "補充",
+    "word": "おにぎり",
+    "kana": "おにぎり",
+    "meaning": "飯糰",
+    "partOfSpeech": "名詞",
+    "example": "おにぎりを作ります。",
+    "exampleKana": "おにぎりをつくります。",
+    "exampleMeaning": "製作飯糰。"
+  },
+  {
+    "id": 3448,
+    "level": "補充",
+    "word": "くださる",
+    "kana": "くださる",
+    "meaning": "給予（尊敬語）",
+    "partOfSpeech": "動詞",
+    "example": "先生が本をくださいました。",
+    "exampleKana": "せんせいがほんをくださいました。",
+    "exampleMeaning": "老師給了我一本書。",
+    "aliases": [
+      "下さる"
+    ]
+  },
+  {
+    "id": 3449,
+    "level": "補充",
+    "word": "センター",
+    "kana": "せんたー",
+    "meaning": "中心；活動中心",
+    "partOfSpeech": "名詞",
+    "example": "運動センターへ行きます。",
+    "exampleKana": "うんどうせんたーへいきます。",
+    "exampleMeaning": "去運動中心。"
+  },
+  {
+    "id": 3450,
+    "level": "補充",
+    "word": "そこで",
+    "kana": "そこで",
+    "meaning": "於是；因此",
+    "partOfSpeech": "接続詞",
+    "example": "雨が降りました。そこで家に帰りました。",
+    "exampleKana": "あめがふりました。そこでいえにかえりました。",
+    "exampleMeaning": "下雨了，於是回家了。"
+  },
+  {
+    "id": 3451,
+    "level": "補充",
+    "word": "ただ",
+    "kana": "ただ",
+    "meaning": "只是；不過",
+    "partOfSpeech": "接続詞",
+    "example": "便利です。ただ、少し高いです。",
+    "exampleKana": "べんりです。ただ、すこしたかいです。",
+    "exampleMeaning": "很方便，不過有點貴。"
+  },
+  {
+    "id": 3452,
+    "level": "補充",
+    "word": "たばこ",
+    "kana": "たばこ",
+    "meaning": "香菸；菸草",
+    "partOfSpeech": "名詞",
+    "example": "ここではたばこを吸わないでください。",
+    "exampleKana": "ここではたばこをすわないでください。",
+    "exampleMeaning": "請不要在這裡吸菸。",
+    "aliases": [
+      "煙草"
+    ]
+  },
+  {
+    "id": 3453,
+    "level": "補充",
+    "word": "ちらし",
+    "kana": "ちらし",
+    "meaning": "傳單；廣告單",
+    "partOfSpeech": "名詞",
+    "example": "スーパーのちらしを見ます。",
+    "exampleKana": "すーぱーのちらしをみます。",
+    "exampleMeaning": "看超市的廣告傳單。",
+    "aliases": [
+      "チラシ"
+    ]
+  },
+  {
+    "id": 3454,
+    "level": "補充",
+    "word": "ほうき",
+    "kana": "ほうき",
+    "meaning": "掃把",
+    "partOfSpeech": "名詞",
+    "example": "ほうきで部屋を掃除します。",
+    "exampleKana": "ほうきでへやをそうじします。",
+    "exampleMeaning": "用掃把打掃房間。",
+    "aliases": [
+      "箒"
+    ]
+  },
+  {
+    "id": 3455,
+    "level": "補充",
+    "word": "ホール",
+    "kana": "ほーる",
+    "meaning": "大廳；會堂",
+    "partOfSpeech": "名詞",
+    "example": "ホールで発表します。",
+    "exampleKana": "ほーるではっぴょうします。",
+    "exampleMeaning": "在會堂發表。"
+  },
+  {
+    "id": 3456,
+    "level": "補充",
+    "word": "マット",
+    "kana": "まっと",
+    "meaning": "墊子",
+    "partOfSpeech": "名詞",
+    "example": "ヨガマットを使います。",
+    "exampleKana": "よがまっとをつかいます。",
+    "exampleMeaning": "使用瑜珈墊。"
+  },
+  {
+    "id": 3457,
+    "level": "補充",
+    "word": "一日中",
+    "kana": "いちにちじゅう",
+    "meaning": "一整天",
+    "partOfSpeech": "副詞",
+    "example": "一日中雨が降りました。",
+    "exampleKana": "いちにちじゅうあめがふりました。",
+    "exampleMeaning": "雨下了一整天。"
+  },
+  {
+    "id": 3458,
+    "level": "補充",
+    "word": "延びる",
+    "kana": "のびる",
+    "meaning": "延後；延長（時間或期限）",
+    "partOfSpeech": "動詞",
+    "example": "予定が来週に延びました。",
+    "exampleKana": "よていがらいしゅうにのびました。",
+    "exampleMeaning": "預定行程延期到下週。"
+  },
+  {
+    "id": 3459,
+    "level": "補充",
+    "word": "外す",
+    "kana": "はずす",
+    "meaning": "取下；移除",
+    "partOfSpeech": "動詞",
+    "example": "看板を外します。",
+    "exampleKana": "かんばんをはずします。",
+    "exampleMeaning": "取下招牌。"
+  },
+  {
+    "id": 3460,
+    "level": "補充",
+    "word": "環境",
+    "kana": "かんきょう",
+    "meaning": "環境",
+    "partOfSpeech": "名詞",
+    "example": "環境について考えます。",
+    "exampleKana": "かんきょうについてかんがえます。",
+    "exampleMeaning": "思考環境相關問題。"
+  },
+  {
+    "id": 3461,
+    "level": "補充",
+    "word": "誤り",
+    "kana": "あやまり",
+    "meaning": "錯誤",
+    "partOfSpeech": "名詞",
+    "example": "作文の誤りを直します。",
+    "exampleKana": "さくぶんのあやまりをなおします。",
+    "exampleMeaning": "修改作文裡的錯誤。"
+  },
+  {
+    "id": 3462,
+    "level": "補充",
+    "word": "行事",
+    "kana": "ぎょうじ",
+    "meaning": "活動；例行活動",
+    "partOfSpeech": "名詞",
+    "example": "学校の行事に参加します。",
+    "exampleKana": "がっこうのぎょうじにさんかします。",
+    "exampleMeaning": "參加學校活動。"
+  },
+  {
+    "id": 3463,
+    "level": "補充",
+    "word": "合わせる",
+    "kana": "あわせる",
+    "meaning": "配合；調整；合在一起",
+    "partOfSpeech": "動詞",
+    "example": "時計を時刻に合わせます。",
+    "exampleKana": "とけいをじこくにあわせます。",
+    "exampleMeaning": "將時鐘調到正確時間。"
+  },
+  {
+    "id": 3464,
+    "level": "補充",
+    "word": "今まで",
+    "kana": "いままで",
+    "meaning": "至今；一直到現在",
+    "partOfSpeech": "副詞",
+    "example": "今まで本当にありがとうございました。",
+    "exampleKana": "いままでほんとうにありがとうございました。",
+    "exampleMeaning": "一直以來真的非常感謝。"
+  },
+  {
+    "id": 3465,
+    "level": "補充",
+    "word": "混ぜる",
+    "kana": "まぜる",
+    "meaning": "混合；攪拌",
+    "partOfSpeech": "動詞",
+    "example": "材料をよく混ぜます。",
+    "exampleKana": "ざいりょうをよくまぜます。",
+    "exampleMeaning": "把材料充分攪拌。"
+  },
+  {
+    "id": 3466,
+    "level": "補充",
+    "word": "市立",
+    "kana": "しりつ",
+    "meaning": "市立",
+    "partOfSpeech": "名詞",
+    "example": "市立図書館へ行きます。",
+    "exampleKana": "しりつとしょかんへいきます。",
+    "exampleMeaning": "去市立圖書館。"
+  },
+  {
+    "id": 3467,
+    "level": "補充",
+    "word": "出かける",
+    "kana": "でかける",
+    "meaning": "出門；外出",
+    "partOfSpeech": "動詞",
+    "example": "朝早く出かけます。",
+    "exampleKana": "あさはやくでかけます。",
+    "exampleMeaning": "一早就出門。",
+    "aliases": [
+      "出掛ける"
+    ]
+  },
+  {
+    "id": 3468,
+    "level": "補充",
+    "word": "初め",
+    "kana": "はじめ",
+    "meaning": "起初；開頭",
+    "partOfSpeech": "名詞",
+    "example": "初めは難しかったです。",
+    "exampleKana": "はじめはむずかしかったです。",
+    "exampleMeaning": "一開始很難。"
+  },
+  {
+    "id": 3469,
+    "level": "補充",
+    "word": "初日",
+    "kana": "しょにち",
+    "meaning": "第一天",
+    "partOfSpeech": "名詞",
+    "example": "旅行の初日は京都へ行きます。",
+    "exampleKana": "りょこうのしょにちはきょうとへいきます。",
+    "exampleMeaning": "旅行的第一天去京都。"
+  },
+  {
+    "id": 3470,
+    "level": "補充",
+    "word": "小さな",
+    "kana": "ちいさな",
+    "meaning": "小小的（直接修飾名詞）",
+    "partOfSpeech": "連體詞",
+    "example": "小さな店に入りました。",
+    "exampleKana": "ちいさなみせにはいりました。",
+    "exampleMeaning": "走進一家小店。"
+  },
+  {
+    "id": 3471,
+    "level": "補充",
+    "word": "大きな",
+    "kana": "おおきな",
+    "meaning": "大大的（直接修飾名詞）",
+    "partOfSpeech": "連體詞",
+    "example": "大きな声で話します。",
+    "exampleKana": "おおきなこえではなします。",
+    "exampleMeaning": "大聲說話。"
+  },
+  {
+    "id": 3472,
+    "level": "補充",
+    "word": "焼きそば",
+    "kana": "やきそば",
+    "meaning": "日式炒麵",
+    "partOfSpeech": "名詞",
+    "example": "昼ご飯に焼きそばを食べます。",
+    "exampleKana": "ひるごはんにやきそばをたべます。",
+    "exampleMeaning": "午餐吃日式炒麵。"
+  },
+  {
+    "id": 3473,
+    "level": "補充",
+    "word": "心当たり",
+    "kana": "こころあたり",
+    "meaning": "線索；可能的對象；印象",
+    "partOfSpeech": "名詞",
+    "example": "心当たりがあれば連絡してください。",
+    "exampleKana": "こころあたりがあればれんらくしてください。",
+    "exampleMeaning": "如果有線索，請聯絡。"
+  },
+  {
+    "id": 3474,
+    "level": "補充",
+    "word": "正面",
+    "kana": "しょうめん",
+    "meaning": "正面",
+    "partOfSpeech": "名詞",
+    "example": "正面の入口で待ちます。",
+    "exampleKana": "しょうめんのいりぐちでまちます。",
+    "exampleMeaning": "在正面入口等待。"
+  },
+  {
+    "id": 3475,
+    "level": "補充",
+    "word": "代わり",
+    "kana": "かわり",
+    "meaning": "代替；替代者",
+    "partOfSpeech": "名詞",
+    "example": "母の代わりに買い物に行きます。",
+    "exampleKana": "ははのかわりにかいものにいきます。",
+    "exampleMeaning": "代替媽媽去購物。"
+  },
+  {
+    "id": 3476,
+    "level": "補充",
+    "word": "町内",
+    "kana": "ちょうない",
+    "meaning": "社區內；街區內",
+    "partOfSpeech": "名詞",
+    "example": "町内を掃除します。",
+    "exampleKana": "ちょうないをそうじします。",
+    "exampleMeaning": "打掃社區。"
+  },
+  {
+    "id": 3477,
+    "level": "補充",
+    "word": "店内",
+    "kana": "てんない",
+    "meaning": "店內",
+    "partOfSpeech": "名詞",
+    "example": "店内では静かにしてください。",
+    "exampleKana": "てんないではしずかにしてください。",
+    "exampleMeaning": "在店內請保持安靜。"
+  },
+  {
+    "id": 3478,
+    "level": "補充",
+    "word": "配送",
+    "kana": "はいそう",
+    "meaning": "配送；運送",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "荷物を配送します。",
+    "exampleKana": "にもつをはいそうします。",
+    "exampleMeaning": "配送包裹。"
+  },
+  {
+    "id": 3479,
+    "level": "補充",
+    "word": "部室",
+    "kana": "ぶしつ",
+    "meaning": "社團活動室",
+    "partOfSpeech": "名詞",
+    "example": "部室で友達を待ちます。",
+    "exampleKana": "ぶしつでともだちをまちます。",
+    "exampleMeaning": "在社團活動室等朋友。"
+  },
+  {
+    "id": 3480,
+    "level": "補充",
+    "word": "来店",
+    "kana": "らいてん",
+    "meaning": "來店；光臨",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "ご来店ありがとうございます。",
+    "exampleKana": "ごらいてんありがとうございます。",
+    "exampleMeaning": "感謝您的光臨。"
+  },
+  {
+    "id": 3481,
+    "level": "補充",
+    "word": "あんな",
+    "kana": "あんな",
+    "meaning": "那樣的（較遠的人事物）",
+    "partOfSpeech": "連體詞",
+    "example": "あんな店に行ってみたいです。",
+    "exampleKana": "あんなみせにいってみたいです。",
+    "exampleMeaning": "想去看看那樣的店。"
+  },
+  {
+    "id": 3482,
+    "level": "補充",
+    "word": "うどん",
+    "kana": "うどん",
+    "meaning": "烏龍麵",
+    "partOfSpeech": "名詞",
+    "example": "うどんを食べます。",
+    "exampleKana": "うどんをたべます。",
+    "exampleMeaning": "吃烏龍麵。"
+  },
+  {
+    "id": 3483,
+    "level": "補充",
+    "word": "キロ",
+    "kana": "きろ",
+    "meaning": "公斤；公里（依語境）",
+    "partOfSpeech": "數量詞",
+    "example": "荷物は二十キロです。",
+    "exampleKana": "にもつはにじゅっきろです。",
+    "exampleMeaning": "包裹重二十公斤。"
+  },
+  {
+    "id": 3484,
+    "level": "補充",
+    "word": "こう",
+    "kana": "こう",
+    "meaning": "這樣；如此",
+    "partOfSpeech": "副詞",
+    "example": "こう書いてください。",
+    "exampleKana": "こうかいてください。",
+    "exampleMeaning": "請這樣寫。"
+  },
+  {
+    "id": 3485,
+    "level": "補充",
+    "word": "頃",
+    "kana": "ころ",
+    "meaning": "時期；時候",
+    "partOfSpeech": "名詞",
+    "example": "子どもの頃、よく遊びました。",
+    "exampleKana": "こどものころ、よくあそびました。",
+    "exampleMeaning": "小時候經常玩耍。",
+    "aliases": [
+      "ころ"
+    ]
+  },
+  {
+    "id": 3486,
+    "level": "補充",
+    "word": "そば",
+    "kana": "そば",
+    "meaning": "旁邊；附近",
+    "partOfSpeech": "名詞",
+    "example": "川のそばに家があります。",
+    "exampleKana": "かわのそばにいえがあります。",
+    "exampleMeaning": "河邊有一間房子。",
+    "aliases": [
+      "側"
+    ]
+  },
+  {
+    "id": 3487,
+    "level": "補充",
+    "word": "直ちに",
+    "kana": "ただちに",
+    "meaning": "立即；立刻",
+    "partOfSpeech": "副詞",
+    "example": "直ちに電話してください。",
+    "exampleKana": "ただちにでんわしてください。",
+    "exampleMeaning": "請立即打電話。",
+    "aliases": [
+      "ただちに"
+    ]
+  },
+  {
+    "id": 3488,
+    "level": "補充",
+    "word": "なし",
+    "kana": "なし",
+    "meaning": "沒有；無",
+    "partOfSpeech": "名詞",
+    "example": "砂糖なしで飲みます。",
+    "exampleKana": "さとうなしでのみます。",
+    "exampleMeaning": "不加糖飲用。",
+    "aliases": [
+      "無し"
+    ]
+  },
+  {
+    "id": 3489,
+    "level": "補充",
+    "word": "従う",
+    "kana": "したがう",
+    "meaning": "遵從；依照",
+    "partOfSpeech": "動詞",
+    "example": "先生の指示に従います。",
+    "exampleKana": "せんせいのしじにしたがいます。",
+    "exampleMeaning": "遵從老師的指示。"
+  },
+  {
+    "id": 3490,
+    "level": "補充",
+    "word": "門",
+    "kana": "もん",
+    "meaning": "門；大門",
+    "partOfSpeech": "名詞",
+    "example": "学校の門で待ちます。",
+    "exampleKana": "がっこうのもんでまちます。",
+    "exampleMeaning": "在學校門口等待。"
+  },
+  {
+    "id": 3491,
+    "level": "補充",
+    "word": "よろしく",
+    "kana": "よろしく",
+    "meaning": "請多關照；妥善地",
+    "partOfSpeech": "副詞",
+    "example": "よろしくお願いします。",
+    "exampleKana": "よろしくおねがいします。",
+    "exampleMeaning": "請多多關照。"
+  },
+  {
+    "id": 3492,
+    "level": "補充",
+    "word": "隠す",
+    "kana": "かくす",
+    "meaning": "隱藏；藏起來",
+    "partOfSpeech": "動詞",
+    "example": "鍵を隠します。",
+    "exampleKana": "かぎをかくします。",
+    "exampleMeaning": "把鑰匙藏起來。"
+  },
+  {
+    "id": 3493,
+    "level": "補充",
+    "word": "延期",
+    "kana": "えんき",
+    "meaning": "延期；推遲",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "試合を延期します。",
+    "exampleKana": "しあいをえんきします。",
+    "exampleMeaning": "延後比賽。"
+  },
+  {
+    "id": 3494,
+    "level": "補充",
+    "word": "延長",
+    "kana": "えんちょう",
+    "meaning": "延長",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "会議の時間を延長します。",
+    "exampleKana": "かいぎのじかんをえんちょうします。",
+    "exampleMeaning": "延長會議時間。"
+  },
+  {
+    "id": 3495,
+    "level": "補充",
+    "word": "海外",
+    "kana": "かいがい",
+    "meaning": "海外；國外",
+    "partOfSpeech": "名詞",
+    "example": "海外で働きます。",
+    "exampleKana": "かいがいではたらきます。",
+    "exampleMeaning": "在海外工作。"
+  },
+  {
+    "id": 3496,
+    "level": "補充",
+    "word": "開始",
+    "kana": "かいし",
+    "meaning": "開始",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "授業を開始します。",
+    "exampleKana": "じゅぎょうをかいしします。",
+    "exampleMeaning": "開始上課。"
+  },
+  {
+    "id": 3497,
+    "level": "補充",
+    "word": "館内",
+    "kana": "かんない",
+    "meaning": "館內",
+    "partOfSpeech": "名詞",
+    "example": "館内では写真を撮れません。",
+    "exampleKana": "かんないではしゃしんをとれません。",
+    "exampleMeaning": "館內不能拍照。"
+  },
+  {
+    "id": 3498,
+    "level": "補充",
+    "word": "希望",
+    "kana": "きぼう",
+    "meaning": "希望；意願",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "参加を希望します。",
+    "exampleKana": "さんかをきぼうします。",
+    "exampleMeaning": "希望參加。"
+  },
+  {
+    "id": 3499,
+    "level": "補充",
+    "word": "休日",
+    "kana": "きゅうじつ",
+    "meaning": "休假日",
+    "partOfSpeech": "名詞",
+    "example": "休日は家で休みます。",
+    "exampleKana": "きゅうじつはいえでやすみます。",
+    "exampleMeaning": "休假日在家休息。"
+  },
+  {
+    "id": 3500,
+    "level": "補充",
+    "word": "許す",
+    "kana": "ゆるす",
+    "meaning": "允許；原諒",
+    "partOfSpeech": "動詞",
+    "example": "友達の失敗を許します。",
+    "exampleKana": "ともだちのしっぱいをゆるします。",
+    "exampleMeaning": "原諒朋友的失誤。"
+  },
+  {
+    "id": 3501,
+    "level": "補充",
+    "word": "広場",
+    "kana": "ひろば",
+    "meaning": "廣場",
+    "partOfSpeech": "名詞",
+    "example": "広場で待ち合わせます。",
+    "exampleKana": "ひろばでまちあわせます。",
+    "exampleMeaning": "在廣場碰面。"
+  },
+  {
+    "id": 3502,
+    "level": "補充",
+    "word": "購入",
+    "kana": "こうにゅう",
+    "meaning": "購買",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "切符を購入します。",
+    "exampleKana": "きっぷをこうにゅうします。",
+    "exampleMeaning": "購買車票。"
+  },
+  {
+    "id": 3503,
+    "level": "補充",
+    "word": "今さら",
+    "kana": "いまさら",
+    "meaning": "事到如今；現在才",
+    "partOfSpeech": "副詞",
+    "example": "今さら変更できません。",
+    "exampleKana": "いまさらへんこうできません。",
+    "exampleMeaning": "事到如今已經不能變更。"
+  },
+  {
+    "id": 3504,
+    "level": "補充",
+    "word": "施設",
+    "kana": "しせつ",
+    "meaning": "設施",
+    "partOfSpeech": "名詞",
+    "example": "施設を利用します。",
+    "exampleKana": "しせつをりようします。",
+    "exampleMeaning": "使用設施。"
+  },
+  {
+    "id": 3505,
+    "level": "補充",
+    "word": "修正",
+    "kana": "しゅうせい",
+    "meaning": "修正；修改",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "作文を修正します。",
+    "exampleKana": "さくぶんをしゅうせいします。",
+    "exampleMeaning": "修改作文。"
+  },
+  {
+    "id": 3506,
+    "level": "補充",
+    "word": "終了",
+    "kana": "しゅうりょう",
+    "meaning": "結束",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "会議は五時に終了します。",
+    "exampleKana": "かいぎはごじにしゅうりょうします。",
+    "exampleMeaning": "會議五點結束。"
+  },
+  {
+    "id": 3507,
+    "level": "補充",
+    "word": "助言",
+    "kana": "じょげん",
+    "meaning": "建議；忠告",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "先生に助言を求めます。",
+    "exampleKana": "せんせいにじょげんをもとめます。",
+    "exampleMeaning": "向老師尋求建議。"
+  },
+  {
+    "id": 3508,
+    "level": "補充",
+    "word": "小学生",
+    "kana": "しょうがくせい",
+    "meaning": "小學生",
+    "partOfSpeech": "名詞",
+    "example": "妹は小学生です。",
+    "exampleKana": "いもうとはしょうがくせいです。",
+    "exampleMeaning": "妹妹是小學生。"
+  },
+  {
+    "id": 3509,
+    "level": "補充",
+    "word": "少量",
+    "kana": "しょうりょう",
+    "meaning": "少量",
+    "partOfSpeech": "名詞",
+    "example": "水を少量入れます。",
+    "exampleKana": "みずをしょうりょういれます。",
+    "exampleMeaning": "加入少量的水。"
+  },
+  {
+    "id": 3510,
+    "level": "補充",
+    "word": "睡眠",
+    "kana": "すいみん",
+    "meaning": "睡眠",
+    "partOfSpeech": "名詞",
+    "example": "十分な睡眠が必要です。",
+    "exampleKana": "じゅうぶんなすいみんがひつようです。",
+    "exampleMeaning": "需要充足的睡眠。"
+  },
+  {
+    "id": 3511,
+    "level": "補充",
+    "word": "待ち合わせ",
+    "kana": "まちあわせ",
+    "meaning": "約定碰面",
+    "partOfSpeech": "名詞",
+    "example": "駅で待ち合わせをします。",
+    "exampleKana": "えきでまちあわせをします。",
+    "exampleMeaning": "約定在車站碰面。"
+  },
+  {
+    "id": 3512,
+    "level": "補充",
+    "word": "単語",
+    "kana": "たんご",
+    "meaning": "單字；詞彙",
+    "partOfSpeech": "名詞",
+    "example": "新しい単語を覚えます。",
+    "exampleKana": "あたらしいたんごをおぼえます。",
+    "exampleMeaning": "學習新的單字。"
+  },
+  {
+    "id": 3513,
+    "level": "補充",
+    "word": "お土産",
+    "kana": "おみやげ",
+    "meaning": "伴手禮；土產",
+    "partOfSpeech": "名詞",
+    "example": "友達にお土産を買います。",
+    "exampleKana": "ともだちにおみやげをかいます。",
+    "exampleMeaning": "買伴手禮給朋友。"
+  },
+  {
+    "id": 3514,
+    "level": "補充",
+    "word": "道順",
+    "kana": "みちじゅん",
+    "meaning": "路線；走法",
+    "partOfSpeech": "名詞",
+    "example": "駅までの道順を聞きます。",
+    "exampleKana": "えきまでのみちじゅんをききます。",
+    "exampleMeaning": "詢問到車站的走法。"
+  },
+  {
+    "id": 3515,
+    "level": "補充",
+    "word": "悩む",
+    "kana": "なやむ",
+    "meaning": "煩惱；苦惱",
+    "partOfSpeech": "動詞",
+    "example": "一人で悩まないでください。",
+    "exampleKana": "ひとりでなやまないでください。",
+    "exampleMeaning": "請不要獨自煩惱。"
+  },
+  {
+    "id": 3516,
+    "level": "補充",
+    "word": "評価",
+    "kana": "ひょうか",
+    "meaning": "評價；評估",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "作品を評価します。",
+    "exampleKana": "さくひんをひょうかします。",
+    "exampleMeaning": "評價作品。"
+  },
+  {
+    "id": 3517,
+    "level": "補充",
+    "word": "病気",
+    "kana": "びょうき",
+    "meaning": "疾病；生病",
+    "partOfSpeech": "名詞",
+    "example": "病気で学校を休みました。",
+    "exampleKana": "びょうきでがっこうをやすみました。",
+    "exampleMeaning": "因生病而請假沒去學校。"
+  },
+  {
+    "id": 3518,
+    "level": "補充",
+    "word": "不要",
+    "kana": "ふよう",
+    "meaning": "不需要的；多餘的",
+    "partOfSpeech": "な形容詞",
+    "example": "この紙は不要です。",
+    "exampleKana": "このかみはふようです。",
+    "exampleMeaning": "這張紙不需要了。"
+  },
+  {
+    "id": 3519,
+    "level": "補充",
+    "word": "風邪",
+    "kana": "かぜ",
+    "meaning": "感冒",
+    "partOfSpeech": "名詞",
+    "example": "風邪をひきました。",
+    "exampleKana": "かぜをひきました。",
+    "exampleMeaning": "感冒了。"
+  },
+  {
+    "id": 3520,
+    "level": "補充",
+    "word": "余る",
+    "kana": "あまる",
+    "meaning": "剩餘",
+    "partOfSpeech": "動詞",
+    "example": "材料が余りました。",
+    "exampleKana": "ざいりょうがあまりました。",
+    "exampleMeaning": "材料有剩餘。"
+  },
+  {
+    "id": 3521,
+    "level": "補充",
+    "word": "裏口",
+    "kana": "うらぐち",
+    "meaning": "後門",
+    "partOfSpeech": "名詞",
+    "example": "裏口から入ります。",
+    "exampleKana": "うらぐちからはいります。",
+    "exampleMeaning": "從後門進入。"
+  },
+  {
+    "id": 3522,
+    "level": "補充",
+    "word": "離れる",
+    "kana": "はなれる",
+    "meaning": "離開；相距",
+    "partOfSpeech": "動詞",
+    "example": "駅から離れた家に住んでいます。",
+    "exampleKana": "えきからはなれたいえにすんでいます。",
+    "exampleMeaning": "住在離車站較遠的房子裡。"
+  },
+  {
+    "id": 3523,
+    "level": "補充",
+    "word": "なる",
+    "kana": "なる",
+    "meaning": "變成；成為",
+    "partOfSpeech": "動詞",
+    "example": "春になると暖かくなります。",
+    "exampleKana": "はるになるとあたたかくなります。",
+    "exampleMeaning": "到了春天就會變暖。",
+    "aliases": [
+      "成る"
+    ]
+  },
+  {
+    "id": 3524,
+    "level": "補充",
+    "word": "できる",
+    "kana": "できる",
+    "meaning": "能夠；完成",
+    "partOfSpeech": "動詞",
+    "example": "一人で料理ができます。",
+    "exampleKana": "ひとりでりょうりができます。",
+    "exampleMeaning": "能夠一個人做菜。",
+    "aliases": [
+      "出来る"
+    ]
+  },
+  {
+    "id": 3525,
+    "level": "補充",
+    "word": "つもり",
+    "kana": "つもり",
+    "meaning": "打算；意圖",
+    "partOfSpeech": "名詞",
+    "example": "明日行くつもりです。",
+    "exampleKana": "あしたいくつもりです。",
+    "exampleMeaning": "打算明天去。"
+  },
+  {
+    "id": 3526,
+    "level": "補充",
+    "word": "ふた",
+    "kana": "ふた",
+    "meaning": "蓋子",
+    "partOfSpeech": "名詞",
+    "example": "ふたを閉めます。",
+    "exampleKana": "ふたをしめます。",
+    "exampleMeaning": "蓋上蓋子。",
+    "aliases": [
+      "蓋"
+    ]
+  },
+  {
+    "id": 3527,
+    "level": "補充",
+    "word": "うち",
+    "kana": "うち",
+    "meaning": "家裡；內部；……期間內",
+    "partOfSpeech": "名詞",
+    "example": "うちで昼ご飯を食べます。",
+    "exampleKana": "うちでひるごはんをたべます。",
+    "exampleMeaning": "在家裡吃午餐。",
+    "aliases": [
+      "内"
+    ]
+  },
+  {
+    "id": 3528,
+    "level": "補充",
+    "word": "～回",
+    "kana": "かい",
+    "meaning": "次；回（次數或場次）",
+    "partOfSpeech": "數量詞",
+    "example": "一回だけ見ました。",
+    "exampleKana": "いっかいだけみました。",
+    "exampleMeaning": "只看了一次。"
+  },
+  {
+    "id": 3529,
+    "level": "補充",
+    "word": "物",
+    "kana": "もの",
+    "meaning": "東西；物品",
+    "partOfSpeech": "名詞",
+    "example": "甘い物が好きです。",
+    "exampleKana": "あまいものがすきです。",
+    "exampleMeaning": "喜歡甜食。"
+  },
+  {
+    "id": 3530,
+    "level": "補充",
+    "word": "席",
+    "kana": "せき",
+    "meaning": "座位",
+    "partOfSpeech": "名詞",
+    "example": "席を予約します。",
+    "exampleKana": "せきをよやくします。",
+    "exampleMeaning": "預約座位。"
+  },
+  {
+    "id": 3531,
+    "level": "補充",
+    "word": "別",
+    "kana": "べつ",
+    "meaning": "另外；不同",
+    "partOfSpeech": "名詞/な形容詞",
+    "example": "別の箱に入れます。",
+    "exampleKana": "べつのはこにいれます。",
+    "exampleMeaning": "放進另一個箱子。"
+  },
+  {
+    "id": 3532,
+    "level": "補充",
+    "word": "～方",
+    "kana": "かた",
+    "meaning": "……的做法；方式（かた）",
+    "partOfSpeech": "接尾詞",
+    "example": "作り方を教えてください。",
+    "exampleKana": "つくりかたをおしえてください。",
+    "exampleMeaning": "請教我製作方法。"
+  },
+  {
+    "id": 3533,
+    "level": "補充",
+    "word": "便",
+    "kana": "びん",
+    "meaning": "班次；郵遞服務",
+    "partOfSpeech": "名詞",
+    "example": "普通の便で荷物を送ります。",
+    "exampleKana": "ふつうのびんでにもつをおくります。",
+    "exampleMeaning": "用普通郵遞寄送包裹。"
+  },
+  {
+    "id": 3534,
+    "level": "補充",
+    "word": "間",
+    "kana": "あいだ",
+    "meaning": "之間；期間",
+    "partOfSpeech": "名詞",
+    "example": "夏休みの間、日本語を勉強します。",
+    "exampleKana": "なつやすみのあいだ、にほんごをべんきょうします。",
+    "exampleMeaning": "暑假期間學習日文。"
+  },
+  {
+    "id": 3535,
+    "level": "補充",
+    "word": "時",
+    "kana": "とき",
+    "meaning": "時候；時間",
+    "partOfSpeech": "名詞",
+    "example": "家を出る時、鍵を確認します。",
+    "exampleKana": "いえをでるとき、かぎをかくにんします。",
+    "exampleMeaning": "出門時確認鑰匙。"
+  },
+  {
+    "id": 3536,
+    "level": "補充",
+    "word": "底",
+    "kana": "そこ",
+    "meaning": "底部",
+    "partOfSpeech": "名詞",
+    "example": "靴の底が濡れています。",
+    "exampleKana": "くつのそこがぬれています。",
+    "exampleMeaning": "鞋底濕了。"
+  },
+  {
+    "id": 3537,
+    "level": "補充",
+    "word": "誘い",
+    "kana": "さそい",
+    "meaning": "邀請",
+    "partOfSpeech": "名詞",
+    "example": "友達の誘いを受けました。",
+    "exampleKana": "ともだちのさそいをうけました。",
+    "exampleMeaning": "接受了朋友的邀請。"
+  },
+  {
+    "id": 3538,
+    "level": "補充",
+    "word": "読み聞かせ",
+    "kana": "よみきかせ",
+    "meaning": "朗讀給他人聽（如念故事給孩子聽）",
+    "partOfSpeech": "名詞",
+    "example": "図書館で読み聞かせをします。",
+    "exampleKana": "としょかんでよみきかせをします。",
+    "exampleMeaning": "在圖書館念故事給人聽。"
+  },
+  {
+    "id": 3539,
+    "level": "補充",
+    "word": "一つ",
+    "kana": "ひとつ",
+    "meaning": "一個",
+    "partOfSpeech": "數量詞",
+    "example": "パンを一つください。",
+    "exampleKana": "ぱんをひとつください。",
+    "exampleMeaning": "請給我一個麵包。"
+  },
+  {
+    "id": 3540,
+    "level": "補充",
+    "word": "二つ",
+    "kana": "ふたつ",
+    "meaning": "兩個",
+    "partOfSpeech": "數量詞",
+    "example": "りんごを二つ買います。",
+    "exampleKana": "りんごをふたつかいます。",
+    "exampleMeaning": "買兩顆蘋果。"
+  },
+  {
+    "id": 3541,
+    "level": "補充",
+    "word": "三つ",
+    "kana": "みっつ",
+    "meaning": "三個",
+    "partOfSpeech": "數量詞",
+    "example": "りんごを三つ買います。",
+    "exampleKana": "りんごをみっつかいます。",
+    "exampleMeaning": "買三顆蘋果。"
+  },
+  {
+    "id": 3542,
+    "level": "補充",
+    "word": "何人",
+    "kana": "なんにん",
+    "meaning": "幾個人",
+    "partOfSpeech": "疑問詞",
+    "example": "何人で来ますか。",
+    "exampleKana": "なんにんできますか。",
+    "exampleMeaning": "會有幾個人來？"
+  },
+  {
+    "id": 3543,
+    "level": "補充",
+    "word": "～週間",
+    "kana": "しゅうかん",
+    "meaning": "週；星期（期間）",
+    "partOfSpeech": "數量詞",
+    "example": "二週間休みます。",
+    "exampleKana": "にしゅうかんやすみます。",
+    "exampleMeaning": "休息兩週。"
+  },
+  {
+    "id": 3544,
+    "level": "補充",
+    "word": "～枚",
+    "kana": "まい",
+    "meaning": "張；片（薄平物品的助數詞）",
+    "partOfSpeech": "數量詞",
+    "example": "切符を二枚買います。",
+    "exampleKana": "きっぷをにまいかいます。",
+    "exampleMeaning": "買兩張票。"
+  },
+  {
+    "id": 3545,
+    "level": "補充",
+    "word": "～頃",
+    "kana": "ごろ",
+    "meaning": "大約……時；左右",
+    "partOfSpeech": "接尾詞",
+    "example": "七時ごろ帰ります。",
+    "exampleKana": "しちじごろかえります。",
+    "exampleMeaning": "大約七點回家。",
+    "aliases": [
+      "～ごろ"
+    ]
+  },
+  {
+    "id": 3546,
+    "level": "補充",
+    "word": "度",
+    "kana": "たび",
+    "meaning": "每次；每回",
+    "partOfSpeech": "名詞",
+    "example": "会うたびに話します。",
+    "exampleKana": "あうたびにはなします。",
+    "exampleMeaning": "每次見面都會聊天。",
+    "aliases": [
+      "たび"
+    ]
+  },
+  {
+    "id": 3547,
+    "level": "補充",
+    "word": "せい",
+    "kana": "せい",
+    "meaning": "原因；通常指不好的原因",
+    "partOfSpeech": "名詞",
+    "example": "雨のせいで遅れました。",
+    "exampleKana": "あめのせいでおくれました。",
+    "exampleMeaning": "因為下雨而遲到了。"
+  },
+  {
+    "id": 3548,
+    "level": "補充",
+    "word": "はず",
+    "kana": "はず",
+    "meaning": "按理應該；預期",
+    "partOfSpeech": "名詞",
+    "example": "明日は休みのはずです。",
+    "exampleKana": "あしたはやすみのはずです。",
+    "exampleMeaning": "明天應該是休假日。"
+  },
+  {
+    "id": 3549,
+    "level": "補充",
+    "word": "いっぱい",
+    "kana": "いっぱい",
+    "meaning": "滿滿地；直到某段時間為止",
+    "partOfSpeech": "副詞",
+    "example": "今月いっぱい使えません。",
+    "exampleKana": "こんげついっぱいつかえません。",
+    "exampleMeaning": "整個本月都無法使用。"
+  },
+  {
+    "id": 3550,
+    "level": "補充",
+    "word": "過ぎる",
+    "kana": "すぎる",
+    "meaning": "超過；經過；過於",
+    "partOfSpeech": "動詞",
+    "example": "食べすぎないでください。",
+    "exampleKana": "たべすぎないでください。",
+    "exampleMeaning": "請不要吃太多。",
+    "aliases": [
+      "すぎる"
+    ]
+  },
+  {
+    "id": 3551,
+    "level": "補充",
+    "word": "方",
+    "kana": "ほう",
+    "meaning": "方向；一方；比較的對象（ほう）",
+    "partOfSpeech": "名詞",
+    "example": "大きい方を選びます。",
+    "exampleKana": "おおきいほうをえらびます。",
+    "exampleMeaning": "選擇較大的那一個。"
+  },
+  {
+    "id": 3552,
+    "level": "補充",
+    "word": "もう一度",
+    "kana": "もういちど",
+    "meaning": "再一次",
+    "partOfSpeech": "副詞",
+    "example": "もう一度言ってください。",
+    "exampleKana": "もういちどいってください。",
+    "exampleMeaning": "請再說一次。"
+  },
+  {
+    "id": 3553,
+    "level": "補充",
+    "word": "もう少し",
+    "kana": "もうすこし",
+    "meaning": "再多一點；再稍微",
+    "partOfSpeech": "副詞",
+    "example": "もう少し待ってください。",
+    "exampleKana": "もうすこしまってください。",
+    "exampleMeaning": "請再稍等一下。"
+  },
+  {
+    "id": 3554,
+    "level": "補充",
+    "word": "くらい",
+    "kana": "くらい",
+    "meaning": "大約；左右；程度（另讀ぐらい）",
+    "partOfSpeech": "接尾詞",
+    "example": "十分くらいかかります。",
+    "exampleKana": "じゅっぷんくらいかかります。",
+    "exampleMeaning": "大約需要十分鐘。",
+    "aliases": [
+      "ぐらい"
+    ]
+  },
+  {
+    "id": 3555,
+    "level": "補充",
+    "word": "お客さん",
+    "kana": "おきゃくさん",
+    "meaning": "客人；顧客（較禮貌）",
+    "partOfSpeech": "名詞",
+    "example": "お客さんが来ました。",
+    "exampleKana": "おきゃくさんがきました。",
+    "exampleMeaning": "客人來了。"
+  },
+  {
+    "id": 3556,
+    "level": "補充",
+    "word": "期末",
+    "kana": "きまつ",
+    "meaning": "期末",
+    "partOfSpeech": "名詞",
+    "example": "期末試験の準備をします。",
+    "exampleKana": "きまつしけんのじゅんびをします。",
+    "exampleMeaning": "準備期末考試。"
+  },
+  {
+    "id": 3557,
+    "level": "補充",
+    "word": "収集",
+    "kana": "しゅうしゅう",
+    "meaning": "收集；收取",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "ごみを収集します。",
+    "exampleKana": "ごみをしゅうしゅうします。",
+    "exampleMeaning": "收取垃圾。"
+  },
+  {
+    "id": 3558,
+    "level": "補充",
+    "word": "宅配",
+    "kana": "たくはい",
+    "meaning": "宅配；送貨到家",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "荷物を宅配で送ります。",
+    "exampleKana": "にもつをたくはいでおくります。",
+    "exampleMeaning": "用宅配寄送包裹。"
+  },
+  {
+    "id": 3559,
+    "level": "補充",
+    "word": "置き場",
+    "kana": "おきば",
+    "meaning": "放置場所",
+    "partOfSpeech": "名詞",
+    "example": "自転車置き場を探します。",
+    "exampleKana": "じてんしゃおきばをさがします。",
+    "exampleMeaning": "尋找腳踏車停放處。"
+  },
+  {
+    "id": 3560,
+    "level": "補充",
+    "word": "営業",
+    "kana": "えいぎょう",
+    "meaning": "營業；業務",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "店は明日も営業します。",
+    "exampleKana": "みせはあしたもえいぎょうします。",
+    "exampleMeaning": "店家明天也照常營業。"
+  },
+  {
+    "id": 3561,
+    "level": "補充",
+    "word": "停車",
+    "kana": "ていしゃ",
+    "meaning": "停車；停靠",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "次の駅に停車します。",
+    "exampleKana": "つぎのえきにていしゃします。",
+    "exampleMeaning": "在下一站停靠。"
+  },
+  {
+    "id": 3562,
+    "level": "補充",
+    "word": "学習",
+    "kana": "がくしゅう",
+    "meaning": "學習",
+    "partOfSpeech": "名詞／する動詞",
+    "example": "毎日日本語を学習します。",
+    "exampleKana": "まいにちにほんごをがくしゅうします。",
+    "exampleMeaning": "每天學習日文。"
+  },
+  {
+    "id": 3563,
+    "level": "補充",
+    "word": "職員",
+    "kana": "しょくいん",
+    "meaning": "職員；員工",
+    "partOfSpeech": "名詞",
+    "example": "図書館の職員に聞きます。",
+    "exampleKana": "としょかんのしょくいんにききます。",
+    "exampleMeaning": "詢問圖書館的職員。"
+  },
+  {
+    "id": 3564,
+    "level": "補充",
+    "word": "不在",
+    "kana": "ふざい",
+    "meaning": "不在；外出",
+    "partOfSpeech": "名詞",
+    "example": "担当者は不在です。",
+    "exampleKana": "たんとうしゃはふざいです。",
+    "exampleMeaning": "負責人不在。"
+  },
+  {
+    "id": 3565,
+    "level": "補充",
+    "word": "ヨガマット",
+    "kana": "よがまっと",
+    "meaning": "瑜珈墊",
+    "partOfSpeech": "名詞",
+    "example": "ヨガマットを持って行きます。",
+    "exampleKana": "よがまっとをもっていきます。",
+    "exampleMeaning": "帶瑜珈墊去。"
+  },
+  {
+    "id": 3566,
+    "level": "補充",
+    "word": "でも",
+    "kana": "でも",
+    "meaning": "但是；不過",
+    "partOfSpeech": "接続詞",
+    "example": "行きたいです。でも、時間がありません。",
+    "exampleKana": "いきたいです。でも、じかんがありません。",
+    "exampleMeaning": "我想去，但是沒有時間。"
+  },
+  {
+    "id": 3567,
+    "level": "補充",
+    "word": "けれども",
+    "kana": "けれども",
+    "meaning": "可是；然而",
+    "partOfSpeech": "接続詞",
+    "example": "少し高いけれども、便利です。",
+    "exampleKana": "すこしたかいけれども、べんりです。",
+    "exampleMeaning": "雖然有點貴，但是很方便。"
+  },
+  {
+    "id": 3568,
+    "level": "補充",
+    "word": "ですから",
+    "kana": "ですから",
+    "meaning": "所以；因此（較禮貌）",
+    "partOfSpeech": "接続詞",
+    "example": "雨です。ですから、行きません。",
+    "exampleKana": "あめです。ですから、いきません。",
+    "exampleMeaning": "下雨了，所以不去。"
+  },
+  {
+    "id": 3569,
+    "level": "補充",
+    "word": "当たる",
+    "kana": "あたる",
+    "meaning": "碰到；相當於；命中",
+    "partOfSpeech": "動詞",
+    "example": "この言葉に当たる英語を調べます。",
+    "exampleKana": "このことばにあたるえいごをしらべます。",
+    "exampleMeaning": "查詢與這個詞相當的英文。"
+  },
+  {
+    "id": 3570,
+    "level": "補充",
+    "word": "ご覧",
+    "kana": "ごらん",
+    "meaning": "看；觀看（尊敬語用法）",
+    "partOfSpeech": "名詞",
+    "example": "こちらをご覧ください。",
+    "exampleKana": "こちらをごらんください。",
+    "exampleMeaning": "請看這裡。",
+    "aliases": [
+      "ごらん"
+    ]
+  },
+  {
+    "id": 3571,
+    "level": "補充",
+    "word": "上る",
+    "kana": "のぼる",
+    "meaning": "向上；走上",
+    "partOfSpeech": "動詞",
+    "example": "階段をゆっくり上ります。",
+    "exampleKana": "かいだんをゆっくりのぼります。",
+    "exampleMeaning": "慢慢走上樓梯。"
+  },
+  {
+    "id": 3572,
+    "level": "補充",
+    "word": "～付き",
+    "kana": "つき",
+    "meaning": "附有……的；帶有……的",
+    "partOfSpeech": "接尾詞",
+    "example": "ふた付きのコップを使います。",
+    "exampleKana": "ふたつきのこっぷをつかいます。",
+    "exampleMeaning": "使用附蓋子的杯子。"
+  },
+  {
+    "id": 3573,
+    "level": "補充",
+    "word": "文",
+    "kana": "ぶん",
+    "meaning": "句子；文句",
+    "partOfSpeech": "名詞",
+    "example": "この文を読んでください。",
+    "exampleKana": "このぶんをよんでください。",
+    "exampleMeaning": "請閱讀這個句子。"
+  },
+  {
+    "id": 3574,
+    "level": "補充",
+    "word": "～屋",
+    "kana": "や",
+    "meaning": "……店；販售某物的商店或從業者",
+    "partOfSpeech": "接尾詞",
+    "example": "パン屋でパンを買います。",
+    "exampleKana": "ぱんやでぱんをかいます。",
+    "exampleMeaning": "在麵包店買麵包。"
+  },
+  {
+    "id": 3575,
+    "level": "補充",
+    "word": "～分",
+    "kana": "ふん",
+    "meaning": "分鐘（部分數字後讀ぷん）",
+    "partOfSpeech": "數量詞",
+    "example": "駅まで五分かかります。",
+    "exampleKana": "えきまでごふんかかります。",
+    "exampleMeaning": "到車站要五分鐘。"
+  },
+  {
+    "id": 3576,
+    "level": "補充",
+    "word": "券",
+    "kana": "けん",
+    "meaning": "票券；票據",
+    "partOfSpeech": "名詞",
+    "example": "入口で券を買います。",
+    "exampleKana": "いりぐちでけんをかいます。",
+    "exampleMeaning": "在入口購買票券。"
+  },
+  {
+    "id": 3577,
+    "level": "補充",
+    "word": "～代",
+    "kana": "だい",
+    "meaning": "費用；代金",
+    "partOfSpeech": "接尾詞",
+    "example": "電車代を払います。",
+    "exampleKana": "でんしゃだいをはらいます。",
+    "exampleMeaning": "支付電車車資。"
+  },
+  {
+    "id": 3578,
+    "level": "補充",
+    "word": "～費",
+    "kana": "ひ",
+    "meaning": "費用",
+    "partOfSpeech": "接尾詞",
+    "example": "材料費は八百円です。",
+    "exampleKana": "ざいりょうひははっぴゃくえんです。",
+    "exampleMeaning": "材料費八百日圓。"
+  },
+  {
+    "id": 3579,
+    "level": "補充",
+    "word": "～内",
+    "kana": "ない",
+    "meaning": "範圍之內",
+    "partOfSpeech": "接尾詞",
+    "example": "センター内で買えます。",
+    "exampleKana": "せんたーないでかえます。",
+    "exampleMeaning": "可以在中心內購買。"
+  },
+  {
+    "id": 3580,
+    "level": "補充",
+    "word": "～者",
+    "kana": "しゃ",
+    "meaning": "某種身分的人",
+    "partOfSpeech": "接尾詞",
+    "example": "参加希望者は名前を書いてください。",
+    "exampleKana": "さんかきぼうしゃはなまえをかいてください。",
+    "exampleMeaning": "希望參加的人請寫下名字。"
   }
 ]

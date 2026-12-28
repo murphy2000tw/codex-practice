@@ -1,0 +1,3100 @@
+{
+  "baselineCommit": "e63760d7385ad776086f7b4356336d1111cb633f",
+  "baselineCount": 3396,
+  "level": "補充",
+  "newWords": [
+    {
+      "word": "本文",
+      "kana": "ほんぶん",
+      "partOfSpeech": "名詞",
+      "meaning": "正文；本文",
+      "example": "本文を読んでください。",
+      "exampleKana": "ほんぶんをよんでください。",
+      "exampleMeaning": "請閱讀本文。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "本文",
+          "source": "reading/jp-reading-q-n4-011-01/explanation: 本文から、正しい答えが「図書館の二階」であることが分かります。 | reading/jp-reading-q-n4-012-01/explanation | reading/jp-reading-q-n4-013-01/explanation"
+        }
+      ]
+    },
+    {
+      "word": "内容",
+      "kana": "ないよう",
+      "partOfSpeech": "名詞",
+      "meaning": "內容",
+      "example": "話の内容を確認します。",
+      "exampleKana": "はなしのないようをかくにんします。",
+      "exampleMeaning": "確認談話的內容。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "内容",
+          "source": "reading/jp-reading-q-n4-081-01/explanation: 文章の内容から、正しい答えは「金曜日の午後」です。 | reading/jp-reading-q-n4-082-01/explanation | reading/jp-reading-q-n4-083-01/explanation"
+        }
+      ]
+    },
+    {
+      "word": "文章",
+      "kana": "ぶんしょう",
+      "partOfSpeech": "名詞",
+      "meaning": "文章；文字篇章",
+      "example": "短い文章を書きます。",
+      "exampleKana": "みじかいぶんしょうをかきます。",
+      "exampleMeaning": "寫一篇短文。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "文章",
+          "source": "reading/jp-reading-q-n4-081-01/explanation: 文章の内容から、正しい答えは「金曜日の午後」です。 | reading/jp-reading-q-n4-082-01/explanation | reading/jp-reading-q-n4-083-01/explanation"
+        }
+      ]
+    },
+    {
+      "word": "最も",
+      "kana": "もっとも",
+      "partOfSpeech": "副詞",
+      "meaning": "最；最為",
+      "example": "これが最も安いです。",
+      "exampleKana": "これがもっともやすいです。",
+      "exampleMeaning": "這個是最便宜的。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "最も",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-5f2d615a2f15fd5e/displayText: 「この料理は簡単に作れます。」の「簡単」と、この文で最も近い意味の表現を選んでください。 | jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-d9eaa7be23358771/displayText | jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-e9f1b5ac6e0674e4/displayText"
+        }
+      ]
+    },
+    {
+      "word": "欲しい",
+      "kana": "ほしい",
+      "partOfSpeech": "い形容詞",
+      "meaning": "想要",
+      "example": "新しいかばんが欲しいです。",
+      "exampleKana": "あたらしいかばんがほしいです。",
+      "exampleMeaning": "我想要新的包包。",
+      "aliases": [
+        "ほしい"
+      ],
+      "evidence": [
+        {
+          "surface": "ほしい",
+          "source": "grammar/n5-grammar-037/similar: ほしいです | grammar/n4-grammar-072/grammar | grammar/n4-grammar-073/grammar"
+        }
+      ]
+    },
+    {
+      "word": "所",
+      "kana": "ところ",
+      "partOfSpeech": "名詞",
+      "meaning": "地方；場所",
+      "example": "静かな所に住んでいます。",
+      "exampleKana": "しずかなところにすんでいます。",
+      "exampleMeaning": "我住在安靜的地方。",
+      "aliases": [
+        "ところ"
+      ],
+      "evidence": [
+        {
+          "surface": "ところ",
+          "source": "grammar/n4-grammar-066/similar: 〜たところだ | grammar/n4-grammar-069/similar | grammar/n4-grammar-131/grammar"
+        }
+      ]
+    },
+    {
+      "word": "後",
+      "kana": "あと",
+      "partOfSpeech": "名詞",
+      "meaning": "之後；後面",
+      "example": "食事の後で散歩します。",
+      "exampleKana": "しょくじのあとでさんぽします。",
+      "exampleMeaning": "飯後散步。",
+      "aliases": [
+        "あと"
+      ],
+      "evidence": [
+        {
+          "surface": "あと",
+          "source": "reading/jp-reading-set-n4-025/passage: 友だちの部屋は三階にありますが、エレベーターがありません。土曜日に引っ越しを手伝う予定でしたが、重い本棚は店の人が運ぶそうです。私は軽い箱を運んだあと、新しい部 | reading/jp-reading-q-n4-025-02/question | reading/jp-reading-set-n4-031/passage"
+        }
+      ]
+    },
+    {
+      "word": "表現",
+      "kana": "ひょうげん",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "表達；表現；用語",
+      "example": "この表現を覚えます。",
+      "exampleKana": "このひょうげんをおぼえます。",
+      "exampleMeaning": "學會這個表達方式。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "表現",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-5f2d615a2f15fd5e/displayText: 「この料理は簡単に作れます。」の「簡単」と、この文で最も近い意味の表現を選んでください。 | jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-d9eaa7be23358771/displayText | jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-e9f1b5ac6e0674e4/displayText"
+        }
+      ]
+    },
+    {
+      "word": "初めて",
+      "kana": "はじめて",
+      "partOfSpeech": "副詞",
+      "meaning": "第一次",
+      "example": "初めて日本へ行きます。",
+      "exampleKana": "はじめてにほんへいきます。",
+      "exampleMeaning": "第一次去日本。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "初めて",
+          "source": "reading/jp-reading-set-n4-030/passage: 来月から公民館で茶道教室が始まります。毎週土曜日の午前十時から一時間です。初めての人も参加できます。申し込みは電話ではなく、公民館の受付で名前を書いてください。 | reading/jp-reading-set-n4-046/passage | reading/jp-reading-set-n4-055/passage"
+        }
+      ]
+    },
+    {
+      "word": "何時",
+      "kana": "なんじ",
+      "partOfSpeech": "疑問詞",
+      "meaning": "幾點",
+      "example": "今、何時ですか。",
+      "exampleKana": "いま、なんじですか。",
+      "exampleMeaning": "現在幾點？",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "何時",
+          "source": "grammar/n5-grammar-219/similar.quoted: 何時 | grammar/n5-grammar-224/grammar | grammar/n5-grammar-225/option"
+        }
+      ]
+    },
+    {
+      "word": "時刻",
+      "kana": "じこく",
+      "partOfSpeech": "名詞",
+      "meaning": "時刻",
+      "example": "電車の時刻を調べます。",
+      "exampleKana": "でんしゃのじこくをしらべます。",
+      "exampleMeaning": "查詢電車的時刻。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "時刻",
+          "source": "reading/jp-reading-set-n4-050/title: 映画館の時刻 | reading/jp-reading-set-n4-102/title | reading/jp-reading-q-n4-102-01/question"
+        }
+      ]
+    },
+    {
+      "word": "パスポート",
+      "kana": "ぱすぽーと",
+      "partOfSpeech": "名詞",
+      "meaning": "護照",
+      "example": "旅行にはパスポートが必要です。",
+      "exampleKana": "りょこうにはぱすぽーとがひつようです。",
+      "exampleMeaning": "旅行需要護照。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "パスポート",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-d9eaa7be23358771/originalText: 旅行にはパスポートが必要です。 | jlpt-semantic/jlpt-vocab-17c7c-v1-n4-usage-d498885830ba037d/originalText"
+        }
+      ]
+    },
+    {
+      "word": "今夜",
+      "kana": "こんや",
+      "partOfSpeech": "名詞",
+      "meaning": "今晚",
+      "example": "今夜は早く寝ます。",
+      "exampleKana": "こんやははやくねます。",
+      "exampleMeaning": "今晚早點睡。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "今夜",
+          "source": "reading/jp-reading-set-n4-005/passage: 佐藤さんのスマホは朝から音が出ませんでした。電話は受けられますが、目覚ましが鳴らないかもしれません。明日は早いので、今夜は古い時計も使うことにしました。 | reading/jp-reading-q-n4-005-01/question | reading/jp-reading-set-n4-095/passage"
+        }
+      ]
+    },
+    {
+      "word": "閉店",
+      "kana": "へいてん",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "結束營業；關店",
+      "example": "店は午後八時に閉店します。",
+      "exampleKana": "みせはごごはちじにへいてんします。",
+      "exampleMeaning": "店家晚上八點打烊。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "閉店",
+          "source": "reading/jp-reading-q-n4-032-01/explanation: 二時十分にはもう閉店しているため、明日の朝また来ようと思っています。 | reading/jp-reading-set-n4-070/passage | reading/jp-reading-q-n4-070-02/option"
+        }
+      ]
+    },
+    {
+      "word": "開店",
+      "kana": "かいてん",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "開門營業；開店",
+      "example": "店は朝九時に開店します。",
+      "exampleKana": "みせはあさくじにかいてんします。",
+      "exampleMeaning": "店家早上九點開門營業。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "開店",
+          "source": "reading/jp-reading-set-n4-012/passage: 駅前のパン屋は、来月から日曜日だけ開店時間が一時間遅くなります。平日は今まで通り朝七時からです。急いでいる人は前の日に買っておくとよさそうです。 | reading/jp-reading-q-n4-012-01/question | reading/jp-reading-set-n4-044/passage"
+        }
+      ]
+    },
+    {
+      "word": "パック",
+      "kana": "ぱっく",
+      "partOfSpeech": "名詞",
+      "meaning": "包裝盒；一盒",
+      "example": "卵を一パック買います。",
+      "exampleKana": "たまごをいちぱっくかいます。",
+      "exampleMeaning": "買一盒雞蛋。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "パック",
+          "source": "reading/jp-reading-set-n4-044/passage: スーパーの特売日は水曜日です。卵は一人一パックまでです。午前中に売り切れることがあります。近藤さんは開店してすぐ買いに行く予定です。 | reading/jp-reading-q-n4-044-01/option | jlpt-reading-n4/jlpt-reading-set-n4-044/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "もっと",
+      "kana": "もっと",
+      "partOfSpeech": "副詞",
+      "meaning": "更加；更多",
+      "example": "もっとゆっくり話してください。",
+      "exampleKana": "もっとゆっくりはなしてください。",
+      "exampleMeaning": "請說得再慢一點。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "もっと",
+          "source": "grammar/n4-grammar-242/clozePrompt: 町はこれからもっと便利になっ__でしょう。 | grammar/n4-grammar-266/example | reading/jp-reading-set-n4-061/passage"
+        }
+      ]
+    },
+    {
+      "word": "行う",
+      "kana": "おこなう",
+      "partOfSpeech": "動詞",
+      "meaning": "舉行；進行",
+      "example": "学校で交流会を行います。",
+      "exampleKana": "がっこうでこうりゅうかいをおこないます。",
+      "exampleMeaning": "在學校舉行交流會。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "行う",
+          "source": "reading/jp-reading-set-n4-011/passage: 学校の掲示板に、留学生交流会は金曜日の午後三時から図書館の二階で行うと書いてあります。飲み物は学校が用意するので、参加する人は名札だけ持って来ればいいです。 | jlpt-reading-n4/jlpt-reading-set-n4-011/originalPassage"
+        },
+        {
+          "surface": "行い",
+          "source": "reading/jp-reading-q-n4-011-01/question: どこで行いますか。 | reading/jp-reading-set-n4-023/passage | reading/jp-reading-set-n4-072/passage"
+        }
+      ]
+    },
+    {
+      "word": "本棚",
+      "kana": "ほんだな",
+      "partOfSpeech": "名詞",
+      "meaning": "書架",
+      "example": "本を本棚に戻します。",
+      "exampleKana": "ほんをほんだなにもどします。",
+      "exampleMeaning": "把書放回書架。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "本棚",
+          "source": "reading/jp-reading-set-n4-025/passage: 友だちの部屋は三階にありますが、エレベーターがありません。土曜日に引っ越しを手伝う予定でしたが、重い本棚は店の人が運ぶそうです。私は軽い箱を運んだあと、新しい部 | reading/jp-reading-q-n4-025-01/question | reading/jp-reading-q-n4-025-02/option"
+        }
+      ]
+    },
+    {
+      "word": "茶道",
+      "kana": "さどう",
+      "partOfSpeech": "名詞",
+      "meaning": "茶道",
+      "example": "茶道を習っています。",
+      "exampleKana": "さどうをならっています。",
+      "exampleMeaning": "正在學習茶道。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "茶道",
+          "source": "reading/jp-reading-set-n4-030/passage: 来月から公民館で茶道教室が始まります。毎週土曜日の午前十時から一時間です。初めての人も参加できます。申し込みは電話ではなく、公民館の受付で名前を書いてください。 | reading/jp-reading-q-n4-030-01/option | reading/jp-reading-q-n4-030-02/question"
+        }
+      ]
+    },
+    {
+      "word": "筆者",
+      "kana": "ひっしゃ",
+      "partOfSpeech": "名詞",
+      "meaning": "作者；撰文者",
+      "example": "筆者の考えを読み取ります。",
+      "exampleKana": "ひっしゃのかんがえをよみとります。",
+      "exampleMeaning": "理解作者的想法。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "筆者",
+          "source": "reading/jp-reading-q-n4-061-01/question: はじめ、筆者は何に困っていましたか。 | reading/jp-reading-q-n4-061-02/question | reading/jp-reading-q-n4-064-01/question"
+        }
+      ]
+    },
+    {
+      "word": "予報",
+      "kana": "よほう",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "預報",
+      "example": "天気予報を見ます。",
+      "exampleKana": "てんきよほうをみます。",
+      "exampleMeaning": "看天氣預報。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "予報",
+          "source": "grammar/n4-grammar-076/example: 天気予報によると、明日は雨だそうです。 | grammar/n4-grammar-204/example | reading/jp-reading-set-n4-015/passage"
+        }
+      ]
+    },
+    {
+      "word": "おかげ",
+      "kana": "おかげ",
+      "partOfSpeech": "名詞",
+      "meaning": "多虧；受惠於",
+      "example": "先生のおかげで合格しました。",
+      "exampleKana": "せんせいのおかげでごうかくしました。",
+      "exampleMeaning": "多虧老師，我通過了考試。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "おかげ",
+          "source": "grammar/n4-grammar-182/grammar: 〜おかげで | grammar/n4-grammar-183/similar"
+        }
+      ]
+    },
+    {
+      "word": "これから",
+      "kana": "これから",
+      "partOfSpeech": "副詞",
+      "meaning": "從現在開始；接下來",
+      "example": "これから昼ご飯を食べます。",
+      "exampleKana": "これからひるごはんをたべます。",
+      "exampleMeaning": "接下來要吃午餐。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "これから",
+          "source": "grammar/n4-grammar-131/example: これから昼ご飯を食べるところです。 | grammar/n4-grammar-242/example | jlpt-legacy/jlpt-grammar-cloze-n4-002/originalText"
+        }
+      ]
+    },
+    {
+      "word": "フラッシュ",
+      "kana": "ふらっしゅ",
+      "partOfSpeech": "名詞",
+      "meaning": "閃光燈；閃光",
+      "example": "フラッシュを使わないでください。",
+      "exampleKana": "ふらっしゅをつかわないでください。",
+      "exampleMeaning": "請不要使用閃光燈。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "フラッシュ",
+          "source": "reading/jp-reading-set-n4-093/passage: 町の博物館は今月、学生は無料で入れます。写真を撮ってもいいですが、フラッシュを使ってはいけません。 | reading/jp-reading-q-n4-093-01/option | jlpt-reading-n4/jlpt-reading-set-n4-093/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "まとめる",
+      "kana": "まとめる",
+      "partOfSpeech": "動詞",
+      "meaning": "集中整理；彙整；合併",
+      "example": "週末にまとめて買い物をします。",
+      "exampleKana": "しゅうまつにまとめてかいものをします。",
+      "exampleMeaning": "週末集中採買。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "まとめ",
+          "source": "reading/jp-reading-set-n4-017/passage: 王さんは大学の近くに引っ越しました。新しい部屋は駅から少し遠いですが、窓が大きくて明るいです。前の部屋より家賃も安いので、王さんは気に入っています。ただ、スーパ | reading/jp-reading-q-n4-017-02/option | jlpt-reading-n4/jlpt-reading-set-n4-017/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "まま",
+      "kana": "まま",
+      "partOfSpeech": "名詞",
+      "meaning": "維持原來狀態",
+      "example": "窓を開けたまま寝ました。",
+      "exampleKana": "まどをあけたままねました。",
+      "exampleMeaning": "窗戶開著就睡了。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "まま",
+          "source": "grammar/n4-grammar-208/grammar: 〜まま | sentence/sc-n4-012/completeSentence"
+        }
+      ]
+    },
+    {
+      "word": "やめる",
+      "kana": "やめる",
+      "partOfSpeech": "動詞",
+      "meaning": "停止；不再做",
+      "example": "夜更かしをやめます。",
+      "exampleKana": "よふかしをやめます。",
+      "exampleMeaning": "不再熬夜。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "やめ",
+          "source": "reading/jp-reading-q-n4-005-01/option: 明日の予定をやめます | reading/jp-reading-set-n4-054/passage | jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-c5fd679902a5768b/equivalentExpression"
+        },
+        {
+          "surface": "やめる",
+          "source": "reading/jp-reading-q-n4-061-02/option: 買い物をやめる | reading/jp-reading-q-n4-076-01/option | reading/jp-reading-q-n4-096-03/option"
+        }
+      ]
+    },
+    {
+      "word": "やる",
+      "kana": "やる",
+      "partOfSpeech": "動詞",
+      "meaning": "做；進行",
+      "example": "今日の宿題をやります。",
+      "exampleKana": "きょうのしゅくだいをやります。",
+      "exampleMeaning": "做今天的作業。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "やる",
+          "source": "grammar/n4-grammar-096/grammar: 〜てやる | reading/jp-reading-set-n4-016/passage | reading/jp-reading-q-n4-016-01/explanation"
+        }
+      ]
+    },
+    {
+      "word": "以降",
+      "kana": "いこう",
+      "partOfSpeech": "名詞",
+      "meaning": "以後；自此之後",
+      "example": "午後三時以降に来てください。",
+      "exampleKana": "ごごさんじいこうにきてください。",
+      "exampleMeaning": "請下午三點以後來。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "以降",
+          "source": "reading/jp-reading-set-n4-026/passage: 【市民図書館】六月二十九日は本の整理のため休みです。返す本は入口の返却箱に入れてください。DVDと雑誌は返却箱には入れないで、次の日以降に受付へ持って来てくださ | reading/jp-reading-q-n4-026-02/option | jlpt-reading-n4/jlpt-reading-set-n4-026/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "屋内",
+      "kana": "おくない",
+      "partOfSpeech": "名詞",
+      "meaning": "室內；屋內",
+      "example": "雨の日は屋内で遊びます。",
+      "exampleKana": "あめのひはおくないであそびます。",
+      "exampleMeaning": "下雨天在室內玩。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "屋内",
+          "source": "reading/jp-reading-set-n4-065/passage: 旅行メモ:午前九時に京都駅で集合。十時に博物館、昼は駅近くの店で定食を食べる。午後は雨の場合、寺ではなく屋内の市場へ行く予定です。切符は父が買っておきます。 | reading/jp-reading-q-n4-065-02/option | jlpt-reading-n4/jlpt-reading-set-n4-065/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "言う",
+      "kana": "いう",
+      "partOfSpeech": "動詞",
+      "meaning": "說；表示",
+      "example": "名前を言ってください。",
+      "exampleKana": "なまえをいってください。",
+      "exampleMeaning": "請說出姓名。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "言う",
+          "source": "grammar/n4-grammar-201/grammar: 〜と言う | grammar/n4-grammar-205/similar | grammar/n4-grammar-289/grammar"
+        }
+      ]
+    },
+    {
+      "word": "思う",
+      "kana": "おもう",
+      "partOfSpeech": "動詞",
+      "meaning": "想；認為",
+      "example": "明日は晴れると思います。",
+      "exampleKana": "あしたははれるとおもいます。",
+      "exampleMeaning": "我想明天會放晴。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "思う",
+          "source": "grammar/n4-grammar-070/grammar: 〜ようと思う | grammar/n4-grammar-134/similar | grammar/n4-grammar-156/grammar"
+        },
+        {
+          "surface": "思い",
+          "source": "grammar/n4-grammar-070/example: 週末は家で休もうと思います。 | grammar/n4-grammar-156/example | grammar/n4-grammar-202/example"
+        }
+      ]
+    },
+    {
+      "word": "次回",
+      "kana": "じかい",
+      "partOfSpeech": "名詞",
+      "meaning": "下次",
+      "example": "次回は金曜日です。",
+      "exampleKana": "じかいはきんようびです。",
+      "exampleMeaning": "下次是星期五。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "次回",
+          "source": "reading/jp-reading-set-n4-020/passage: 中村さんは健康のために運動センターへ通い始めました。プールは夜八時まで使えますが、ジムは九時まで開いています。今日は水着を忘れてしまったので、プールではなくジム | reading/jp-reading-q-n4-020-02/question | jlpt-reading-n4/jlpt-reading-set-n4-020/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "昼前",
+      "kana": "ひるまえ",
+      "partOfSpeech": "名詞",
+      "meaning": "中午以前",
+      "example": "昼前に駅へ行きます。",
+      "exampleKana": "ひるまえにえきへいきます。",
+      "exampleMeaning": "中午前去車站。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "昼前",
+          "source": "reading/jp-reading-set-n4-077/passage: 母はスーパーのちらしを見て、卵が安いことを知りました。夕方は混むかもしれないので、昼前に買いに行くことにしました。 | reading/jp-reading-q-n4-077-01/option | jlpt-reading-n4/jlpt-reading-set-n4-077/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "曜日",
+      "kana": "ようび",
+      "partOfSpeech": "名詞",
+      "meaning": "星期；一週中的某一天",
+      "example": "曜日を確認します。",
+      "exampleKana": "ようびをかくにんします。",
+      "exampleMeaning": "確認星期幾。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "曜日",
+          "source": "grammar/n5-grammar-225/grammar: 何曜日 | grammar/n5-grammar-226/similar.quoted | reading/jp-reading-q-n4-103-01/question"
+        }
+      ]
+    },
+    {
+      "word": "いただく",
+      "kana": "いただく",
+      "partOfSpeech": "動詞",
+      "meaning": "領受；吃喝的謙讓語",
+      "example": "先生から本をいただきました。",
+      "exampleKana": "せんせいからほんをいただきました。",
+      "exampleMeaning": "從老師那裡收到一本書。",
+      "aliases": [
+        "頂く"
+      ],
+      "evidence": [
+        {
+          "surface": "いただく",
+          "source": "grammar/n4-grammar-094/grammar: 〜ていただく | sentence/sc-n4-007/completeSentence"
+        },
+        {
+          "surface": "いただき",
+          "source": "grammar/n4-grammar-094/example: 先生に作文を直していただきました。 | grammar/n4-grammar-175/grammar"
+        }
+      ]
+    },
+    {
+      "word": "かかる",
+      "kana": "かかる",
+      "partOfSpeech": "動詞",
+      "meaning": "花費（時間或金錢）；需要",
+      "example": "駅まで十分かかります。",
+      "exampleKana": "えきまでじゅっぷんかかります。",
+      "exampleMeaning": "到車站需要十分鐘。",
+      "aliases": [
+        "掛かる"
+      ],
+      "evidence": [
+        {
+          "surface": "かかる",
+          "source": "reading/jp-reading-set-n4-008/passage: 駅の東出口は工事のため、今月いっぱい使うことができません。バス停へ行く人は、西出口を出て右へ曲がってください。いつもより五分ぐらいかかるかもしれません。 | reading/jp-reading-set-n4-017/passage | jlpt-reading-n4/jlpt-reading-set-n4-017/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "バッグ",
+      "kana": "ばっぐ",
+      "partOfSpeech": "名詞",
+      "meaning": "包包；袋子",
+      "example": "バッグに本を入れます。",
+      "exampleKana": "ばっぐにほんをいれます。",
+      "exampleMeaning": "把書放進包包裡。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "バッグ",
+          "source": "reading/jp-reading-set-n4-024/passage: 母は冷蔵庫にメモを貼りました。「卵はまだあります。牛乳とパンだけ買ってください。大きいジュースは、安くても買わなくていいです。」弟はメモを読んで、財布とエコバッ | reading/jp-reading-q-n4-024-01/option | jlpt-reading-n4/jlpt-reading-set-n4-024/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "エコバッグ",
+      "kana": "えこばっぐ",
+      "partOfSpeech": "名詞",
+      "meaning": "環保購物袋",
+      "example": "買い物にエコバッグを持って行きます。",
+      "exampleKana": "かいものにえこばっぐをもっていきます。",
+      "exampleMeaning": "帶環保購物袋去買東西。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "エコ",
+          "source": "reading/jp-reading-set-n4-024/passage: 母は冷蔵庫にメモを貼りました。「卵はまだあります。牛乳とパンだけ買ってください。大きいジュースは、安くても買わなくていいです。」弟はメモを読んで、財布とエコバッ | reading/jp-reading-q-n4-024-01/option | jlpt-reading-n4/jlpt-reading-set-n4-024/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "干す",
+      "kana": "ほす",
+      "partOfSpeech": "動詞",
+      "meaning": "晾曬",
+      "example": "洗濯物を外に干します。",
+      "exampleKana": "せんたくものをそとにほします。",
+      "exampleMeaning": "把洗好的衣物晾在外面。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "干し",
+          "source": "reading/jp-reading-set-n4-015/passage: 天気予報によると、午後から雨が強くなるそうです。山本さんは洗濯物を外に干していたので、昼休みに一度家へ戻ることにしました。 | reading/jp-reading-q-n4-015-01/option | jlpt-reading-n4/jlpt-reading-set-n4-015/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "置く",
+      "kana": "おく",
+      "partOfSpeech": "動詞",
+      "meaning": "放置",
+      "example": "机の上に本を置きます。",
+      "exampleKana": "つくえのうえにほんをおきます。",
+      "exampleMeaning": "把書放在桌上。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "置く",
+          "source": "reading/jp-reading-q-n4-003-01/option: ノートを家に置くこと | reading/jp-reading-q-n4-041-01/option | jlpt-reading-n4/jlpt-reading-q-n4-003-01/option"
+        },
+        {
+          "surface": "おく",
+          "source": "grammar/n4-grammar-053/grammar: 〜ておく | reading/jp-reading-set-n4-012/passage | reading/jp-reading-set-n4-037/passage"
+        }
+      ]
+    },
+    {
+      "word": "当日",
+      "kana": "とうじつ",
+      "partOfSpeech": "名詞",
+      "meaning": "當天",
+      "example": "当日は早く来てください。",
+      "exampleKana": "とうじつははやくきてください。",
+      "exampleMeaning": "當天請早點來。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "当日",
+          "source": "reading/jp-reading-set-n4-042/passage: レストランから予約確認のメールが来ました。人数を変える場合は、前日の午後五時までに連絡しなければなりません。当日の変更はできません。 | reading/jp-reading-q-n4-042-01/option | jlpt-reading-n4/jlpt-reading-set-n4-042/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "別に",
+      "kana": "べつに",
+      "partOfSpeech": "副詞",
+      "meaning": "另外；分開；並不特別（接否定）",
+      "example": "別に置いてください。",
+      "exampleKana": "べつにおいてください。",
+      "exampleMeaning": "請分開放置。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "別に",
+          "source": "reading/jp-reading-q-n4-052-01/option: 色別に別の箱に入れる | jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-73c4d84bede74b9a/option | jlpt-reading-n4/jlpt-reading-q-n4-052-01/option"
+        }
+      ]
+    },
+    {
+      "word": "夜中",
+      "kana": "よなか",
+      "partOfSpeech": "名詞",
+      "meaning": "半夜",
+      "example": "夜中に目が覚めました。",
+      "exampleKana": "よなかにめがさめました。",
+      "exampleMeaning": "半夜醒來了。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "夜中",
+          "source": "reading/jp-reading-set-n4-013/passage: マリアさんは国にいる家族へ電話したかったのですが、時差を忘れて夜中にかけてしまいました。次からは、電話する前に向こうの時間を確認しようと思っています。 | reading/jp-reading-q-n4-013-01/option | jlpt-reading-n4/jlpt-reading-set-n4-013/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "だめ",
+      "kana": "だめ",
+      "partOfSpeech": "な形容詞",
+      "meaning": "不行；不可以",
+      "example": "ここで走ってはだめです。",
+      "exampleKana": "ここではしってはだめです。",
+      "exampleMeaning": "不可以在這裡奔跑。",
+      "aliases": [
+        "駄目"
+      ],
+      "evidence": [
+        {
+          "surface": "だめ",
+          "source": "grammar/n4-grammar-141/grammar: 〜てはだめ"
+        }
+      ]
+    },
+    {
+      "word": "よろしい",
+      "kana": "よろしい",
+      "partOfSpeech": "い形容詞",
+      "meaning": "可以；好的（較禮貌）",
+      "example": "こちらでよろしいですか。",
+      "exampleKana": "こちらでよろしいですか。",
+      "exampleMeaning": "選這個可以嗎？",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "よろしい",
+          "source": "grammar/n4-grammar-139/grammar: 〜てもよろしい"
+        }
+      ]
+    },
+    {
+      "word": "わけ",
+      "kana": "わけ",
+      "partOfSpeech": "名詞",
+      "meaning": "理由；道理",
+      "example": "遅れたわけを話します。",
+      "exampleKana": "おくれたわけをはなします。",
+      "exampleMeaning": "說明遲到的原因。",
+      "aliases": [
+        "訳"
+      ],
+      "evidence": [
+        {
+          "surface": "わけ",
+          "source": "grammar/n4-grammar-209/grammar: 〜わけではない"
+        }
+      ]
+    },
+    {
+      "word": "日帰り",
+      "kana": "ひがえり",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "當天往返",
+      "example": "日帰りで旅行します。",
+      "exampleKana": "ひがえりでりょこうします。",
+      "exampleMeaning": "當天往返旅行。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "日帰り",
+          "source": "reading/jp-reading-set-n4-018/passage: 田中さんたちは春休みに京都へ行く予定です。最初は日帰りで行こうと思っていましたが、見たい場所が多いので、一泊することにしました。ホテルは駅の近くにしました。朝早 | reading/jp-reading-q-n4-018-01/explanation | jlpt-reading-n4/jlpt-reading-set-n4-018/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "目覚まし",
+      "kana": "めざまし",
+      "partOfSpeech": "名詞",
+      "meaning": "鬧鐘；喚醒",
+      "example": "目覚ましが鳴りました。",
+      "exampleKana": "めざましがなりました。",
+      "exampleMeaning": "鬧鐘響了。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "目覚まし",
+          "source": "reading/jp-reading-set-n4-005/passage: 佐藤さんのスマホは朝から音が出ませんでした。電話は受けられますが、目覚ましが鳴らないかもしれません。明日は早いので、今夜は古い時計も使うことにしました。 | reading/jp-reading-q-n4-005-01/explanation | jlpt-reading-n4/jlpt-reading-set-n4-005/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "おにぎり",
+      "kana": "おにぎり",
+      "partOfSpeech": "名詞",
+      "meaning": "飯糰",
+      "example": "おにぎりを作ります。",
+      "exampleKana": "おにぎりをつくります。",
+      "exampleMeaning": "製作飯糰。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "おにぎり",
+          "source": "jlpt-reading-n5/jlpt-reading-17c9b-n5-medium-passage-family-seaside/originalPassage: さきさんのかぞくはどようびにうみへいきます。おとうさんはおにぎりをつくり、さきさんはみずとタオルをかばんにいれます。あさくじにくるまでうちをでて、ひるまでうみで | jlpt-reading-n5/jlpt-reading-17c9b-n5-medium-sea-pack-question/option"
+        }
+      ]
+    },
+    {
+      "word": "くださる",
+      "kana": "くださる",
+      "partOfSpeech": "動詞",
+      "meaning": "給予（尊敬語）",
+      "example": "先生が本をくださいました。",
+      "exampleKana": "せんせいがほんをくださいました。",
+      "exampleMeaning": "老師給了我一本書。",
+      "aliases": [
+        "下さる"
+      ],
+      "evidence": [
+        {
+          "surface": "くださる",
+          "source": "grammar/n4-grammar-095/grammar: 〜てくださる"
+        }
+      ]
+    },
+    {
+      "word": "センター",
+      "kana": "せんたー",
+      "partOfSpeech": "名詞",
+      "meaning": "中心；活動中心",
+      "example": "運動センターへ行きます。",
+      "exampleKana": "うんどうせんたーへいきます。",
+      "exampleMeaning": "去運動中心。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "センター",
+          "source": "reading/jp-reading-set-n4-103/passage: 運動センターのヨガ教室は火曜日と金曜日の夜七時からです。初めての人は受付で名前を書いてください。タオルは必要ですが、飲み物はセンター内で買うことができます。 | jlpt-reading-n4/jlpt-reading-set-n4-103/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "そこで",
+      "kana": "そこで",
+      "partOfSpeech": "接続詞",
+      "meaning": "於是；因此",
+      "example": "雨が降りました。そこで家に帰りました。",
+      "exampleKana": "あめがふりました。そこでいえにかえりました。",
+      "exampleMeaning": "下雨了，於是回家了。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "そこで",
+          "source": "reading/jp-reading-set-n4-064/passage: 最近、寝る前にスマホを見すぎて、朝起きにくくなりました。そこで、夕食のあとで三十分散歩することにしました。歩きながら音楽を聞くと気分がよくなり、夜も早く眠れるよ | jlpt-reading-n4/jlpt-reading-set-n4-064/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "ただ",
+      "kana": "ただ",
+      "partOfSpeech": "接続詞",
+      "meaning": "只是；不過",
+      "example": "便利です。ただ、少し高いです。",
+      "exampleKana": "べんりです。ただ、すこしたかいです。",
+      "exampleMeaning": "很方便，不過有點貴。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "ただ",
+          "source": "reading/jp-reading-set-n4-017/passage: 王さんは大学の近くに引っ越しました。新しい部屋は駅から少し遠いですが、窓が大きくて明るいです。前の部屋より家賃も安いので、王さんは気に入っています。ただ、スーパ | jlpt-reading-n4/jlpt-reading-set-n4-017/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "たばこ",
+      "kana": "たばこ",
+      "partOfSpeech": "名詞",
+      "meaning": "香菸；菸草",
+      "example": "ここではたばこを吸わないでください。",
+      "exampleKana": "ここではたばこをすわないでください。",
+      "exampleMeaning": "請不要在這裡吸菸。",
+      "aliases": [
+        "煙草"
+      ],
+      "evidence": [
+        {
+          "surface": "たばこ",
+          "source": "grammar/n4-grammar-159/example: ここでたばこを吸わないでほしいです。 | grammar/n4-grammar-251/example"
+        }
+      ]
+    },
+    {
+      "word": "ちらし",
+      "kana": "ちらし",
+      "partOfSpeech": "名詞",
+      "meaning": "傳單；廣告單",
+      "example": "スーパーのちらしを見ます。",
+      "exampleKana": "すーぱーのちらしをみます。",
+      "exampleMeaning": "看超市的廣告傳單。",
+      "aliases": [
+        "チラシ"
+      ],
+      "evidence": [
+        {
+          "surface": "ちら",
+          "source": "reading/jp-reading-set-n4-077/passage: 母はスーパーのちらしを見て、卵が安いことを知りました。夕方は混むかもしれないので、昼前に買いに行くことにしました。 | jlpt-reading-n4/jlpt-reading-set-n4-077/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "ほうき",
+      "kana": "ほうき",
+      "partOfSpeech": "名詞",
+      "meaning": "掃把",
+      "example": "ほうきで部屋を掃除します。",
+      "exampleKana": "ほうきでへやをそうじします。",
+      "exampleMeaning": "用掃把打掃房間。",
+      "aliases": [
+        "箒"
+      ],
+      "evidence": [
+        {
+          "surface": "ほうき",
+          "source": "reading/jp-reading-q-n4-051-01/option: ほうき | jlpt-reading-n4/jlpt-reading-q-n4-051-01/option"
+        }
+      ]
+    },
+    {
+      "word": "ホール",
+      "kana": "ほーる",
+      "partOfSpeech": "名詞",
+      "meaning": "大廳；會堂",
+      "example": "ホールで発表します。",
+      "exampleKana": "ほーるではっぴょうします。",
+      "exampleMeaning": "在會堂發表。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "ホール",
+          "source": "reading/jp-reading-q-n4-011-01/option: 公民館のホール | jlpt-reading-n4/jlpt-reading-q-n4-011-01/option"
+        }
+      ]
+    },
+    {
+      "word": "マット",
+      "kana": "まっと",
+      "partOfSpeech": "名詞",
+      "meaning": "墊子",
+      "example": "ヨガマットを使います。",
+      "exampleKana": "よがまっとをつかいます。",
+      "exampleMeaning": "使用瑜珈墊。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "マット",
+          "source": "reading/jp-reading-q-n4-103-03/option: ヨガマット | jlpt-reading-n4/jlpt-reading-q-n4-103-03/option"
+        }
+      ]
+    },
+    {
+      "word": "一日中",
+      "kana": "いちにちじゅう",
+      "partOfSpeech": "副詞",
+      "meaning": "一整天",
+      "example": "一日中雨が降りました。",
+      "exampleKana": "いちにちじゅうあめがふりました。",
+      "exampleMeaning": "雨下了一整天。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "一日中",
+          "source": "reading/jp-reading-q-n4-067-01/option: 一日中 | jlpt-reading-n4/jlpt-reading-q-n4-067-01/option"
+        }
+      ]
+    },
+    {
+      "word": "延びる",
+      "kana": "のびる",
+      "partOfSpeech": "動詞",
+      "meaning": "延後；延長（時間或期限）",
+      "example": "予定が来週に延びました。",
+      "exampleKana": "よていがらいしゅうにのびました。",
+      "exampleMeaning": "預定行程延期到下週。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "延び",
+          "source": "reading/jp-reading-set-n4-051/passage: 地域清掃は日曜日の朝九時からです。軍手は公園に用意してありますが、飲み物は自分で持って来てください。雨の場合は来週に延びます。 | jlpt-reading-n4/jlpt-reading-set-n4-051/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "外す",
+      "kana": "はずす",
+      "partOfSpeech": "動詞",
+      "meaning": "取下；移除",
+      "example": "看板を外します。",
+      "exampleKana": "かんばんをはずします。",
+      "exampleMeaning": "取下招牌。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "外す",
+          "source": "reading/jp-reading-q-n4-062-01/option: 看板を外す | jlpt-reading-n4/jlpt-reading-q-n4-062-01/option"
+        }
+      ]
+    },
+    {
+      "word": "環境",
+      "kana": "かんきょう",
+      "partOfSpeech": "名詞",
+      "meaning": "環境",
+      "example": "環境について考えます。",
+      "exampleKana": "かんきょうについてかんがえます。",
+      "exampleMeaning": "思考環境相關問題。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "環境",
+          "source": "grammar/n4-grammar-275/clozePrompt: 環境問題__話しましょう。 | jlpt-grammar/jlpt-grammar-17c8b-n4-form-selection-n4-grammar-275/originalText"
+        }
+      ]
+    },
+    {
+      "word": "誤り",
+      "kana": "あやまり",
+      "partOfSpeech": "名詞",
+      "meaning": "錯誤",
+      "example": "作文の誤りを直します。",
+      "exampleKana": "さくぶんのあやまりをなおします。",
+      "exampleMeaning": "修改作文裡的錯誤。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "誤り",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-a98718d189416c48/equivalentExpression: 作文の誤りを修正しました"
+        }
+      ]
+    },
+    {
+      "word": "行事",
+      "kana": "ぎょうじ",
+      "partOfSpeech": "名詞",
+      "meaning": "活動；例行活動",
+      "example": "学校の行事に参加します。",
+      "exampleKana": "がっこうのぎょうじにさんかします。",
+      "exampleMeaning": "參加學校活動。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "行事",
+          "source": "reading/jp-reading-q-n4-021-01/option: 学校の行事 | jlpt-reading-n4/jlpt-reading-q-n4-021-01/option"
+        }
+      ]
+    },
+    {
+      "word": "合わせる",
+      "kana": "あわせる",
+      "partOfSpeech": "動詞",
+      "meaning": "配合；調整；合在一起",
+      "example": "時計を時刻に合わせます。",
+      "exampleKana": "とけいをじこくにあわせます。",
+      "exampleMeaning": "將時鐘調到正確時間。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "合わせ",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-usage-78367ad76c993eef/option: 「時計を正確な時刻に合わせた」という意味で、時計を大切に合わせましたと報告しました。"
+        }
+      ]
+    },
+    {
+      "word": "今まで",
+      "kana": "いままで",
+      "partOfSpeech": "副詞",
+      "meaning": "至今；一直到現在",
+      "example": "今まで本当にありがとうございました。",
+      "exampleKana": "いままでほんとうにありがとうございました。",
+      "exampleMeaning": "一直以來真的非常感謝。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "今まで",
+          "source": "reading/jp-reading-set-n4-012/passage: 駅前のパン屋は、来月から日曜日だけ開店時間が一時間遅くなります。平日は今まで通り朝七時からです。急いでいる人は前の日に買っておくとよさそうです。 | jlpt-reading-n4/jlpt-reading-set-n4-012/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "混ぜる",
+      "kana": "まぜる",
+      "partOfSpeech": "動詞",
+      "meaning": "混合；攪拌",
+      "example": "材料をよく混ぜます。",
+      "exampleKana": "ざいりょうをよくまぜます。",
+      "exampleMeaning": "把材料充分攪拌。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "混ぜる",
+          "source": "reading/jp-reading-q-n4-105-02/option: 燃えるごみと混ぜる | jlpt-reading-n4/jlpt-reading-q-n4-105-02/option"
+        }
+      ]
+    },
+    {
+      "word": "市立",
+      "kana": "しりつ",
+      "partOfSpeech": "名詞",
+      "meaning": "市立",
+      "example": "市立図書館へ行きます。",
+      "exampleKana": "しりつとしょかんへいきます。",
+      "exampleMeaning": "去市立圖書館。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "市立",
+          "source": "reading/jp-reading-set-n4-067/passage: 市立図書館では、今月から学習室の席を予約できます。予約は一人一日二時間までです。飲み物はふたがある物なら持ち込んでもいいですが、席で食事はできません。 | jlpt-reading-n4/jlpt-reading-set-n4-067/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "出かける",
+      "kana": "でかける",
+      "partOfSpeech": "動詞",
+      "meaning": "出門；外出",
+      "example": "朝早く出かけます。",
+      "exampleKana": "あさはやくでかけます。",
+      "exampleMeaning": "一早就出門。",
+      "aliases": [
+        "出掛ける"
+      ],
+      "evidence": [
+        {
+          "surface": "出かける",
+          "source": "grammar/n4-grammar-253/example: 出かけるところに友だちが来ました。 | jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-7da2c62e9dffd30a/displayText"
+        }
+      ]
+    },
+    {
+      "word": "初め",
+      "kana": "はじめ",
+      "partOfSpeech": "名詞",
+      "meaning": "起初；開頭",
+      "example": "初めは難しかったです。",
+      "exampleKana": "はじめはむずかしかったです。",
+      "exampleMeaning": "一開始很難。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "初め",
+          "source": "reading/jp-reading-q-n4-097-02/question: 初めの予定ではいつ働きますか。 | jlpt-reading-n4/jlpt-reading-q-n4-097-02/originalText"
+        },
+        {
+          "surface": "はじめ",
+          "source": "reading/jp-reading-set-n4-061/passage: 先月この町へ引っ越しました。はじめは道が分かりにくくて、買い物にも時間がかかりました。でも、近所の人が安いスーパーと静かな公園を教えてくれました。来月は地域清掃 | reading/jp-reading-q-n4-061-01/question | jlpt-reading-n4/jlpt-reading-set-n4-061/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "初日",
+      "kana": "しょにち",
+      "partOfSpeech": "名詞",
+      "meaning": "第一天",
+      "example": "旅行の初日は京都へ行きます。",
+      "exampleKana": "りょこうのしょにちはきょうとへいきます。",
+      "exampleMeaning": "旅行的第一天去京都。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "初日",
+          "source": "reading/jp-reading-set-n4-003/title: アルバイト初日 | jlpt-reading-n4/jlpt-reading-set-n4-003/originalTitle"
+        }
+      ]
+    },
+    {
+      "word": "小さな",
+      "kana": "ちいさな",
+      "partOfSpeech": "連體詞",
+      "meaning": "小小的（直接修飾名詞）",
+      "example": "小さな店に入りました。",
+      "exampleKana": "ちいさなみせにはいりました。",
+      "exampleMeaning": "走進一家小店。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "小さな",
+          "source": "reading/jp-reading-set-n4-062/passage: 文化祭の準備で、二年三組は教室を小さな喫茶店にします。金曜日の放課後に机を動かし、土曜日の朝に看板を付けます。食べ物を持って来る必要はありませんが、エプロンは各 | jlpt-reading-n4/jlpt-reading-set-n4-062/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "大きな",
+      "kana": "おおきな",
+      "partOfSpeech": "連體詞",
+      "meaning": "大大的（直接修飾名詞）",
+      "example": "大きな声で話します。",
+      "exampleKana": "おおきなこえではなします。",
+      "exampleMeaning": "大聲說話。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "大きな",
+          "source": "grammar/n4-grammar-065/example: 図書館で大きな声で話してはいけません。"
+        }
+      ]
+    },
+    {
+      "word": "焼きそば",
+      "kana": "やきそば",
+      "partOfSpeech": "名詞",
+      "meaning": "日式炒麵",
+      "example": "昼ご飯に焼きそばを食べます。",
+      "exampleKana": "ひるごはんにやきそばをたべます。",
+      "exampleMeaning": "午餐吃日式炒麵。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "焼きそば",
+          "source": "reading/jp-reading-set-n4-016/passage: 来週の学校祭で、私のクラスは焼きそばを売ります。昨日、みんなで役割を決めました。私はお金を集める係になりましたが、計算が苦手なので、佐藤さんと二人でやることにな | jlpt-reading-n4/jlpt-reading-set-n4-016/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "心当たり",
+      "kana": "こころあたり",
+      "partOfSpeech": "名詞",
+      "meaning": "線索；可能的對象；印象",
+      "example": "心当たりがあれば連絡してください。",
+      "exampleKana": "こころあたりがあればれんらくしてください。",
+      "exampleMeaning": "如果有線索，請聯絡。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "心当たり",
+          "source": "reading/jp-reading-set-n4-053/passage: 駅の掲示板に、青い傘の落とし物があると書いてあります。心当たりがある人は、午後八時までに改札横の事務室へ来てください。 | jlpt-reading-n4/jlpt-reading-set-n4-053/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "正面",
+      "kana": "しょうめん",
+      "partOfSpeech": "名詞",
+      "meaning": "正面",
+      "example": "正面の入口で待ちます。",
+      "exampleKana": "しょうめんのいりぐちでまちます。",
+      "exampleMeaning": "在正面入口等待。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "正面",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-6b05d6787c456508/equivalentExpression: 正面入口のすぐ外"
+        }
+      ]
+    },
+    {
+      "word": "代わり",
+      "kana": "かわり",
+      "partOfSpeech": "名詞",
+      "meaning": "代替；替代者",
+      "example": "母の代わりに買い物に行きます。",
+      "exampleKana": "ははのかわりにかいものにいきます。",
+      "exampleMeaning": "代替媽媽去購物。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "代わり",
+          "source": "reading/jp-reading-q-n4-016-01/option: 先生の代わりに料理を教えます | jlpt-reading-n4/jlpt-reading-q-n4-016-01/option"
+        }
+      ]
+    },
+    {
+      "word": "町内",
+      "kana": "ちょうない",
+      "partOfSpeech": "名詞",
+      "meaning": "社區內；街區內",
+      "example": "町内を掃除します。",
+      "exampleKana": "ちょうないをそうじします。",
+      "exampleMeaning": "打掃社區。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "町内",
+          "source": "reading/jp-reading-set-n4-023/passage: 日曜日の朝、町内で公園の掃除があります。参加する人は軍手を持って、八時五十分までに公園の入口に集まります。雨が強いときは中止ですが、小雨なら行います。終わったあ | jlpt-reading-n4/jlpt-reading-set-n4-023/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "店内",
+      "kana": "てんない",
+      "partOfSpeech": "名詞",
+      "meaning": "店內",
+      "example": "店内では静かにしてください。",
+      "exampleKana": "てんないではしずかにしてください。",
+      "exampleMeaning": "在店內請保持安靜。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "店内",
+          "source": "reading/jp-reading-set-n4-070/passage: カフェ森は、店内の工事のため来週だけ午後二時に閉店します。ランチは一時半まで注文できます。持ち帰りの飲み物は、閉店の十分前まで買えます。 | jlpt-reading-n4/jlpt-reading-set-n4-070/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "配送",
+      "kana": "はいそう",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "配送；運送",
+      "example": "荷物を配送します。",
+      "exampleKana": "にもつをはいそうします。",
+      "exampleMeaning": "配送包裹。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "配送",
+          "source": "reading/jp-reading-set-n4-075/title: 配送の知らせ | jlpt-reading-n4/jlpt-reading-set-n4-075/originalTitle"
+        }
+      ]
+    },
+    {
+      "word": "部室",
+      "kana": "ぶしつ",
+      "partOfSpeech": "名詞",
+      "meaning": "社團活動室",
+      "example": "部室で友達を待ちます。",
+      "exampleKana": "ぶしつでともだちをまちます。",
+      "exampleMeaning": "在社團活動室等朋友。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "部室",
+          "source": "reading/jp-reading-q-n4-097-01/option: 写真部の部室 | jlpt-reading-n4/jlpt-reading-q-n4-097-01/option"
+        }
+      ]
+    },
+    {
+      "word": "来店",
+      "kana": "らいてん",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "來店；光臨",
+      "example": "ご来店ありがとうございます。",
+      "exampleKana": "ごらいてんありがとうございます。",
+      "exampleMeaning": "感謝您的光臨。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "来店",
+          "source": "reading/jp-reading-q-n4-042-01/option: 来店したあと | jlpt-reading-n4/jlpt-reading-q-n4-042-01/option"
+        }
+      ]
+    },
+    {
+      "word": "あんな",
+      "kana": "あんな",
+      "partOfSpeech": "連體詞",
+      "meaning": "那樣的（較遠的人事物）",
+      "example": "あんな店に行ってみたいです。",
+      "exampleKana": "あんなみせにいってみたいです。",
+      "exampleMeaning": "想去看看那樣的店。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "あんな",
+          "source": "grammar/n4-grammar-267/example: あんなことを言わなければよかったです。"
+        }
+      ]
+    },
+    {
+      "word": "うどん",
+      "kana": "うどん",
+      "partOfSpeech": "名詞",
+      "meaning": "烏龍麵",
+      "example": "うどんを食べます。",
+      "exampleKana": "うどんをたべます。",
+      "exampleMeaning": "吃烏龍麵。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "うどん",
+          "source": "jlpt-reading-n5/jlpt-reading-17c9b-n5-message-eat-curry-question/option: うどん"
+        }
+      ]
+    },
+    {
+      "word": "キロ",
+      "kana": "きろ",
+      "partOfSpeech": "數量詞",
+      "meaning": "公斤；公里（依語境）",
+      "example": "荷物は二十キロです。",
+      "exampleKana": "にもつはにじゅっきろです。",
+      "exampleMeaning": "包裹重二十公斤。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "キロ",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-usage-78367ad76c993eef/option: 「この荷物は二十キロで重い」という意味で、この荷物は大切ですと説明しました。"
+        }
+      ]
+    },
+    {
+      "word": "こう",
+      "kana": "こう",
+      "partOfSpeech": "副詞",
+      "meaning": "這樣；如此",
+      "example": "こう書いてください。",
+      "exampleKana": "こうかいてください。",
+      "exampleMeaning": "請這樣寫。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "こう",
+          "source": "grammar/n5-grammar-230/option: こう"
+        }
+      ]
+    },
+    {
+      "word": "頃",
+      "kana": "ころ",
+      "partOfSpeech": "名詞",
+      "meaning": "時期；時候",
+      "example": "子どもの頃、よく遊びました。",
+      "exampleKana": "こどものころ、よくあそびました。",
+      "exampleMeaning": "小時候經常玩耍。",
+      "aliases": [
+        "ころ"
+      ],
+      "evidence": [
+        {
+          "surface": "ころ",
+          "source": "grammar/n4-grammar-154/example: 子どものころ、よく川で遊んだものです。"
+        }
+      ]
+    },
+    {
+      "word": "そば",
+      "kana": "そば",
+      "partOfSpeech": "名詞",
+      "meaning": "旁邊；附近",
+      "example": "川のそばに家があります。",
+      "exampleKana": "かわのそばにいえがあります。",
+      "exampleMeaning": "河邊有一間房子。",
+      "aliases": [
+        "側"
+      ],
+      "evidence": [
+        {
+          "surface": "そば",
+          "source": "jlpt-auto/jlpt-vocab-17c7b-n4-kanji-reading-src-1073/originalText: 川のそばに丸い石があります。"
+        }
+      ]
+    },
+    {
+      "word": "直ちに",
+      "kana": "ただちに",
+      "partOfSpeech": "副詞",
+      "meaning": "立即；立刻",
+      "example": "直ちに電話してください。",
+      "exampleKana": "ただちにでんわしてください。",
+      "exampleMeaning": "請立即打電話。",
+      "aliases": [
+        "ただちに"
+      ],
+      "evidence": [
+        {
+          "surface": "ただちに",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-ff23cc504802928b/equivalentExpression: ただちに電話してください"
+        }
+      ]
+    },
+    {
+      "word": "なし",
+      "kana": "なし",
+      "partOfSpeech": "名詞",
+      "meaning": "沒有；無",
+      "example": "砂糖なしで飲みます。",
+      "exampleKana": "さとうなしでのみます。",
+      "exampleMeaning": "不加糖飲用。",
+      "aliases": [
+        "無し"
+      ],
+      "evidence": [
+        {
+          "surface": "なし",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-5f2d615a2f15fd5e/option: 材料なしで作れます"
+        }
+      ]
+    },
+    {
+      "word": "従う",
+      "kana": "したがう",
+      "partOfSpeech": "動詞",
+      "meaning": "遵從；依照",
+      "example": "先生の指示に従います。",
+      "exampleKana": "せんせいのしじにしたがいます。",
+      "exampleMeaning": "遵從老師的指示。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "に従い",
+          "source": "reading/jp-reading-q-n4-035-01/explanation: 旅行で使うため、長く歩くなら大きいほうがいいという助言に従いました。"
+        }
+      ]
+    },
+    {
+      "word": "門",
+      "kana": "もん",
+      "partOfSpeech": "名詞",
+      "meaning": "門；大門",
+      "example": "学校の門で待ちます。",
+      "exampleKana": "がっこうのもんでまちます。",
+      "exampleMeaning": "在學校門口等待。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "もん",
+          "source": "jlpt-reading-n5/jlpt-reading-17c9b-n5-notice-and-message-school-trip-notice/originalPassage: せんせいからのおしらせです。あしたはえんそくです。はちじはんまでにがっこうのもんへきてください。おべんとうをもってきてください。"
+        }
+      ]
+    },
+    {
+      "word": "よろしく",
+      "kana": "よろしく",
+      "partOfSpeech": "副詞",
+      "meaning": "請多關照；妥善地",
+      "example": "よろしくお願いします。",
+      "exampleKana": "よろしくおねがいします。",
+      "exampleMeaning": "請多多關照。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "よろしく",
+          "source": "sho-sentence/book-17/parts.join: こちらこそ、よろしくお願いします。"
+        }
+      ]
+    },
+    {
+      "word": "隠す",
+      "kana": "かくす",
+      "partOfSpeech": "動詞",
+      "meaning": "隱藏；藏起來",
+      "example": "鍵を隠します。",
+      "exampleKana": "かぎをかくします。",
+      "exampleMeaning": "把鑰匙藏起來。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "隠し",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-27a0d649b20e0f75/option: 隠してください"
+        }
+      ]
+    },
+    {
+      "word": "延期",
+      "kana": "えんき",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "延期；推遲",
+      "example": "試合を延期します。",
+      "exampleKana": "しあいをえんきします。",
+      "exampleMeaning": "延後比賽。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "延期",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-f62bbb105ef4a95a/option: 旅行の日を延期しました"
+        }
+      ]
+    },
+    {
+      "word": "延長",
+      "kana": "えんちょう",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "延長",
+      "example": "会議の時間を延長します。",
+      "exampleKana": "かいぎのじかんをえんちょうします。",
+      "exampleMeaning": "延長會議時間。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "延長",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-a618fda0fe5ab32f/option: 会議を延長します"
+        }
+      ]
+    },
+    {
+      "word": "海外",
+      "kana": "かいがい",
+      "partOfSpeech": "名詞",
+      "meaning": "海外；國外",
+      "example": "海外で働きます。",
+      "exampleKana": "かいがいではたらきます。",
+      "exampleMeaning": "在海外工作。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "海外",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-usage-70aa956d54c925a1/option: 海外で働いた経験があります。"
+        }
+      ]
+    },
+    {
+      "word": "開始",
+      "kana": "かいし",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "開始",
+      "example": "授業を開始します。",
+      "exampleKana": "じゅぎょうをかいしします。",
+      "exampleMeaning": "開始上課。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "開始",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-a618fda0fe5ab32f/equivalentExpression: 会議を開始します"
+        }
+      ]
+    },
+    {
+      "word": "館内",
+      "kana": "かんない",
+      "partOfSpeech": "名詞",
+      "meaning": "館內",
+      "example": "館内では写真を撮れません。",
+      "exampleKana": "かんないではしゃしんをとれません。",
+      "exampleMeaning": "館內不能拍照。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "館内",
+          "source": "sentence/sc-n4-015/completeSentence: 館内で写真を撮ってはいけません。"
+        }
+      ]
+    },
+    {
+      "word": "希望",
+      "kana": "きぼう",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "希望；意願",
+      "example": "参加を希望します。",
+      "exampleKana": "さんかをきぼうします。",
+      "exampleMeaning": "希望參加。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "希望",
+          "source": "reading/jp-reading-q-n4-009-01/explanation: 参加希望者は木曜日までに名前と電話番号を書いて申し込みます。"
+        }
+      ]
+    },
+    {
+      "word": "休日",
+      "kana": "きゅうじつ",
+      "partOfSpeech": "名詞",
+      "meaning": "休假日",
+      "example": "休日は家で休みます。",
+      "exampleKana": "きゅうじつはいえでやすみます。",
+      "exampleMeaning": "休假日在家休息。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "休日",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-usage-03ab4659c12b4102/option: 休日は自由に過ごせます。"
+        }
+      ]
+    },
+    {
+      "word": "許す",
+      "kana": "ゆるす",
+      "partOfSpeech": "動詞",
+      "meaning": "允許；原諒",
+      "example": "友達の失敗を許します。",
+      "exampleKana": "ともだちのしっぱいをゆるします。",
+      "exampleMeaning": "原諒朋友的失誤。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "許し",
+          "source": "grammar/n4-grammar-254/clozePrompt: 今さら謝った__、許してもらえないでしょう。"
+        }
+      ]
+    },
+    {
+      "word": "広場",
+      "kana": "ひろば",
+      "partOfSpeech": "名詞",
+      "meaning": "廣場",
+      "example": "広場で待ち合わせます。",
+      "exampleKana": "ひろばでまちあわせます。",
+      "exampleMeaning": "在廣場碰面。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "広場",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-6b05d6787c456508/option: 駅から離れた広場"
+        }
+      ]
+    },
+    {
+      "word": "購入",
+      "kana": "こうにゅう",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "購買",
+      "example": "切符を購入します。",
+      "exampleKana": "きっぷをこうにゅうします。",
+      "exampleMeaning": "購買車票。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "購入",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-5d5eba183da78812/equivalentExpression: 切符を購入しました"
+        }
+      ]
+    },
+    {
+      "word": "今さら",
+      "kana": "いまさら",
+      "partOfSpeech": "副詞",
+      "meaning": "事到如今；現在才",
+      "example": "今さら変更できません。",
+      "exampleKana": "いまさらへんこうできません。",
+      "exampleMeaning": "事到如今已經不能變更。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "今さら",
+          "source": "grammar/n4-grammar-254/clozePrompt: 今さら謝った__、許してもらえないでしょう。"
+        }
+      ]
+    },
+    {
+      "word": "施設",
+      "kana": "しせつ",
+      "partOfSpeech": "名詞",
+      "meaning": "設施",
+      "example": "施設を利用します。",
+      "exampleKana": "しせつをりようします。",
+      "exampleMeaning": "使用設施。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "施設",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-usage-0b5d66f07549d41d/originalText: 施設の利用は午後九時までです。"
+        }
+      ]
+    },
+    {
+      "word": "修正",
+      "kana": "しゅうせい",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "修正；修改",
+      "example": "作文を修正します。",
+      "exampleKana": "さくぶんをしゅうせいします。",
+      "exampleMeaning": "修改作文。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "修正",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-a98718d189416c48/equivalentExpression: 作文の誤りを修正しました"
+        }
+      ]
+    },
+    {
+      "word": "終了",
+      "kana": "しゅうりょう",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "結束",
+      "example": "会議は五時に終了します。",
+      "exampleKana": "かいぎはごじにしゅうりょうします。",
+      "exampleMeaning": "會議五點結束。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "終了",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-0c3b8c73781772dd/equivalentExpression: 仕事は五時に終了します"
+        }
+      ]
+    },
+    {
+      "word": "助言",
+      "kana": "じょげん",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "建議；忠告",
+      "example": "先生に助言を求めます。",
+      "exampleKana": "せんせいにじょげんをもとめます。",
+      "exampleMeaning": "向老師尋求建議。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "助言",
+          "source": "reading/jp-reading-q-n4-035-01/explanation: 旅行で使うため、長く歩くなら大きいほうがいいという助言に従いました。"
+        }
+      ]
+    },
+    {
+      "word": "小学生",
+      "kana": "しょうがくせい",
+      "partOfSpeech": "名詞",
+      "meaning": "小學生",
+      "example": "妹は小学生です。",
+      "exampleKana": "いもうとはしょうがくせいです。",
+      "exampleMeaning": "妹妹是小學生。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "小学生",
+          "source": "jlpt-auto/jlpt-vocab-17c7b-n5-orthography-src-43/originalText: 弟は小学生です。"
+        }
+      ]
+    },
+    {
+      "word": "少量",
+      "kana": "しょうりょう",
+      "partOfSpeech": "名詞",
+      "meaning": "少量",
+      "example": "水を少量入れます。",
+      "exampleKana": "みずをしょうりょういれます。",
+      "exampleMeaning": "加入少量的水。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "少量",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-73c4d84bede74b9a/equivalentExpression: 少量入れてください"
+        }
+      ]
+    },
+    {
+      "word": "睡眠",
+      "kana": "すいみん",
+      "partOfSpeech": "名詞",
+      "meaning": "睡眠",
+      "example": "十分な睡眠が必要です。",
+      "exampleKana": "じゅうぶんなすいみんがひつようです。",
+      "exampleMeaning": "需要充足的睡眠。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "睡眠",
+          "source": "grammar/n4-grammar-288/clozePrompt: 健康でいる__、睡眠が大切です。"
+        }
+      ]
+    },
+    {
+      "word": "待ち合わせ",
+      "kana": "まちあわせ",
+      "partOfSpeech": "名詞",
+      "meaning": "約定碰面",
+      "example": "駅で待ち合わせをします。",
+      "exampleKana": "えきでまちあわせをします。",
+      "exampleMeaning": "約定在車站碰面。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "待ち合わせ",
+          "source": "sentence/sc-n5-017/completeSentence: 駅でだれと待ち合わせますか。"
+        }
+      ]
+    },
+    {
+      "word": "単語",
+      "kana": "たんご",
+      "partOfSpeech": "名詞",
+      "meaning": "單字；詞彙",
+      "example": "新しい単語を覚えます。",
+      "exampleKana": "あたらしいたんごをおぼえます。",
+      "exampleMeaning": "學習新的單字。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "単語",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-usage-0b5d66f07549d41d/option: 分からない単語を辞書で利用しました。"
+        }
+      ]
+    },
+    {
+      "word": "お土産",
+      "kana": "おみやげ",
+      "partOfSpeech": "名詞",
+      "meaning": "伴手禮；土產",
+      "example": "友達にお土産を買います。",
+      "exampleKana": "ともだちにおみやげをかいます。",
+      "exampleMeaning": "買伴手禮給朋友。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "土産",
+          "source": "listening/jl-069/japanese: この店でお土産を買います。"
+        }
+      ]
+    },
+    {
+      "word": "道順",
+      "kana": "みちじゅん",
+      "partOfSpeech": "名詞",
+      "meaning": "路線；走法",
+      "example": "駅までの道順を聞きます。",
+      "exampleKana": "えきまでのみちじゅんをききます。",
+      "exampleMeaning": "詢問到車站的走法。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "道順",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-usage-475e88713bbd53f0/option: 駅への道順を知るため、地図で心配しました。"
+        }
+      ]
+    },
+    {
+      "word": "悩む",
+      "kana": "なやむ",
+      "partOfSpeech": "動詞",
+      "meaning": "煩惱；苦惱",
+      "example": "一人で悩まないでください。",
+      "exampleKana": "ひとりでなやまないでください。",
+      "exampleMeaning": "請不要獨自煩惱。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "悩む",
+          "source": "grammar/n4-grammar-193/example: 一人で悩むくらいなら、友だちに相談します。"
+        }
+      ]
+    },
+    {
+      "word": "評価",
+      "kana": "ひょうか",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "評價；評估",
+      "example": "作品を評価します。",
+      "exampleKana": "さくひんをひょうかします。",
+      "exampleMeaning": "評價作品。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "評価",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-usage-5fb91cf6df914f81/option: 「時計が正確で満足した」という意味で、この時計は残念ですと評価しました。"
+        }
+      ]
+    },
+    {
+      "word": "病気",
+      "kana": "びょうき",
+      "partOfSpeech": "名詞",
+      "meaning": "疾病；生病",
+      "example": "病気で学校を休みました。",
+      "exampleKana": "びょうきでがっこうをやすみました。",
+      "exampleMeaning": "因生病而請假沒去學校。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "病気",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-752168c8c5207b4d/displayText: 「病気が治って、今は元気です。」の「元気」と、この文で最も近い意味の表現を選んでください。"
+        }
+      ]
+    },
+    {
+      "word": "不要",
+      "kana": "ふよう",
+      "partOfSpeech": "な形容詞",
+      "meaning": "不需要的；多餘的",
+      "example": "この紙は不要です。",
+      "exampleKana": "このかみはふようです。",
+      "exampleMeaning": "這張紙不需要了。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "不要",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-c24f057bbe974590/option: この写真は不要です"
+        }
+      ]
+    },
+    {
+      "word": "風邪",
+      "kana": "かぜ",
+      "partOfSpeech": "名詞",
+      "meaning": "感冒",
+      "example": "風邪をひきました。",
+      "exampleKana": "かぜをひきました。",
+      "exampleMeaning": "感冒了。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "風邪",
+          "source": "sentence/sc-n4-012/completeSentence: 窓を開けたまま寝ると風邪をひきますよ。"
+        }
+      ]
+    },
+    {
+      "word": "余る",
+      "kana": "あまる",
+      "partOfSpeech": "動詞",
+      "meaning": "剩餘",
+      "example": "材料が余りました。",
+      "exampleKana": "ざいりょうがあまりました。",
+      "exampleMeaning": "材料有剩餘。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "余り",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-d9eaa7be23358771/option: パスポートが余ります"
+        }
+      ]
+    },
+    {
+      "word": "裏口",
+      "kana": "うらぐち",
+      "partOfSpeech": "名詞",
+      "meaning": "後門",
+      "example": "裏口から入ります。",
+      "exampleKana": "うらぐちからはいります。",
+      "exampleMeaning": "從後門進入。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "裏口",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-6b05d6787c456508/option: 駅の裏口の外"
+        }
+      ]
+    },
+    {
+      "word": "離れる",
+      "kana": "はなれる",
+      "partOfSpeech": "動詞",
+      "meaning": "離開；相距",
+      "example": "駅から離れた家に住んでいます。",
+      "exampleKana": "えきからはなれたいえにすんでいます。",
+      "exampleMeaning": "住在離車站較遠的房子裡。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "離れ",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-6b05d6787c456508/option: 駅から離れた広場"
+        }
+      ]
+    },
+    {
+      "word": "なる",
+      "kana": "なる",
+      "partOfSpeech": "動詞",
+      "meaning": "變成；成為",
+      "example": "春になると暖かくなります。",
+      "exampleKana": "はるになるとあたたかくなります。",
+      "exampleMeaning": "到了春天就會變暖。",
+      "aliases": [
+        "成る"
+      ],
+      "evidence": [
+        {
+          "surface": "なる",
+          "source": "grammar/n4-grammar-128/similar: 〜ことになる | grammar/n4-grammar-129/grammar | grammar/n4-grammar-148/grammar"
+        },
+        {
+          "surface": "なります",
+          "source": "grammar/n4-grammar-191/example: 考えれば考えるほど難しくなります。 | grammar/n4-grammar-250/option | grammar/n4-grammar-280/clozePrompt"
+        }
+      ]
+    },
+    {
+      "word": "できる",
+      "kana": "できる",
+      "partOfSpeech": "動詞",
+      "meaning": "能夠；完成",
+      "example": "一人で料理ができます。",
+      "exampleKana": "ひとりでりょうりができます。",
+      "exampleMeaning": "能夠一個人做菜。",
+      "aliases": [
+        "出来る"
+      ],
+      "evidence": [
+        {
+          "surface": "できる",
+          "source": "grammar/n4-grammar-121/grammar: 〜ことができる | grammar/n4-grammar-122/similar | grammar/n4-grammar-146/similar"
+        },
+        {
+          "surface": "でき",
+          "source": "grammar/n4-grammar-121/example: 私は漢字を読むことができます。 | grammar/n4-grammar-149/grammar | grammar/n4-grammar-203/example"
+        }
+      ]
+    },
+    {
+      "word": "つもり",
+      "kana": "つもり",
+      "partOfSpeech": "名詞",
+      "meaning": "打算；意圖",
+      "example": "明日行くつもりです。",
+      "exampleKana": "あしたいくつもりです。",
+      "exampleMeaning": "打算明天去。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "つもり",
+          "source": "grammar/n4-grammar-070/similar: 〜つもりだ | grammar/n4-grammar-248/grammar | grammar/n4-grammar-249/similar.quoted"
+        }
+      ]
+    },
+    {
+      "word": "ふた",
+      "kana": "ふた",
+      "partOfSpeech": "名詞",
+      "meaning": "蓋子",
+      "example": "ふたを閉めます。",
+      "exampleKana": "ふたをしめます。",
+      "exampleMeaning": "蓋上蓋子。",
+      "aliases": [
+        "蓋"
+      ],
+      "evidence": [
+        {
+          "surface": "ふた",
+          "source": "reading/jp-reading-set-n4-067/passage: 市立図書館では、今月から学習室の席を予約できます。予約は一人一日二時間までです。飲み物はふたがある物なら持ち込んでもいいですが、席で食事はできません。 | reading/jp-reading-q-n4-067-02/option | jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-080cc09d4d785e96/option"
+        }
+      ]
+    },
+    {
+      "word": "うち",
+      "kana": "うち",
+      "partOfSpeech": "名詞",
+      "meaning": "家裡；內部；……期間內",
+      "example": "うちで昼ご飯を食べます。",
+      "exampleKana": "うちでひるごはんをたべます。",
+      "exampleMeaning": "在家裡吃午餐。",
+      "aliases": [
+        "内"
+      ],
+      "evidence": [
+        {
+          "surface": "うち",
+          "source": "grammar/n4-grammar-187/grammar: 〜ているうちに | grammar/n4-grammar-188/grammar | jlpt-reading-n5/jlpt-reading-17c9b-n5-short-passage-bakery-breakfast/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "～回",
+      "kana": "かい",
+      "partOfSpeech": "數量詞",
+      "meaning": "次；回（次數或場次）",
+      "example": "一回だけ見ました。",
+      "exampleKana": "いっかいだけみました。",
+      "exampleMeaning": "只看了一次。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "回",
+          "source": "reading/jp-reading-set-n4-002/passage: 由美さんは友だちと映画を見る予定です。七時の回は人気で席が前の方しかありませんでした。少し待てば八時半の回で真ん中の席が取れるので、二人は遅い回にしました。 | reading/jp-reading-q-n4-002-01/question | reading/jp-reading-set-n4-028/passage"
+        }
+      ]
+    },
+    {
+      "word": "物",
+      "kana": "もの",
+      "partOfSpeech": "名詞",
+      "meaning": "東西；物品",
+      "example": "甘い物が好きです。",
+      "exampleKana": "あまいものがすきです。",
+      "exampleMeaning": "喜歡甜食。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "物",
+          "source": "grammar/n5-grammar-237/clozePrompt: 私は甘い物__好きです。 | grammar/n4-grammar-255/clozePrompt | reading/jp-reading-set-n4-015/passage"
+        }
+      ]
+    },
+    {
+      "word": "席",
+      "kana": "せき",
+      "partOfSpeech": "名詞",
+      "meaning": "座位",
+      "example": "席を予約します。",
+      "exampleKana": "せきをよやくします。",
+      "exampleMeaning": "預約座位。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "席",
+          "source": "reading/jp-reading-set-n4-002/passage: 由美さんは友だちと映画を見る予定です。七時の回は人気で席が前の方しかありませんでした。少し待てば八時半の回で真ん中の席が取れるので、二人は遅い回にしました。 | reading/jp-reading-q-n4-002-01/option | reading/jp-reading-set-n4-022/passage"
+        }
+      ]
+    },
+    {
+      "word": "別",
+      "kana": "べつ",
+      "partOfSpeech": "名詞/な形容詞",
+      "meaning": "另外；不同",
+      "example": "別の箱に入れます。",
+      "exampleKana": "べつのはこにいれます。",
+      "exampleMeaning": "放進另一個箱子。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "別",
+          "source": "reading/jp-reading-set-n4-035/passage: 私は靴屋で黒い靴を見ていました。値段は安かったですが、少し小さく感じました。店員は『長く歩くなら、少し大きいほうがいいですよ』と言いました。私は旅行で使うので、 | reading/jp-reading-q-n4-035-01/question | reading/jp-reading-set-n4-052/passage"
+        }
+      ]
+    },
+    {
+      "word": "～方",
+      "kana": "かた",
+      "partOfSpeech": "接尾詞",
+      "meaning": "……的做法；方式（かた）",
+      "example": "作り方を教えてください。",
+      "exampleKana": "つくりかたをおしえてください。",
+      "exampleMeaning": "請教我製作方法。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "方",
+          "source": "reading/jp-reading-set-n4-001/passage: 中村さんは妹にお菓子を送りたくて郵便局へ行きました。箱が少し大きかったので、窓口の人に安い送り方を聞きました。明日着く必要はないため、普通の便で送ることにしまし | reading/jp-reading-set-n4-002/passage | reading/jp-reading-set-n4-046/passage"
+        }
+      ]
+    },
+    {
+      "word": "便",
+      "kana": "びん",
+      "partOfSpeech": "名詞",
+      "meaning": "班次；郵遞服務",
+      "example": "普通の便で荷物を送ります。",
+      "exampleKana": "ふつうのびんでにもつをおくります。",
+      "exampleMeaning": "用普通郵遞寄送包裹。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "便",
+          "source": "reading/jp-reading-set-n4-001/passage: 中村さんは妹にお菓子を送りたくて郵便局へ行きました。箱が少し大きかったので、窓口の人に安い送り方を聞きました。明日着く必要はないため、普通の便で送ることにしまし | reading/jp-reading-q-n4-001-01/question | jlpt-reading-n4/jlpt-reading-set-n4-001/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "間",
+      "kana": "あいだ",
+      "partOfSpeech": "名詞",
+      "meaning": "之間；期間",
+      "example": "夏休みの間、日本語を勉強します。",
+      "exampleKana": "なつやすみのあいだ、にほんごをべんきょうします。",
+      "exampleMeaning": "暑假期間學習日文。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "間",
+          "source": "grammar/n4-grammar-114/grammar: 〜間 | grammar/n4-grammar-115/grammar | grammar/n4-grammar-187/similar"
+        }
+      ]
+    },
+    {
+      "word": "時",
+      "kana": "とき",
+      "partOfSpeech": "名詞",
+      "meaning": "時候；時間",
+      "example": "家を出る時、鍵を確認します。",
+      "exampleKana": "いえをでるとき、かぎをかくにんします。",
+      "exampleMeaning": "出門時確認鑰匙。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "時",
+          "source": "grammar/n4-grammar-134/example: 家を出ようとした時、電話が鳴りました。 | grammar/n4-grammar-152/example | grammar/n4-grammar-274/option"
+        }
+      ]
+    },
+    {
+      "word": "底",
+      "kana": "そこ",
+      "partOfSpeech": "名詞",
+      "meaning": "底部",
+      "example": "靴の底が濡れています。",
+      "exampleKana": "くつのそこがぬれています。",
+      "exampleMeaning": "鞋底濕了。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "底",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n5-paraphrase-ef98fbcb803cd961/option: 底がすべりやすい"
+        }
+      ]
+    },
+    {
+      "word": "誘い",
+      "kana": "さそい",
+      "partOfSpeech": "名詞",
+      "meaning": "邀請",
+      "example": "友達の誘いを受けました。",
+      "exampleKana": "ともだちのさそいをうけました。",
+      "exampleMeaning": "接受了朋友的邀請。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "誘い",
+          "source": "reading/jp-reading-set-n4-074/title: 友だちの誘い | jlpt-reading-n4/jlpt-reading-set-n4-074/originalTitle"
+        }
+      ]
+    },
+    {
+      "word": "読み聞かせ",
+      "kana": "よみきかせ",
+      "partOfSpeech": "名詞",
+      "meaning": "朗讀給他人聽（如念故事給孩子聽）",
+      "example": "図書館で読み聞かせをします。",
+      "exampleKana": "としょかんでよみきかせをします。",
+      "exampleMeaning": "在圖書館念故事給人聽。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "読み聞かせ会",
+          "source": "reading/jp-reading-set-n4-019/vocabulary.word: 読み聞かせ会 | jlpt-reading-n4/jlpt-reading-set-n4-019/rubyTerms.text"
+        }
+      ]
+    },
+    {
+      "word": "一つ",
+      "kana": "ひとつ",
+      "partOfSpeech": "數量詞",
+      "meaning": "一個",
+      "example": "パンを一つください。",
+      "exampleKana": "ぱんをひとつください。",
+      "exampleMeaning": "請給我一個麵包。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "一つ",
+          "source": "reading/jp-reading-set-n4-069/passage: 駅前の道路工事のため、三番バスは来週の月曜日から一週間、南口には止まりません。南口へ行く人は、一つ前の市役所前で降りて歩いてください。 | listening/jl-020/japanese | jlpt-reading-n4/jlpt-reading-set-n4-069/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "二つ",
+      "kana": "ふたつ",
+      "partOfSpeech": "數量詞",
+      "meaning": "兩個",
+      "example": "りんごを二つ買います。",
+      "exampleKana": "りんごをふたつかいます。",
+      "exampleMeaning": "買兩顆蘋果。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "二つ",
+          "source": "reading/jp-reading-set-n4-018/passage: 田中さんたちは春休みに京都へ行く予定です。最初は日帰りで行こうと思っていましたが、見たい場所が多いので、一泊することにしました。ホテルは駅の近くにしました。朝早 | sentence/sc-n5-023/completeSentence | jlpt-reading-n4/jlpt-reading-set-n4-018/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "三つ",
+      "kana": "みっつ",
+      "partOfSpeech": "數量詞",
+      "meaning": "三個",
+      "example": "りんごを三つ買います。",
+      "exampleKana": "りんごをみっつかいます。",
+      "exampleMeaning": "買三顆蘋果。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "三つ",
+          "source": "sentence/sc-n5-016/completeSentence: 父はりんごを三つ買いましたよ。"
+        }
+      ]
+    },
+    {
+      "word": "何人",
+      "kana": "なんにん",
+      "partOfSpeech": "疑問詞",
+      "meaning": "幾個人",
+      "example": "何人で来ますか。",
+      "exampleKana": "なんにんできますか。",
+      "exampleMeaning": "會有幾個人來？",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "何人",
+          "source": "grammar/n5-grammar-224/option: 何人 | grammar/n5-grammar-226/option"
+        }
+      ]
+    },
+    {
+      "word": "～週間",
+      "kana": "しゅうかん",
+      "partOfSpeech": "數量詞",
+      "meaning": "週；星期（期間）",
+      "example": "二週間休みます。",
+      "exampleKana": "にしゅうかんやすみます。",
+      "exampleMeaning": "休息兩週。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "週間",
+          "source": "reading/jp-reading-set-n4-040/passage: 佐藤さんは図書館で料理の本を借りました。二週間借りることができますが、旅行に行くので、来週返すつもりです。 | jlpt-reading-n4/jlpt-reading-set-n4-040/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "～枚",
+      "kana": "まい",
+      "partOfSpeech": "數量詞",
+      "meaning": "張；片（薄平物品的助數詞）",
+      "example": "切符を二枚買います。",
+      "exampleKana": "きっぷをにまいかいます。",
+      "exampleMeaning": "買兩張票。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "枚",
+          "source": "grammar/n5-grammar-224/option: 何枚"
+        }
+      ]
+    },
+    {
+      "word": "～頃",
+      "kana": "ごろ",
+      "partOfSpeech": "接尾詞",
+      "meaning": "大約……時；左右",
+      "example": "七時ごろ帰ります。",
+      "exampleKana": "しちじごろかえります。",
+      "exampleMeaning": "大約七點回家。",
+      "aliases": [
+        "～ごろ"
+      ],
+      "evidence": [
+        {
+          "surface": "ごろ",
+          "source": "grammar/n5-grammar-228/grammar: 〜ごろ | grammar/n5-grammar-229/similar.quoted | reading/jp-reading-set-n4-033/passage"
+        }
+      ]
+    },
+    {
+      "word": "度",
+      "kana": "たび",
+      "partOfSpeech": "名詞",
+      "meaning": "每次；每回",
+      "example": "会うたびに話します。",
+      "exampleKana": "あうたびにはなします。",
+      "exampleMeaning": "每次見面都會聊天。",
+      "aliases": [
+        "たび"
+      ],
+      "evidence": [
+        {
+          "surface": "たび",
+          "source": "grammar/n4-grammar-190/grammar: 〜たびに"
+        }
+      ]
+    },
+    {
+      "word": "せい",
+      "kana": "せい",
+      "partOfSpeech": "名詞",
+      "meaning": "原因；通常指不好的原因",
+      "example": "雨のせいで遅れました。",
+      "exampleKana": "あめのせいでおくれました。",
+      "exampleMeaning": "因為下雨而遲到了。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "せい",
+          "source": "grammar/n4-grammar-182/similar: 〜せいで | grammar/n4-grammar-183/grammar | jlpt-auto/jlpt-vocab-17c7b-n5-orthography-src-43/displayText"
+        }
+      ]
+    },
+    {
+      "word": "はず",
+      "kana": "はず",
+      "partOfSpeech": "名詞",
+      "meaning": "按理應該；預期",
+      "example": "明日は休みのはずです。",
+      "exampleKana": "あしたはやすみのはずです。",
+      "exampleMeaning": "明天應該是休假日。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "はず",
+          "source": "grammar/n4-grammar-082/grammar: 〜はずだ | grammar/n4-grammar-161/grammar | grammar/n4-grammar-164/similar"
+        }
+      ]
+    },
+    {
+      "word": "いっぱい",
+      "kana": "いっぱい",
+      "partOfSpeech": "副詞",
+      "meaning": "滿滿地；直到某段時間為止",
+      "example": "今月いっぱい使えません。",
+      "exampleKana": "こんげついっぱいつかえません。",
+      "exampleMeaning": "整個本月都無法使用。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "いっぱい",
+          "source": "reading/jp-reading-set-n4-008/passage: 駅の東出口は工事のため、今月いっぱい使うことができません。バス停へ行く人は、西出口を出て右へ曲がってください。いつもより五分ぐらいかかるかもしれません。 | reading/jp-reading-set-n4-022/passage | reading/jp-reading-q-n4-022-01/explanation"
+        }
+      ]
+    },
+    {
+      "word": "過ぎる",
+      "kana": "すぎる",
+      "partOfSpeech": "動詞",
+      "meaning": "超過；經過；過於",
+      "example": "食べすぎないでください。",
+      "exampleKana": "たべすぎないでください。",
+      "exampleMeaning": "請不要吃太多。",
+      "aliases": [
+        "すぎる"
+      ],
+      "evidence": [
+        {
+          "surface": "すぎる",
+          "source": "grammar/n4-grammar-120/grammar: 〜すぎる | reading/jp-reading-set-n4-021/passage | reading/jp-reading-q-n4-041-01/option"
+        }
+      ]
+    },
+    {
+      "word": "方",
+      "kana": "ほう",
+      "partOfSpeech": "名詞",
+      "meaning": "方向；一方；比較的對象（ほう）",
+      "example": "大きい方を選びます。",
+      "exampleKana": "おおきいほうをえらびます。",
+      "exampleMeaning": "選擇較大的那一個。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "方",
+          "source": "reading/jp-reading-set-n4-001/passage: 中村さんは妹にお菓子を送りたくて郵便局へ行きました。箱が少し大きかったので、窓口の人に安い送り方を聞きました。明日着く必要はないため、普通の便で送ることにしまし | reading/jp-reading-set-n4-002/passage | reading/jp-reading-set-n4-046/passage"
+        }
+      ]
+    },
+    {
+      "word": "もう一度",
+      "kana": "もういちど",
+      "partOfSpeech": "副詞",
+      "meaning": "再一次",
+      "example": "もう一度言ってください。",
+      "exampleKana": "もういちどいってください。",
+      "exampleMeaning": "請再說一次。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "もう一度",
+          "source": "grammar/n4-grammar-073/example: 先生にもう一度説明してほしいです。 | grammar/n4-grammar-171/example | reading/jp-reading-q-n4-010-01/option"
+        }
+      ]
+    },
+    {
+      "word": "もう少し",
+      "kana": "もうすこし",
+      "partOfSpeech": "副詞",
+      "meaning": "再多一點；再稍微",
+      "example": "もう少し待ってください。",
+      "exampleKana": "もうすこしまってください。",
+      "exampleMeaning": "請再稍等一下。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "もう少し",
+          "source": "grammar/n4-grammar-186/example: もう少しで転ぶところでした。 | listening/jl-050/japanese"
+        }
+      ]
+    },
+    {
+      "word": "くらい",
+      "kana": "くらい",
+      "partOfSpeech": "接尾詞",
+      "meaning": "大約；左右；程度（另讀ぐらい）",
+      "example": "十分くらいかかります。",
+      "exampleKana": "じゅっぷんくらいかかります。",
+      "exampleMeaning": "大約需要十分鐘。",
+      "aliases": [
+        "ぐらい"
+      ],
+      "evidence": [
+        {
+          "surface": "くらい",
+          "source": "grammar/n4-grammar-118/grammar: 〜くらい/ぐらい | grammar/n4-grammar-119/similar | grammar/n4-grammar-193/grammar"
+        }
+      ]
+    },
+    {
+      "word": "お客さん",
+      "kana": "おきゃくさん",
+      "partOfSpeech": "名詞",
+      "meaning": "客人；顧客（較禮貌）",
+      "example": "お客さんが来ました。",
+      "exampleKana": "おきゃくさんがきました。",
+      "exampleMeaning": "客人來了。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "お客",
+          "source": "reading/jp-reading-q-n4-016-02/option: お客さん | jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-e9f1b5ac6e0674e4/displayText | jlpt-reading-n4/jlpt-reading-q-n4-016-02/option"
+        }
+      ]
+    },
+    {
+      "word": "期末",
+      "kana": "きまつ",
+      "partOfSpeech": "名詞",
+      "meaning": "期末",
+      "example": "期末試験の準備をします。",
+      "exampleKana": "きまつしけんのじゅんびをします。",
+      "exampleMeaning": "準備期末考試。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "期末",
+          "source": "reading/jp-reading-set-n4-037/title: 期末試験の計画"
+        }
+      ]
+    },
+    {
+      "word": "収集",
+      "kana": "しゅうしゅう",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "收集；收取",
+      "example": "ごみを収集します。",
+      "exampleKana": "ごみをしゅうしゅうします。",
+      "exampleMeaning": "收取垃圾。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "収集",
+          "source": "reading/jp-reading-set-n4-006/title: ごみ収集日の変更"
+        }
+      ]
+    },
+    {
+      "word": "宅配",
+      "kana": "たくはい",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "宅配；送貨到家",
+      "example": "荷物を宅配で送ります。",
+      "exampleKana": "にもつをたくはいでおくります。",
+      "exampleMeaning": "用宅配寄送包裹。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "宅配",
+          "source": "reading/jp-reading-set-n4-045/passage: 宅配会社から不在票が入っていました。"
+        }
+      ]
+    },
+    {
+      "word": "置き場",
+      "kana": "おきば",
+      "partOfSpeech": "名詞",
+      "meaning": "放置場所",
+      "example": "自転車置き場を探します。",
+      "exampleKana": "じてんしゃおきばをさがします。",
+      "exampleMeaning": "尋找腳踏車停放處。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "置き場",
+          "source": "reading/jp-reading-set-n4-090/title: 自転車置き場"
+        }
+      ]
+    },
+    {
+      "word": "営業",
+      "kana": "えいぎょう",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "營業；業務",
+      "example": "店は明日も営業します。",
+      "exampleKana": "みせはあしたもえいぎょうします。",
+      "exampleMeaning": "店家明天也照常營業。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "営業",
+          "source": "reading/jp-reading-set-n4-012/title: 店の営業時間"
+        }
+      ]
+    },
+    {
+      "word": "停車",
+      "kana": "ていしゃ",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "停車；停靠",
+      "example": "次の駅に停車します。",
+      "exampleKana": "つぎのえきにていしゃします。",
+      "exampleMeaning": "在下一站停靠。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "停車",
+          "source": "reading/jp-reading-set-n4-046/passage: 各駅停車に乗ります。"
+        }
+      ]
+    },
+    {
+      "word": "学習",
+      "kana": "がくしゅう",
+      "partOfSpeech": "名詞／する動詞",
+      "meaning": "學習",
+      "example": "毎日日本語を学習します。",
+      "exampleKana": "まいにちにほんごをがくしゅうします。",
+      "exampleMeaning": "每天學習日文。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "学習",
+          "source": "reading/jp-reading-set-n4-067/passage: 学習室の席を予約できます。"
+        }
+      ]
+    },
+    {
+      "word": "職員",
+      "kana": "しょくいん",
+      "partOfSpeech": "名詞",
+      "meaning": "職員；員工",
+      "example": "図書館の職員に聞きます。",
+      "exampleKana": "としょかんのしょくいんにききます。",
+      "exampleMeaning": "詢問圖書館的職員。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "職員",
+          "source": "reading/jp-reading-set-n4-031/passage: 職員室へ持って行きました。"
+        }
+      ]
+    },
+    {
+      "word": "不在",
+      "kana": "ふざい",
+      "partOfSpeech": "名詞",
+      "meaning": "不在；外出",
+      "example": "担当者は不在です。",
+      "exampleKana": "たんとうしゃはふざいです。",
+      "exampleMeaning": "負責人不在。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "不在",
+          "source": "reading/jp-reading-set-n4-045/passage: 不在票が入っていました。"
+        }
+      ]
+    },
+    {
+      "word": "ヨガマット",
+      "kana": "よがまっと",
+      "partOfSpeech": "名詞",
+      "meaning": "瑜珈墊",
+      "example": "ヨガマットを持って行きます。",
+      "exampleKana": "よがまっとをもっていきます。",
+      "exampleMeaning": "帶瑜珈墊去。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "ヨガマット",
+          "source": "reading/jp-reading-set-n4-103/passage: ヨガマット"
+        }
+      ]
+    },
+    {
+      "word": "でも",
+      "kana": "でも",
+      "partOfSpeech": "接続詞",
+      "meaning": "但是；不過",
+      "example": "行きたいです。でも、時間がありません。",
+      "exampleKana": "いきたいです。でも、じかんがありません。",
+      "exampleMeaning": "我想去，但是沒有時間。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "でも",
+          "source": "grammar/n5-grammar-046/similar: でも | reading/jp-reading-set-n4-004/passage | reading/jp-reading-q-n4-026-01/explanation"
+        }
+      ]
+    },
+    {
+      "word": "けれども",
+      "kana": "けれども",
+      "partOfSpeech": "接続詞",
+      "meaning": "可是；然而",
+      "example": "少し高いけれども、便利です。",
+      "exampleKana": "すこしたかいけれども、べんりです。",
+      "exampleMeaning": "雖然有點貴，但是很方便。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "けれども",
+          "source": "grammar/n4-grammar-196/grammar: 〜けれども | grammar/n4-grammar-197/similar | grammar/n4-grammar-200/similar"
+        }
+      ]
+    },
+    {
+      "word": "ですから",
+      "kana": "ですから",
+      "partOfSpeech": "接続詞",
+      "meaning": "所以；因此（較禮貌）",
+      "example": "雨です。ですから、行きません。",
+      "exampleKana": "あめです。ですから、いきません。",
+      "exampleMeaning": "下雨了，所以不去。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "ですから",
+          "source": "grammar/n5-grammar-045/example: 暑いですから、窓を開けます。 | grammar/n5-grammar-046/option"
+        }
+      ]
+    },
+    {
+      "word": "当たる",
+      "kana": "あたる",
+      "partOfSpeech": "動詞",
+      "meaning": "碰到；相當於；命中",
+      "example": "この言葉に当たる英語を調べます。",
+      "exampleKana": "このことばにあたるえいごをしらべます。",
+      "exampleMeaning": "查詢與這個詞相當的英文。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "にあたる",
+          "source": "reading/jp-reading-q-n4-096-01/explanation: 文章に「来週」にあたる内容があります。 | reading/jp-reading-q-n4-096-02/explanation | reading/jp-reading-q-n4-096-03/explanation"
+        }
+      ]
+    },
+    {
+      "word": "ご覧",
+      "kana": "ごらん",
+      "partOfSpeech": "名詞",
+      "meaning": "看；觀看（尊敬語用法）",
+      "example": "こちらをご覧ください。",
+      "exampleKana": "こちらをごらんください。",
+      "exampleMeaning": "請看這裡。",
+      "aliases": [
+        "ごらん"
+      ],
+      "evidence": [
+        {
+          "surface": "ごらん",
+          "source": "grammar/n4-grammar-143/grammar: 〜てごらん"
+        }
+      ]
+    },
+    {
+      "word": "上る",
+      "kana": "のぼる",
+      "partOfSpeech": "動詞",
+      "meaning": "向上；走上",
+      "example": "階段をゆっくり上ります。",
+      "exampleKana": "かいだんをゆっくりのぼります。",
+      "exampleMeaning": "慢慢走上樓梯。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "上り",
+          "source": "jlpt-auto/jlpt-vocab-17c7b-n4-orthography-src-1090/originalText: 階段をゆっくり上ります。"
+        }
+      ]
+    },
+    {
+      "word": "～付き",
+      "kana": "つき",
+      "partOfSpeech": "接尾詞",
+      "meaning": "附有……的；帶有……的",
+      "example": "ふた付きのコップを使います。",
+      "exampleKana": "ふたつきのこっぷをつかいます。",
+      "exampleMeaning": "使用附蓋子的杯子。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "付き",
+          "source": "reading/jp-reading-q-n4-067-02/option: ふた付きの飲み物を飲むこと | jlpt-reading-n4/jlpt-reading-q-n4-067-02/option"
+        }
+      ]
+    },
+    {
+      "word": "文",
+      "kana": "ぶん",
+      "partOfSpeech": "名詞",
+      "meaning": "句子；文句",
+      "example": "この文を読んでください。",
+      "exampleKana": "このぶんをよんでください。",
+      "exampleMeaning": "請閱讀這個句子。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "文",
+          "source": "jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-5f2d615a2f15fd5e/displayText: 「この料理は簡単に作れます。」の「簡単」と、この文で最も近い意味の表現を選んでください。 | jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-d9eaa7be23358771/displayText | jlpt-semantic/jlpt-vocab-17c7c-v1-n4-paraphrase-e9f1b5ac6e0674e4/displayText"
+        }
+      ]
+    },
+    {
+      "word": "～屋",
+      "kana": "や",
+      "partOfSpeech": "接尾詞",
+      "meaning": "……店；販售某物的商店或從業者",
+      "example": "パン屋でパンを買います。",
+      "exampleKana": "ぱんやでぱんをかいます。",
+      "exampleMeaning": "在麵包店買麵包。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "屋",
+          "source": "reading/jp-reading-set-n4-010/passage: 自転車屋から李さんへ電話がありました。修理は終わりましたが、店は今日は六時に閉まります。六時に間に合わない場合は、明日の午前中に取りに来てもいいそうです。 | reading/jp-reading-set-n4-012/passage | reading/jp-reading-set-n4-032/title"
+        }
+      ]
+    },
+    {
+      "word": "～分",
+      "kana": "ふん",
+      "partOfSpeech": "數量詞",
+      "meaning": "分鐘（部分數字後讀ぷん）",
+      "example": "駅まで五分かかります。",
+      "exampleKana": "えきまでごふんかかります。",
+      "exampleMeaning": "到車站要五分鐘。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "分",
+          "source": "grammar/n4-grammar-143/example: 分からなかったら、先生に聞いてごらん。 | grammar/n4-grammar-158/example | reading/jp-reading-set-n4-022/passage"
+        },
+        {
+          "surface": "十分前",
+          "source": "reading/jp-reading-set-n4-070/rubyTerms.text: 十分前 | reading/jp-reading-set-n4-104/rubyTerms.text | jlpt-reading-n4/jlpt-reading-set-n4-104/rubyTerms.text"
+        }
+      ]
+    },
+    {
+      "word": "券",
+      "kana": "けん",
+      "partOfSpeech": "名詞",
+      "meaning": "票券；票據",
+      "example": "入口で券を買います。",
+      "exampleKana": "いりぐちでけんをかいます。",
+      "exampleMeaning": "在入口購買票券。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "券",
+          "source": "reading/jp-reading-q-n4-007-01/option: 外の店で券を買う | jlpt-reading-n4/jlpt-reading-q-n4-007-01/option"
+        }
+      ]
+    },
+    {
+      "word": "～代",
+      "kana": "だい",
+      "partOfSpeech": "接尾詞",
+      "meaning": "費用；代金",
+      "example": "電車代を払います。",
+      "exampleKana": "でんしゃだいをはらいます。",
+      "exampleMeaning": "支付電車車資。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "代",
+          "source": "reading/jp-reading-q-n4-014-01/option: 電車の切符代 | jlpt-reading-n4/jlpt-reading-q-n4-014-01/option"
+        }
+      ]
+    },
+    {
+      "word": "～費",
+      "kana": "ひ",
+      "partOfSpeech": "接尾詞",
+      "meaning": "費用",
+      "example": "材料費は八百円です。",
+      "exampleKana": "ざいりょうひははっぴゃくえんです。",
+      "exampleMeaning": "材料費八百日圓。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "費",
+          "source": "reading/jp-reading-set-n4-009/passage: 公民館の料理教室では、土曜日に春の弁当を作ります。参加したい人は、木曜日までに名前と電話番号を書いて申し込んでください。材料費は八百円です。 | reading/jp-reading-q-n4-009-01/option | jlpt-reading-n4/jlpt-reading-set-n4-009/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "～内",
+      "kana": "ない",
+      "partOfSpeech": "接尾詞",
+      "meaning": "範圍之內",
+      "example": "センター内で買えます。",
+      "exampleKana": "せんたーないでかえます。",
+      "exampleMeaning": "可以在中心內購買。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "内",
+          "source": "reading/jp-reading-set-n4-103/passage: 運動センターのヨガ教室は火曜日と金曜日の夜七時からです。初めての人は受付で名前を書いてください。タオルは必要ですが、飲み物はセンター内で買うことができます。 | jlpt-reading-n4/jlpt-reading-set-n4-103/originalPassage"
+        }
+      ]
+    },
+    {
+      "word": "～者",
+      "kana": "しゃ",
+      "partOfSpeech": "接尾詞",
+      "meaning": "某種身分的人",
+      "example": "参加希望者は名前を書いてください。",
+      "exampleKana": "さんかきぼうしゃはなまえをかいてください。",
+      "exampleMeaning": "希望參加的人請寫下名字。",
+      "aliases": [],
+      "evidence": [
+        {
+          "surface": "者",
+          "source": "reading/jp-reading-q-n4-009-01/explanation: 参加希望者は木曜日までに名前と電話番号を書いて申し込みます。"
+        }
+      ]
+    }
+  ],
+  "aliasUpdates": [
+    {
+      "id": 35,
+      "aliases": [
+        "友だち"
+      ],
+      "surface": [
+        "友だち"
+      ],
+      "reason": "同一詞義與讀音"
+    },
+    {
+      "id": 1020,
+      "aliases": [
+        "混む"
+      ],
+      "surface": [
+        "混む"
+      ],
+      "reason": "既有込む讀音こむ且義為擁擠，混む為常見異寫"
+    },
+    {
+      "id": 251,
+      "aliases": [
+        "付ける"
+      ],
+      "surface": [
+        "付ける",
+        "付け"
+      ],
+      "reason": "既有つける含附上義；同讀音"
+    },
+    {
+      "id": 1232,
+      "aliases": [
+        "申込"
+      ],
+      "surface": [
+        "申込"
+      ],
+      "reason": "申込、申し込是申し込み的名詞異寫；不將動詞申し込む合併"
+    },
+    {
+      "id": 969,
+      "aliases": [
+        "よい"
+      ],
+      "surface": [
+        "よい"
+      ],
+      "reason": "良い另有よい的讀法，原有いい保留"
+    },
+    {
+      "id": 938,
+      "aliases": [
+        "なん"
+      ],
+      "surface": [
+        "なん"
+      ],
+      "reason": "何另有なん的讀法，原有なに保留"
+    }
+  ]
+}
