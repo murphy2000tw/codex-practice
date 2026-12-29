@@ -1,0 +1,1617 @@
+{
+  "schemaVersion": 1,
+  "ruReview": {
+    "192": {
+      "word": "来る",
+      "kana": "くる",
+      "group": "kuru"
+    },
+    "193": {
+      "word": "帰る",
+      "kana": "かえる",
+      "group": "godan"
+    },
+    "194": {
+      "word": "食べる",
+      "kana": "たべる",
+      "group": "ichidan"
+    },
+    "196": {
+      "word": "見る",
+      "kana": "みる",
+      "group": "ichidan"
+    },
+    "203": {
+      "word": "ある",
+      "kana": "ある",
+      "group": "godan"
+    },
+    "204": {
+      "word": "いる",
+      "kana": "いる",
+      "group": "ichidan"
+    },
+    "208": {
+      "word": "寝る",
+      "kana": "ねる",
+      "group": "ichidan"
+    },
+    "209": {
+      "word": "起きる",
+      "kana": "おきる",
+      "group": "ichidan"
+    },
+    "214": {
+      "word": "走る",
+      "kana": "はしる",
+      "group": "godan"
+    },
+    "218": {
+      "word": "取る",
+      "kana": "とる",
+      "group": "godan"
+    },
+    "219": {
+      "word": "撮る",
+      "kana": "とる",
+      "group": "godan"
+    },
+    "220": {
+      "word": "作る",
+      "kana": "つくる",
+      "group": "godan"
+    },
+    "223": {
+      "word": "開ける",
+      "kana": "あける",
+      "group": "ichidan"
+    },
+    "224": {
+      "word": "閉める",
+      "kana": "しめる",
+      "group": "ichidan"
+    },
+    "226": {
+      "word": "閉まる",
+      "kana": "しまる",
+      "group": "godan"
+    },
+    "227": {
+      "word": "入る",
+      "kana": "はいる",
+      "group": "godan"
+    },
+    "228": {
+      "word": "出る",
+      "kana": "でる",
+      "group": "ichidan"
+    },
+    "229": {
+      "word": "入れる",
+      "kana": "いれる",
+      "group": "ichidan"
+    },
+    "232": {
+      "word": "座る",
+      "kana": "すわる",
+      "group": "godan"
+    },
+    "233": {
+      "word": "乗る",
+      "kana": "のる",
+      "group": "godan"
+    },
+    "234": {
+      "word": "降りる",
+      "kana": "おりる",
+      "group": "ichidan"
+    },
+    "235": {
+      "word": "着る",
+      "kana": "きる",
+      "group": "ichidan"
+    },
+    "240": {
+      "word": "分かる",
+      "kana": "わかる",
+      "group": "godan"
+    },
+    "241": {
+      "word": "忘れる",
+      "kana": "わすれる",
+      "group": "ichidan"
+    },
+    "242": {
+      "word": "教える",
+      "kana": "おしえる",
+      "group": "ichidan"
+    },
+    "244": {
+      "word": "借りる",
+      "kana": "かりる",
+      "group": "ichidan"
+    },
+    "247": {
+      "word": "送る",
+      "kana": "おくる",
+      "group": "godan"
+    },
+    "251": {
+      "word": "つける",
+      "kana": "つける",
+      "group": "ichidan"
+    },
+    "252": {
+      "word": "売る",
+      "kana": "うる",
+      "group": "godan"
+    },
+    "253": {
+      "word": "知る",
+      "kana": "しる",
+      "group": "godan"
+    },
+    "257": {
+      "word": "曲がる",
+      "kana": "まがる",
+      "group": "godan"
+    },
+    "258": {
+      "word": "渡る",
+      "kana": "わたる",
+      "group": "godan"
+    },
+    "260": {
+      "word": "降る",
+      "kana": "ふる",
+      "group": "godan"
+    },
+    "976": {
+      "word": "眠る",
+      "kana": "ねむる",
+      "group": "godan"
+    },
+    "977": {
+      "word": "覚える",
+      "kana": "おぼえる",
+      "group": "ichidan"
+    },
+    "982": {
+      "word": "始まる",
+      "kana": "はじまる",
+      "group": "godan"
+    },
+    "983": {
+      "word": "始める",
+      "kana": "はじめる",
+      "group": "ichidan"
+    },
+    "984": {
+      "word": "終わる",
+      "kana": "おわる",
+      "group": "godan"
+    },
+    "985": {
+      "word": "困る",
+      "kana": "こまる",
+      "group": "godan"
+    },
+    "986": {
+      "word": "疲れる",
+      "kana": "つかれる",
+      "group": "ichidan"
+    },
+    "988": {
+      "word": "切る",
+      "kana": "きる",
+      "group": "godan"
+    },
+    "989": {
+      "word": "貼る",
+      "kana": "はる",
+      "group": "godan"
+    },
+    "991": {
+      "word": "並べる",
+      "kana": "ならべる",
+      "group": "ichidan"
+    },
+    "992": {
+      "word": "晴れる",
+      "kana": "はれる",
+      "group": "ichidan"
+    },
+    "993": {
+      "word": "曇る",
+      "kana": "くもる",
+      "group": "godan"
+    },
+    "996": {
+      "word": "上げる",
+      "kana": "あげる",
+      "group": "ichidan"
+    },
+    "998": {
+      "word": "あげる",
+      "kana": "あげる",
+      "group": "ichidan"
+    },
+    "999": {
+      "word": "くれる",
+      "kana": "くれる",
+      "group": "ichidan"
+    },
+    "1000": {
+      "word": "見せる",
+      "kana": "みせる",
+      "group": "ichidan"
+    },
+    "1001": {
+      "word": "謝る",
+      "kana": "あやまる",
+      "group": "godan"
+    },
+    "1002": {
+      "word": "祈る",
+      "kana": "いのる",
+      "group": "godan"
+    },
+    "1005": {
+      "word": "移る",
+      "kana": "うつる",
+      "group": "godan"
+    },
+    "1007": {
+      "word": "起こる",
+      "kana": "おこる",
+      "group": "godan"
+    },
+    "1008": {
+      "word": "怒る",
+      "kana": "おこる",
+      "group": "godan"
+    },
+    "1010": {
+      "word": "踊る",
+      "kana": "おどる",
+      "group": "godan"
+    },
+    "1012": {
+      "word": "片付ける",
+      "kana": "かたづける",
+      "group": "ichidan"
+    },
+    "1016": {
+      "word": "決まる",
+      "kana": "きまる",
+      "group": "godan"
+    },
+    "1017": {
+      "word": "決める",
+      "kana": "きめる",
+      "group": "ichidan"
+    },
+    "1018": {
+      "word": "比べる",
+      "kana": "くらべる",
+      "group": "ichidan"
+    },
+    "1019": {
+      "word": "暮れる",
+      "kana": "くれる",
+      "group": "ichidan"
+    },
+    "1022": {
+      "word": "壊れる",
+      "kana": "こわれる",
+      "group": "ichidan"
+    },
+    "1026": {
+      "word": "叱る",
+      "kana": "しかる",
+      "group": "godan"
+    },
+    "1027": {
+      "word": "知らせる",
+      "kana": "しらせる",
+      "group": "ichidan"
+    },
+    "1028": {
+      "word": "調べる",
+      "kana": "しらべる",
+      "group": "ichidan"
+    },
+    "1030": {
+      "word": "捨てる",
+      "kana": "すてる",
+      "group": "ichidan"
+    },
+    "1031": {
+      "word": "育てる",
+      "kana": "そだてる",
+      "group": "ichidan"
+    },
+    "1032": {
+      "word": "倒れる",
+      "kana": "たおれる",
+      "group": "ichidan"
+    },
+    "1033": {
+      "word": "足りる",
+      "kana": "たりる",
+      "group": "ichidan"
+    },
+    "1034": {
+      "word": "捕まえる",
+      "kana": "つかまえる",
+      "group": "ichidan"
+    },
+    "1035": {
+      "word": "伝える",
+      "kana": "つたえる",
+      "group": "ichidan"
+    },
+    "1037": {
+      "word": "続ける",
+      "kana": "つづける",
+      "group": "ichidan"
+    },
+    "1039": {
+      "word": "釣る",
+      "kana": "つる",
+      "group": "godan"
+    },
+    "1041": {
+      "word": "泊まる",
+      "kana": "とまる",
+      "group": "godan"
+    },
+    "1043": {
+      "word": "直る",
+      "kana": "なおる",
+      "group": "godan"
+    },
+    "1044": {
+      "word": "慣れる",
+      "kana": "なれる",
+      "group": "ichidan"
+    },
+    "1045": {
+      "word": "逃げる",
+      "kana": "にげる",
+      "group": "ichidan"
+    },
+    "1047": {
+      "word": "残る",
+      "kana": "のこる",
+      "group": "godan"
+    },
+    "1048": {
+      "word": "乗り換える",
+      "kana": "のりかえる",
+      "group": "ichidan"
+    },
+    "1051": {
+      "word": "増える",
+      "kana": "ふえる",
+      "group": "ichidan"
+    },
+    "1052": {
+      "word": "褒める",
+      "kana": "ほめる",
+      "group": "ichidan"
+    },
+    "1053": {
+      "word": "間違える",
+      "kana": "まちがえる",
+      "group": "ichidan"
+    },
+    "1054": {
+      "word": "守る",
+      "kana": "まもる",
+      "group": "godan"
+    },
+    "1055": {
+      "word": "見つかる",
+      "kana": "みつかる",
+      "group": "godan"
+    },
+    "1056": {
+      "word": "見つける",
+      "kana": "みつける",
+      "group": "ichidan"
+    },
+    "1057": {
+      "word": "迎える",
+      "kana": "むかえる",
+      "group": "ichidan"
+    },
+    "1059": {
+      "word": "戻る",
+      "kana": "もどる",
+      "group": "godan"
+    },
+    "1062": {
+      "word": "汚れる",
+      "kana": "よごれる",
+      "group": "ichidan"
+    },
+    "1063": {
+      "word": "寄る",
+      "kana": "よる",
+      "group": "godan"
+    },
+    "1066": {
+      "word": "別れる",
+      "kana": "わかれる",
+      "group": "ichidan"
+    },
+    "1302": {
+      "word": "集まる",
+      "kana": "あつまる",
+      "group": "godan"
+    },
+    "1303": {
+      "word": "集める",
+      "kana": "あつめる",
+      "group": "ichidan"
+    },
+    "1304": {
+      "word": "上がる",
+      "kana": "あがる",
+      "group": "godan"
+    },
+    "1305": {
+      "word": "下がる",
+      "kana": "さがる",
+      "group": "godan"
+    },
+    "1306": {
+      "word": "受ける",
+      "kana": "うける",
+      "group": "ichidan"
+    },
+    "1309": {
+      "word": "植える",
+      "kana": "うえる",
+      "group": "ichidan"
+    },
+    "1312": {
+      "word": "遅れる",
+      "kana": "おくれる",
+      "group": "ichidan"
+    },
+    "1314": {
+      "word": "折る",
+      "kana": "おる",
+      "group": "godan"
+    },
+    "1315": {
+      "word": "折れる",
+      "kana": "おれる",
+      "group": "ichidan"
+    },
+    "1316": {
+      "word": "変える",
+      "kana": "かえる",
+      "group": "ichidan"
+    },
+    "1317": {
+      "word": "変わる",
+      "kana": "かわる",
+      "group": "godan"
+    },
+    "1319": {
+      "word": "負ける",
+      "kana": "まける",
+      "group": "ichidan"
+    },
+    "1320": {
+      "word": "考える",
+      "kana": "かんがえる",
+      "group": "ichidan"
+    },
+    "1321": {
+      "word": "聞こえる",
+      "kana": "きこえる",
+      "group": "ichidan"
+    },
+    "1322": {
+      "word": "消える",
+      "kana": "きえる",
+      "group": "ichidan"
+    },
+    "1323": {
+      "word": "加える",
+      "kana": "くわえる",
+      "group": "ichidan"
+    },
+    "1324": {
+      "word": "加わる",
+      "kana": "くわわる",
+      "group": "godan"
+    },
+    "1325": {
+      "word": "触る",
+      "kana": "さわる",
+      "group": "godan"
+    },
+    "1328": {
+      "word": "進める",
+      "kana": "すすめる",
+      "group": "ichidan"
+    },
+    "1329": {
+      "word": "滑る",
+      "kana": "すべる",
+      "group": "godan"
+    },
+    "1332": {
+      "word": "建てる",
+      "kana": "たてる",
+      "group": "ichidan"
+    },
+    "1335": {
+      "word": "捕まる",
+      "kana": "つかまる",
+      "group": "godan"
+    },
+    "1336": {
+      "word": "連れる",
+      "kana": "つれる",
+      "group": "ichidan"
+    },
+    "1338": {
+      "word": "届ける",
+      "kana": "とどける",
+      "group": "ichidan"
+    },
+    "1339": {
+      "word": "取り替える",
+      "kana": "とりかえる",
+      "group": "ichidan"
+    },
+    "1341": {
+      "word": "鳴る",
+      "kana": "なる",
+      "group": "godan"
+    },
+    "1342": {
+      "word": "亡くなる",
+      "kana": "なくなる",
+      "group": "godan"
+    },
+    "1343": {
+      "word": "投げる",
+      "kana": "なげる",
+      "group": "ichidan"
+    },
+    "1344": {
+      "word": "似る",
+      "kana": "にる",
+      "group": "ichidan"
+    },
+    "1345": {
+      "word": "塗る",
+      "kana": "ぬる",
+      "group": "godan"
+    },
+    "1346": {
+      "word": "乗り遅れる",
+      "kana": "のりおくれる",
+      "group": "ichidan"
+    },
+    "1349": {
+      "word": "冷える",
+      "kana": "ひえる",
+      "group": "ichidan"
+    },
+    "1350": {
+      "word": "光る",
+      "kana": "ひかる",
+      "group": "godan"
+    },
+    "1352": {
+      "word": "太る",
+      "kana": "ふとる",
+      "group": "godan"
+    },
+    "1353": {
+      "word": "減る",
+      "kana": "へる",
+      "group": "godan"
+    },
+    "1355": {
+      "word": "曲げる",
+      "kana": "まげる",
+      "group": "ichidan"
+    },
+    "1359": {
+      "word": "焼ける",
+      "kana": "やける",
+      "group": "ichidan"
+    },
+    "1360": {
+      "word": "痩せる",
+      "kana": "やせる",
+      "group": "ichidan"
+    },
+    "1362": {
+      "word": "揺れる",
+      "kana": "ゆれる",
+      "group": "ichidan"
+    },
+    "1366": {
+      "word": "割る",
+      "kana": "わる",
+      "group": "godan"
+    },
+    "1367": {
+      "word": "割れる",
+      "kana": "われる",
+      "group": "ichidan"
+    },
+    "1369": {
+      "word": "参る",
+      "kana": "まいる",
+      "group": "godan"
+    },
+    "1372": {
+      "word": "召し上がる",
+      "kana": "めしあがる",
+      "group": "godan"
+    },
+    "1373": {
+      "word": "ご覧になる",
+      "kana": "ごらんになる",
+      "group": "godan"
+    },
+    "2201": {
+      "word": "急げる",
+      "kana": "いそげる",
+      "group": "ichidan"
+    },
+    "2203": {
+      "word": "止める",
+      "kana": "とめる",
+      "group": "ichidan"
+    },
+    "2204": {
+      "word": "止まる",
+      "kana": "とまる",
+      "group": "godan"
+    },
+    "2205": {
+      "word": "終える",
+      "kana": "おえる",
+      "group": "ichidan"
+    },
+    "2206": {
+      "word": "申し上げる",
+      "kana": "もうしあげる",
+      "group": "ichidan"
+    },
+    "2207": {
+      "word": "伺える",
+      "kana": "うかがえる",
+      "group": "ichidan"
+    },
+    "2208": {
+      "word": "訪ねる",
+      "kana": "たずねる",
+      "group": "ichidan"
+    },
+    "2209": {
+      "word": "尋ねる",
+      "kana": "たずねる",
+      "group": "ichidan"
+    },
+    "2210": {
+      "word": "答える",
+      "kana": "こたえる",
+      "group": "ichidan"
+    },
+    "2211": {
+      "word": "頼まれる",
+      "kana": "たのまれる",
+      "group": "ichidan"
+    },
+    "2212": {
+      "word": "断る",
+      "kana": "ことわる",
+      "group": "godan"
+    },
+    "2225": {
+      "word": "片づける",
+      "kana": "かたづける",
+      "group": "ichidan"
+    },
+    "2228": {
+      "word": "見える",
+      "kana": "みえる",
+      "group": "ichidan"
+    },
+    "2229": {
+      "word": "眺める",
+      "kana": "ながめる",
+      "group": "ichidan"
+    },
+    "2230": {
+      "word": "選べる",
+      "kana": "えらべる",
+      "group": "ichidan"
+    },
+    "2234": {
+      "word": "測る",
+      "kana": "はかる",
+      "group": "godan"
+    },
+    "2235": {
+      "word": "計る",
+      "kana": "はかる",
+      "group": "godan"
+    },
+    "2236": {
+      "word": "量る",
+      "kana": "はかる",
+      "group": "godan"
+    },
+    "2237": {
+      "word": "確かめる",
+      "kana": "たしかめる",
+      "group": "ichidan"
+    },
+    "2256": {
+      "word": "治る",
+      "kana": "なおる",
+      "group": "godan"
+    },
+    "2260": {
+      "word": "熱が出る",
+      "kana": "ねつがでる",
+      "group": "ichidan"
+    },
+    "2263": {
+      "word": "温める",
+      "kana": "あたためる",
+      "group": "ichidan"
+    },
+    "2265": {
+      "word": "濡れる",
+      "kana": "ぬれる",
+      "group": "ichidan"
+    },
+    "2266": {
+      "word": "片寄る",
+      "kana": "かたよる",
+      "group": "godan"
+    },
+    "2267": {
+      "word": "飾る",
+      "kana": "かざる",
+      "group": "godan"
+    },
+    "2268": {
+      "word": "飾り付ける",
+      "kana": "かざりつける",
+      "group": "ichidan"
+    },
+    "2272": {
+      "word": "煮る",
+      "kana": "にる",
+      "group": "ichidan"
+    },
+    "2273": {
+      "word": "茹でる",
+      "kana": "ゆでる",
+      "group": "ichidan"
+    },
+    "2274": {
+      "word": "焦げる",
+      "kana": "こげる",
+      "group": "ichidan"
+    },
+    "2276": {
+      "word": "召し上がれる",
+      "kana": "めしあがれる",
+      "group": "ichidan"
+    },
+    "2280": {
+      "word": "伸びる",
+      "kana": "のびる",
+      "group": "ichidan"
+    },
+    "2282": {
+      "word": "広がる",
+      "kana": "ひろがる",
+      "group": "godan"
+    },
+    "2283": {
+      "word": "広げる",
+      "kana": "ひろげる",
+      "group": "ichidan"
+    },
+    "2284": {
+      "word": "狭まる",
+      "kana": "せばまる",
+      "group": "godan"
+    },
+    "2285": {
+      "word": "狭める",
+      "kana": "せばめる",
+      "group": "ichidan"
+    },
+    "2286": {
+      "word": "落ちる",
+      "kana": "おちる",
+      "group": "ichidan"
+    },
+    "2287": {
+      "word": "拾える",
+      "kana": "ひろえる",
+      "group": "ichidan"
+    },
+    "2288": {
+      "word": "届け出る",
+      "kana": "とどけでる",
+      "group": "ichidan"
+    },
+    "2289": {
+      "word": "預ける",
+      "kana": "あずける",
+      "group": "ichidan"
+    },
+    "2290": {
+      "word": "預かる",
+      "kana": "あずかる",
+      "group": "godan"
+    },
+    "2291": {
+      "word": "返る",
+      "kana": "かえる",
+      "group": "godan"
+    },
+    "2298": {
+      "word": "受け取る",
+      "kana": "うけとる",
+      "group": "godan"
+    },
+    "2305": {
+      "word": "申し込める",
+      "kana": "もうしこめる",
+      "group": "ichidan"
+    },
+    "2311": {
+      "word": "手伝える",
+      "kana": "てつだえる",
+      "group": "ichidan"
+    },
+    "2312": {
+      "word": "助ける",
+      "kana": "たすける",
+      "group": "ichidan"
+    },
+    "2313": {
+      "word": "助かる",
+      "kana": "たすかる",
+      "group": "godan"
+    },
+    "2315": {
+      "word": "迷子になる",
+      "kana": "まいごになる",
+      "group": "godan"
+    },
+    "2316": {
+      "word": "泊める",
+      "kana": "とめる",
+      "group": "ichidan"
+    },
+    "2317": {
+      "word": "泊まれる",
+      "kana": "とまれる",
+      "group": "ichidan"
+    },
+    "2320": {
+      "word": "通る",
+      "kana": "とおる",
+      "group": "godan"
+    },
+    "2322": {
+      "word": "戻れる",
+      "kana": "もどれる",
+      "group": "ichidan"
+    },
+    "2325": {
+      "word": "働き始める",
+      "kana": "はたらきはじめる",
+      "group": "ichidan"
+    },
+    "2332": {
+      "word": "連れて来る",
+      "kana": "つれてくる",
+      "group": "kuru"
+    },
+    "2334": {
+      "word": "誘える",
+      "kana": "さそえる",
+      "group": "ichidan"
+    },
+    "2335": {
+      "word": "褒められる",
+      "kana": "ほめられる",
+      "group": "ichidan"
+    },
+    "2336": {
+      "word": "叱られる",
+      "kana": "しかられる",
+      "group": "ichidan"
+    },
+    "2337": {
+      "word": "謝れる",
+      "kana": "あやまれる",
+      "group": "ichidan"
+    },
+    "2338": {
+      "word": "感じる",
+      "kana": "かんじる",
+      "group": "ichidan"
+    },
+    "2341": {
+      "word": "思い出せる",
+      "kana": "おもいだせる",
+      "group": "ichidan"
+    },
+    "2344": {
+      "word": "無くなる",
+      "kana": "なくなる",
+      "group": "godan"
+    },
+    "2345": {
+      "word": "残せる",
+      "kana": "のこせる",
+      "group": "ichidan"
+    },
+    "2348": {
+      "word": "続けられる",
+      "kana": "つづけられる",
+      "group": "ichidan"
+    },
+    "2349": {
+      "word": "諦める",
+      "kana": "あきらめる",
+      "group": "ichidan"
+    },
+    "2350": {
+      "word": "頑張る",
+      "kana": "がんばる",
+      "group": "godan"
+    },
+    "2536": {
+      "word": "打ち合わせる",
+      "kana": "うちあわせる",
+      "group": "ichidan"
+    },
+    "2540": {
+      "word": "譲る",
+      "kana": "ゆずる",
+      "group": "godan"
+    },
+    "2542": {
+      "word": "見送る",
+      "kana": "みおくる",
+      "group": "godan"
+    },
+    "2543": {
+      "word": "出迎える",
+      "kana": "でむかえる",
+      "group": "ichidan"
+    },
+    "2544": {
+      "word": "乗り越える",
+      "kana": "のりこえる",
+      "group": "ichidan"
+    },
+    "2546": {
+      "word": "歩き回る",
+      "kana": "あるきまわる",
+      "group": "godan"
+    },
+    "2547": {
+      "word": "走り回る",
+      "kana": "はしりまわる",
+      "group": "godan"
+    },
+    "2551": {
+      "word": "追いかける",
+      "kana": "おいかける",
+      "group": "ichidan"
+    },
+    "2557": {
+      "word": "取り入れる",
+      "kana": "とりいれる",
+      "group": "ichidan"
+    },
+    "2559": {
+      "word": "取り決める",
+      "kana": "とりきめる",
+      "group": "ichidan"
+    },
+    "2560": {
+      "word": "組み立てる",
+      "kana": "くみたてる",
+      "group": "ichidan"
+    },
+    "2561": {
+      "word": "組み合わせる",
+      "kana": "くみあわせる",
+      "group": "ichidan"
+    },
+    "2563": {
+      "word": "積もる",
+      "kana": "つもる",
+      "group": "godan"
+    },
+    "2567": {
+      "word": "縛る",
+      "kana": "しばる",
+      "group": "godan"
+    },
+    "2568": {
+      "word": "押さえる",
+      "kana": "おさえる",
+      "group": "ichidan"
+    },
+    "2569": {
+      "word": "支える",
+      "kana": "ささえる",
+      "group": "ichidan"
+    },
+    "2572": {
+      "word": "起き上がる",
+      "kana": "おきあがる",
+      "group": "godan"
+    },
+    "2573": {
+      "word": "立ち上がる",
+      "kana": "たちあがる",
+      "group": "godan"
+    },
+    "2577": {
+      "word": "振る",
+      "kana": "ふる",
+      "group": "godan"
+    },
+    "2580": {
+      "word": "黙る",
+      "kana": "だまる",
+      "group": "godan"
+    },
+    "2586": {
+      "word": "目覚める",
+      "kana": "めざめる",
+      "group": "ichidan"
+    },
+    "2587": {
+      "word": "冷める",
+      "kana": "さめる",
+      "group": "ichidan"
+    },
+    "2588": {
+      "word": "温まる",
+      "kana": "あたたまる",
+      "group": "godan"
+    },
+    "2589": {
+      "word": "凍る",
+      "kana": "こおる",
+      "group": "godan"
+    },
+    "2590": {
+      "word": "溶ける",
+      "kana": "とける",
+      "group": "ichidan"
+    },
+    "2592": {
+      "word": "湿る",
+      "kana": "しめる",
+      "group": "godan"
+    },
+    "2594": {
+      "word": "照る",
+      "kana": "てる",
+      "group": "godan"
+    },
+    "2596": {
+      "word": "散る",
+      "kana": "ちる",
+      "group": "godan"
+    },
+    "2597": {
+      "word": "生える",
+      "kana": "はえる",
+      "group": "ichidan"
+    },
+    "2598": {
+      "word": "実る",
+      "kana": "みのる",
+      "group": "godan"
+    },
+    "2599": {
+      "word": "拾い集める",
+      "kana": "ひろいあつめる",
+      "group": "ichidan"
+    },
+    "2884": {
+      "word": "写し取る",
+      "kana": "うつしとる",
+      "group": "godan"
+    },
+    "2885": {
+      "word": "売り切れる",
+      "kana": "うりきれる",
+      "group": "ichidan"
+    },
+    "2888": {
+      "word": "思い浮かべる",
+      "kana": "おもいうかべる",
+      "group": "ichidan"
+    },
+    "2893": {
+      "word": "噛みしめる",
+      "kana": "かみしめる",
+      "group": "ichidan"
+    },
+    "2894": {
+      "word": "聞き取る",
+      "kana": "ききとる",
+      "group": "godan"
+    },
+    "2895": {
+      "word": "切り替える",
+      "kana": "きりかえる",
+      "group": "ichidan"
+    },
+    "2896": {
+      "word": "配り終える",
+      "kana": "くばりおえる",
+      "group": "ichidan"
+    },
+    "2899": {
+      "word": "消し去る",
+      "kana": "けしさる",
+      "group": "godan"
+    },
+    "2902": {
+      "word": "下げる",
+      "kana": "さげる",
+      "group": "ichidan"
+    },
+    "2904": {
+      "word": "仕上げる",
+      "kana": "しあげる",
+      "group": "ichidan"
+    },
+    "2907": {
+      "word": "吸い取る",
+      "kana": "すいとる",
+      "group": "godan"
+    },
+    "2908": {
+      "word": "擦る",
+      "kana": "する",
+      "group": "godan"
+    },
+    "2909": {
+      "word": "済ませる",
+      "kana": "すませる",
+      "group": "ichidan"
+    },
+    "2910": {
+      "word": "責める",
+      "kana": "せめる",
+      "group": "ichidan"
+    },
+    "2911": {
+      "word": "揃える",
+      "kana": "そろえる",
+      "group": "ichidan"
+    },
+    "2912": {
+      "word": "立ち止まる",
+      "kana": "たちどまる",
+      "group": "godan"
+    },
+    "2913": {
+      "word": "近寄る",
+      "kana": "ちかよる",
+      "group": "godan"
+    },
+    "2916": {
+      "word": "飛び上がる",
+      "kana": "とびあがる",
+      "group": "godan"
+    },
+    "2917": {
+      "word": "閉じ込める",
+      "kana": "とじこめる",
+      "group": "ichidan"
+    },
+    "2919": {
+      "word": "取り付ける",
+      "kana": "とりつける",
+      "group": "ichidan"
+    },
+    "2920": {
+      "word": "並べ替える",
+      "kana": "ならべかえる",
+      "group": "ichidan"
+    },
+    "2921": {
+      "word": "煮える",
+      "kana": "にえる",
+      "group": "ichidan"
+    },
+    "2925": {
+      "word": "履き慣れる",
+      "kana": "はきなれる",
+      "group": "ichidan"
+    },
+    "2927": {
+      "word": "引き受ける",
+      "kana": "ひきうける",
+      "group": "ichidan"
+    },
+    "2930": {
+      "word": "拾い上げる",
+      "kana": "ひろいあげる",
+      "group": "ichidan"
+    },
+    "2931": {
+      "word": "振り返る",
+      "kana": "ふりかえる",
+      "group": "godan"
+    },
+    "2934": {
+      "word": "待たせる",
+      "kana": "またせる",
+      "group": "ichidan"
+    },
+    "2935": {
+      "word": "見上げる",
+      "kana": "みあげる",
+      "group": "ichidan"
+    },
+    "2936": {
+      "word": "見つめる",
+      "kana": "みつめる",
+      "group": "ichidan"
+    },
+    "2938": {
+      "word": "申し出る",
+      "kana": "もうしでる",
+      "group": "ichidan"
+    },
+    "2939": {
+      "word": "持ち上げる",
+      "kana": "もちあげる",
+      "group": "ichidan"
+    },
+    "2940": {
+      "word": "読み切る",
+      "kana": "よみきる",
+      "group": "godan"
+    },
+    "2942": {
+      "word": "受け入れる",
+      "kana": "うけいれる",
+      "group": "ichidan"
+    },
+    "2943": {
+      "word": "明ける",
+      "kana": "あける",
+      "group": "ichidan"
+    },
+    "2945": {
+      "word": "通り抜ける",
+      "kana": "とおりぬける",
+      "group": "ichidan"
+    },
+    "2947": {
+      "word": "買い換える",
+      "kana": "かいかえる",
+      "group": "ichidan"
+    },
+    "2948": {
+      "word": "立て替える",
+      "kana": "たてかえる",
+      "group": "ichidan"
+    },
+    "3118": {
+      "word": "回る",
+      "kana": "まわる",
+      "group": "godan"
+    },
+    "3119": {
+      "word": "配る",
+      "kana": "くばる",
+      "group": "godan"
+    },
+    "3239": {
+      "word": "買い替える",
+      "kana": "かいかえる",
+      "group": "ichidan"
+    },
+    "3342": {
+      "word": "かける",
+      "kana": "かける",
+      "group": "ichidan"
+    },
+    "3343": {
+      "word": "登る",
+      "kana": "のぼる",
+      "group": "godan"
+    },
+    "3422": {
+      "word": "まとめる",
+      "kana": "まとめる",
+      "group": "ichidan"
+    },
+    "3424": {
+      "word": "やめる",
+      "kana": "やめる",
+      "group": "ichidan"
+    },
+    "3425": {
+      "word": "やる",
+      "kana": "やる",
+      "group": "godan"
+    },
+    "3434": {
+      "word": "かかる",
+      "kana": "かかる",
+      "group": "godan"
+    },
+    "3448": {
+      "word": "くださる",
+      "kana": "くださる",
+      "group": "godan"
+    },
+    "3458": {
+      "word": "延びる",
+      "kana": "のびる",
+      "group": "ichidan"
+    },
+    "3463": {
+      "word": "合わせる",
+      "kana": "あわせる",
+      "group": "ichidan"
+    },
+    "3465": {
+      "word": "混ぜる",
+      "kana": "まぜる",
+      "group": "ichidan"
+    },
+    "3467": {
+      "word": "出かける",
+      "kana": "でかける",
+      "group": "ichidan"
+    },
+    "3520": {
+      "word": "余る",
+      "kana": "あまる",
+      "group": "godan"
+    },
+    "3522": {
+      "word": "離れる",
+      "kana": "はなれる",
+      "group": "ichidan"
+    },
+    "3523": {
+      "word": "なる",
+      "kana": "なる",
+      "group": "godan"
+    },
+    "3524": {
+      "word": "できる",
+      "kana": "できる",
+      "group": "ichidan"
+    },
+    "3550": {
+      "word": "過ぎる",
+      "kana": "すぎる",
+      "group": "ichidan"
+    },
+    "3569": {
+      "word": "当たる",
+      "kana": "あたる",
+      "group": "godan"
+    },
+    "3571": {
+      "word": "上る",
+      "kana": "のぼる",
+      "group": "godan"
+    }
+  },
+  "derivedForms": [
+    {
+      "id": 2201,
+      "word": "急げる",
+      "baseId": 981,
+      "baseWord": "急ぐ",
+      "form": "potential"
+    },
+    {
+      "id": 2207,
+      "word": "伺える",
+      "baseId": 1370,
+      "baseWord": "伺う",
+      "form": "potential"
+    },
+    {
+      "id": 2211,
+      "word": "頼まれる",
+      "baseId": 1334,
+      "baseWord": "頼む",
+      "form": "passive"
+    },
+    {
+      "id": 2230,
+      "word": "選べる",
+      "baseId": 1006,
+      "baseWord": "選ぶ",
+      "form": "potential"
+    },
+    {
+      "id": 2276,
+      "word": "召し上がれる",
+      "baseId": 1372,
+      "baseWord": "召し上がる",
+      "form": "potential"
+    },
+    {
+      "id": 2287,
+      "word": "拾える",
+      "baseId": 1050,
+      "baseWord": "拾う",
+      "form": "potential"
+    },
+    {
+      "id": 2305,
+      "word": "申し込める",
+      "baseId": 1058,
+      "baseWord": "申し込む",
+      "form": "potential"
+    },
+    {
+      "id": 2311,
+      "word": "手伝える",
+      "baseId": 1040,
+      "baseWord": "手伝う",
+      "form": "potential"
+    },
+    {
+      "id": 2317,
+      "word": "泊まれる",
+      "baseId": 1041,
+      "baseWord": "泊まる",
+      "form": "potential"
+    },
+    {
+      "id": 2322,
+      "word": "戻れる",
+      "baseId": 1059,
+      "baseWord": "戻る",
+      "form": "potential"
+    },
+    {
+      "id": 2334,
+      "word": "誘える",
+      "baseId": 1024,
+      "baseWord": "誘う",
+      "form": "potential"
+    },
+    {
+      "id": 2335,
+      "word": "褒められる",
+      "baseId": 1052,
+      "baseWord": "褒める",
+      "form": "passive"
+    },
+    {
+      "id": 2336,
+      "word": "叱られる",
+      "baseId": 1026,
+      "baseWord": "叱る",
+      "form": "passive"
+    },
+    {
+      "id": 2337,
+      "word": "謝れる",
+      "baseId": 1001,
+      "baseWord": "謝る",
+      "form": "potential"
+    },
+    {
+      "id": 2341,
+      "word": "思い出せる",
+      "baseId": 1313,
+      "baseWord": "思い出す",
+      "form": "potential"
+    },
+    {
+      "id": 2345,
+      "word": "残せる",
+      "baseId": 1326,
+      "baseWord": "残す",
+      "form": "potential"
+    },
+    {
+      "id": 2348,
+      "word": "続けられる",
+      "baseId": 1037,
+      "baseWord": "続ける",
+      "form": "potentialOrPassive"
+    },
+    {
+      "id": 2934,
+      "word": "待たせる",
+      "baseId": 216,
+      "baseWord": "待つ",
+      "form": "causative"
+    }
+  ],
+  "spellingMerges": [
+    {
+      "canonicalId": 996,
+      "otherId": 998,
+      "reason": "給的義項重疊；保留舉起與給的兩筆原義及例句"
+    },
+    {
+      "canonicalId": 1012,
+      "otherId": 2225,
+      "reason": "片付ける／片づける 同詞異寫"
+    },
+    {
+      "canonicalId": 2600,
+      "otherId": 2224,
+      "reason": "片付く／片づく 同詞異寫"
+    },
+    {
+      "canonicalId": 2947,
+      "otherId": 3239,
+      "reason": "買い換える／買い替える 同詞異寫"
+    }
+  ],
+  "expressionIds": [
+    1061,
+    1373,
+    2258,
+    2259,
+    2260,
+    2315,
+    2331,
+    2332,
+    2342,
+    1356
+  ],
+  "specialRules": {
+    "191": [
+      "ikuTeTa"
+    ],
+    "2331": [
+      "ikuTeTa"
+    ],
+    "203": [
+      "aruNegative"
+    ],
+    "999": [
+      "kureruImperative"
+    ],
+    "3448": [
+      "honorificI"
+    ]
+  },
+  "reviewOnly": {
+    "2306": "「申し込みする」保留原詞條，較常用的表達為「申し込む／申し込みをする」；暫不加入基本形出題。"
+  }
+}
