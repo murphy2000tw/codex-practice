@@ -548,6 +548,10 @@ const japaneseVocabularyStudyView = document.querySelector("#japaneseVocabularyS
 const japaneseVocabularyEntryButtons = document.querySelectorAll("[data-japanese-vocabulary-entry]");
 const japaneseGrammarMenuView = document.querySelector("#japaneseGrammarMenuView");
 const japaneseGrammarEntryButtons = document.querySelectorAll("[data-japanese-grammar-entry]");
+const japaneseVerbPracticeView = document.querySelector("#japaneseVerbPracticeView");
+const japaneseVerbPracticePage = japaneseVerbPracticeView && typeof window.createJapaneseVerbPracticePage === "function"
+  ? window.createJapaneseVerbPracticePage(japaneseVerbPracticeView)
+  : null;
 const shoSenseiSentencePracticeView = document.querySelector("#shoSenseiSentencePracticeView");
 const shoSenseiSentencePractice = shoSenseiSentencePracticeView
   ? window.createShoSenseiSentencePractice(shoSenseiSentencePracticeView)
@@ -761,6 +765,10 @@ function renderJapaneseView(view) {
   if (japaneseJlptPanel) japaneseJlptPanel.hidden = panelView !== "jlptMock";
   if (panelView !== "review") resetJapaneseReviewPanel();
   if (panelView !== "grammar") resetJapaneseSentenceCompositionState();
+  if (panelView !== "grammar" && japaneseVerbPracticeView) {
+    japaneseVerbPracticeView.hidden = true;
+    japaneseVerbPracticePage?.stop();
+  }
   if (panelView !== "jlptMock") resetJapaneseJlptState();
 
   japaneseTabButtons.forEach((button) => {
@@ -779,6 +787,9 @@ function renderJapaneseView(view) {
 
 async function switchJapaneseTab(tab) {
   const normalizedTab = normalizeJapaneseView(tab);
+  if (normalizedTab !== "grammar" && currentJapaneseView === "grammar" &&
+      japaneseGrammarView === "verb-practice" && japaneseVerbPracticePage?.hasActiveRound() &&
+      !window.confirm("離開會清除本回作答，確定離開動詞變化練習？")) return;
   renderJapaneseView(normalizedTab);
 
   if (normalizedTab === "vocabulary") {
@@ -3419,7 +3430,7 @@ function renderJapaneseVocabularyView(view = japaneseVocabularyView) {
 
 function normalizeJapaneseGrammarView(view) {
   if (view === "study" || view === "cards") return "practice";
-  if (["menu", "practice", "quiz", "sentence-composition-practice", "sentence-composition-quiz", "sho-sensei-sentence-practice", "sho-sensei-sentence-exam"].includes(view)) return view;
+  if (["menu", "practice", "quiz", "sentence-composition-practice", "sentence-composition-quiz", "sho-sensei-sentence-practice", "sho-sensei-sentence-exam", "verb-practice"].includes(view)) return view;
   return "menu";
 }
 
@@ -3450,6 +3461,11 @@ function renderJapaneseGrammarView(view = japaneseGrammarView) {
   if (shoSenseiSentenceExamView) {
     shoSenseiSentenceExamView.hidden = currentJapaneseView !== "grammar" || japaneseGrammarView !== "sho-sensei-sentence-exam";
     if (shoSenseiSentenceExamView.hidden) shoSenseiSentenceExam.stop();
+  }
+
+  if (japaneseVerbPracticeView) {
+    japaneseVerbPracticeView.hidden = currentJapaneseView !== "grammar" || japaneseGrammarView !== "verb-practice";
+    if (japaneseVerbPracticeView.hidden) japaneseVerbPracticePage?.stop();
   }
 
   if (japaneseSentenceCompositionView) {
@@ -4530,9 +4546,24 @@ shoSenseiSentenceExamView?.querySelector("[data-sho-exam-back]").addEventListene
   returnToJapaneseGrammarMenu();
   document.querySelector('[data-japanese-grammar-entry="sho-sensei-sentence-exam"]')?.focus();
 });
+japaneseVerbPracticeView?.querySelector("[data-verb-practice-back]")?.addEventListener("click", () => {
+  if (japaneseVerbPracticePage?.hasActiveRound() &&
+      !window.confirm("離開會清除本回作答，確定返回文法選單？")) return;
+  returnToJapaneseGrammarMenu();
+  document.querySelector('[data-japanese-grammar-entry="verb-practice"]')?.focus();
+});
 japaneseGrammarEntryButtons.forEach((button) => {
   button.addEventListener("click", (event) => {
     event.preventDefault();
+    if (button.dataset.japaneseGrammarEntry === "verb-practice") {
+      renderJapaneseGrammarView("verb-practice");
+      japaneseVerbPracticePage?.open();
+      if (!japaneseVerbPracticePage && japaneseVerbPracticeView) {
+        japaneseVerbPracticeView.querySelector("[data-verb-practice-content]").textContent = "練習程式載入失敗，請重新整理頁面。";
+      }
+      japaneseVerbPracticeView?.querySelector("h2")?.focus();
+      return;
+    }
     if (button.dataset.japaneseGrammarEntry === "sho-sensei-sentence-exam") {
       renderJapaneseGrammarView("sho-sensei-sentence-exam");
       shoSenseiSentenceExam.open();
