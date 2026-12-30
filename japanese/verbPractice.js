@@ -18,12 +18,13 @@
     const host=view.querySelector('[data-verb-practice-content]');
     const P=root.JapaneseVerbPractice;
     let dictionary=null,session=null,controller=null,generation=0,active=false;
+    let roundId=null,roundSaved=null,mistakeNotice="";
     let filters=P?P.normalizeFilters():null,mode='choice',count=P?.DEFAULT_COUNT||10;
     const hasActiveRound=()=>Boolean(session&&session.getState().status!=='complete');
     const clear=()=>host.replaceChildren();
     function stop(){
       active=false;generation++;
-      controller?.abort();controller=null;session=null;clear();
+      controller?.abort();controller=null;session=null;roundId=null;roundSaved=null;mistakeNotice="";clear();
     }
     function error(message,retry){
       clear();
@@ -58,7 +59,7 @@
     }
     function renderSetup(){
       if(!active||!dictionary)return;
-      session=null;clear();
+      session=null;roundId=null;roundSaved=null;mistakeNotice="";clear();
       const panel=el('section','verb-panel');
       const intro=el('p','verb-help','從辭書形練習指定的變化形式。所有篩選都可複選。');
       const info=el('p','verb-pool-info');info.setAttribute('role','status');
@@ -120,13 +121,15 @@
       select.value=String(count);
       select.addEventListener('change',()=>{count=Number(select.value);update();});
       countField.append(label,select);config.append(modeField,countField);
-      panel.append(config,info,start,el('p','verb-help verb-small','本階段開放 10 種基本變化形式；本回紀錄暫不寫入錯題本或學習紀錄。'));
+      panel.append(config,info,start,button("查看學習紀錄","secondary-button verb-settings-back",()=>root.showJapaneseContentView?.("verbPracticeResults")),el('p','verb-help verb-small','本階段開放 10 種基本變化形式。錯題即時記錄；完成整回才保存成績（此裝置）。'));
       host.append(panel);update();
     }
     function startRound(){
       if(!active||!dictionary)return;
       try{
         session=P.createSession(dictionary,{filters,mode,count});
+        roundId=root.crypto?.randomUUID?.() || Date.now()+"-"+Math.random().toString(36).slice(2);
+        roundSaved=null;mistakeNotice="";
         renderRound(true);
       }catch(e){
         session=null;
@@ -200,6 +203,7 @@
         feedback.setAttribute('role','status');
         feedback.append(el('strong','',f.correct?'✓ 答對了！':'✗ 答錯了'),
           el('p','','正確答案：'+f.correctWord+'（'+f.correctKana+'）'));
+        if(!f.correct && mistakeNotice)feedback.append(el("p","verb-small",mistakeNotice));
         card.append(feedback);
         next=button(state.index===state.total?'查看結果':'下一題','answer-button verb-next',()=>{
           if(session.next().advanced)renderRound(true);
@@ -213,7 +217,26 @@
     function submit(answer){
       if(!active||!session)return;
       const result=session.submit(answer);
-      if(result.accepted)renderRound(false);
+      if(!result.accepted)return;
+      const f=result.state.feedback,q=result.state.question;
+      if(!f.correct){
+        try{
+          if(typeof root.recordJapaneseMistake!=="function")throw Error("missing mistake book");
+          root.recordJapaneseMistake({module:"grammar",questionType:"verbConjugation",itemId:q.id,relatedId:q.entryId,
+            userAnswer:f.submitted,correctAnswer:f.correctWord,verbWord:q.word,verbKana:q.kana,
+            verbForm:q.form,verbFormLabel:q.label,verbCorrectKana:f.correctKana,verbMeaning:q.meanings.join("；")});
+          mistakeNotice=root.isJapaneseMistakeBookPersistent?.()===false?"錯題僅保留在本頁記憶體。":"已記錄至錯題本。";
+        }catch(e){mistakeNotice="錯題儲存失敗；仍可查看本回結果。";}
+      }
+      const state=result.state;
+      if(state.total>0&&state.answered===state.total&&!roundSaved){
+        try{
+          roundSaved=root.JapaneseVerbPracticeHistory?.save({id:roundId,completedAt:new Date().toISOString(),mode:state.mode,
+            total:state.total,correct:state.correct,incorrect:state.incorrect,requestedCount:state.requestedCount,
+            accuracy:Math.round(state.accuracy*100),filters:P.normalizeFilters(filters)}) || {saved:false,persistent:false};
+        }catch(e){roundSaved={saved:false,persistent:false};}
+      }
+      renderRound(false);
     }
     function renderResult(){
       if(!active||!session)return;
@@ -242,7 +265,8 @@
       }else panel.append(el('p','verb-help','本回沒有錯題。'));
       const actions=el('div','verb-result-actions');
       actions.append(button('再練一回','answer-button',startRound),button('調整練習設定','secondary-button',toSetup));
-      panel.append(actions,el('p','verb-help verb-small','本回結果僅保留在目前頁面，尚未整合學習紀錄。'));
+      actions.append(button("查看學習紀錄","secondary-button",()=>root.showJapaneseContentView?.("verbPracticeResults")));
+      panel.append(actions,el('p','verb-help verb-small',roundSaved?.saved?(roundSaved.persistent?"本回成績已儲存至學習紀錄（此裝置）。":"本回成績暫存於頁面記憶體，無法永久保存。"):"本回成績未能保存，仍可查看目前結果。"));
       host.append(panel);focus(title);panel.scrollIntoView({block:'start'});
     }
     return Object.freeze({open,stop,hasActiveRound});
