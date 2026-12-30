@@ -8,6 +8,10 @@ const path=require('node:path');
 const D=require('../japaneseVerbDictionary.json');
 const E=require('../japaneseVerbConjugation.js');
 const P=require('../japaneseVerbPractice.js');
+const H=require('../japanese/verbPracticeHistory.js');
+const historyData=new Map();
+const history=H.create(()=>({getItem:k=>historyData.get(k)??null,setItem:(k,v)=>historyData.set(k,v)}));
+const mistakes=[];
 const root=path.resolve(__dirname,'..');
 let focused=null;
 class Node{
@@ -42,7 +46,7 @@ const field=(n,name)=>find(n,x=>x.tagName==='FIELDSET'&&Boolean(find(x,y=>y.name
 const view=new Node('section');const heading=new Node('h2');const host=new Node('div');
 host.setAttribute('data-verb-practice-content','');view.append(heading,host);
 let confirm=true,loads=0,fetcher=async()=>({ok:++loads>1,status:503,json:async()=>D});
-const ctx={window:{JapaneseVerbPractice:P,confirm:()=>confirm,location:{reload(){}}},document:{createElement:t=>new Node(t)},fetch:(...args)=>fetcher(...args),AbortController,setTimeout,console};
+const ctx={window:{JapaneseVerbPractice:P,JapaneseVerbPracticeHistory:history,recordJapaneseMistake:r=>mistakes.push(r),isJapaneseMistakeBookPersistent:()=>true,confirm:()=>confirm,location:{reload(){}}},document:{createElement:t=>new Node(t)},fetch:(...args)=>fetcher(...args),AbortController,setTimeout,console};
 vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(root,'japanese/verbPractice.js'),'utf8'),ctx);
 const page=ctx.window.createJapaneseVerbPracticePage(view);
 const tick=()=>new Promise(r=>setImmediate(r));
@@ -88,6 +92,8 @@ function answer(){
   }
   assert(!page.hasActiveRound());assert.equal(byClass(host,'verb-result-score').textContent,'80%');
   assert.equal(all(host,x=>cls(x,'verb-mistake')).length,1);
+  assert.equal(mistakes.length,1);assert.equal(mistakes[0].questionType,'verbConjugation');
+  assert.equal(history.read().length,1);assert.equal(history.read()[0].accuracy,80);
   btn(host,'再練一回').click();assert(page.hasActiveRound());
   confirm=false;btn(host,'返回練習設定').click();assert(page.hasActiveRound());
   confirm=true;btn(host,'返回練習設定').click();assert(!page.hasActiveRound());
@@ -108,6 +114,7 @@ function answer(){
     btn(host,i===4?'查看結果':'下一題').click();
   }
   assert.equal(byClass(host,'verb-result-score').textContent,'100%');
+  assert.equal(history.read().length,2);assert.equal(history.read().filter(r=>r.accuracy===100).length,1);assert.equal(mistakes.length,1);
   assert.equal(all(host,x=>cls(x,'verb-mistake')).length,0);
   page.stop();assert.equal(host.children.length,0);
   await page.open();assert(btn(host,'開始練習'));assert.equal(loads,2);
@@ -123,8 +130,8 @@ function answer(){
   assert.equal((html.match(/data-japanese-grammar-entry="verb-practice"/g)||[]).length,1);
   assert(html.includes('id="japaneseVerbPracticeView"'));assert(html.includes('data-verb-practice-back'));
   assert(html.indexOf('japaneseVerbConjugation.js?v=jp05-1')<html.indexOf('japaneseVerbPractice.js?v=jp06-1'));
-  assert(html.indexOf('japaneseVerbPractice.js?v=jp06-1')<html.indexOf('verbPractice.js?v=jp07-1'));
-  assert(html.indexOf('verbPractice.js?v=jp07-1')<html.indexOf('script.js?v=4.30'));
+  assert(html.indexOf('japaneseVerbPractice.js?v=jp06-1')<html.indexOf('verbPractice.js?v=jp08-1'));
+  assert(html.indexOf('verbPractice.js?v=jp08-1')<html.indexOf('script.js?v=4.31'));
   const router=script.slice(script.indexOf('function normalizeJapaneseGrammarView('),script.indexOf('function returnToJapaneseVocabularyMenu('));
   const stub={currentJapaneseView:'grammar',japaneseGrammarView:'menu',japaneseVocabularyMenuView:{},japaneseGrammarMenuView:{},
     japaneseVocabularyStudyView:{},shoSenseiSentencePracticeView:{},shoSenseiSentenceExamView:{},
