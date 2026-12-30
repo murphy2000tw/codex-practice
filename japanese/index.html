@@ -10,6 +10,7 @@
   <meta name="japanese-layout-version" content="2.3">
   <link rel="stylesheet" href="../style.css?v=2.21">
   <link rel="stylesheet" href="shoSenseiSentencePractice.css?v=2">
+  <link rel="stylesheet" href="verbPractice.css?v=jp07-1">
 </head>
 <body data-japanese-layout-version="2.3">
   <main class="page-shell">
@@ -584,7 +585,19 @@
           <p class="entry-card-text">每回 10 題，交卷後查看成績和錯題。</p>
           <span class="entry-card-action">進入測驗</span>
         </button>
+        <button class="word-card entry-card japanese-main-entry-card reading-menu-card" type="button" data-japanese-grammar-entry="verb-practice">
+          <span class="card-number">07</span>
+          <h3 class="entry-card-title">動詞變化練習</h3>
+          <p class="entry-card-text">依程度、動詞類別與活用形式，進行四選一或日文輸入練習。</p>
+          <span class="entry-card-action">開始動詞變化練習</span>
+        </button>
       </div>
+    </section>
+
+    <section id="japaneseVerbPracticeView" class="sentence-composition-view verb-practice-view" aria-labelledby="verb-practice-title" hidden>
+      <button type="button" class="secondary-button sentence-composition-back-button" data-verb-practice-back>返回文法選單</button>
+      <h2 id="verb-practice-title" tabindex="-1">動詞變化練習</h2>
+      <div data-verb-practice-content></div>
     </section>
 
     <section id="shoSenseiSentencePracticeView" class="sentence-composition-view" aria-labelledby="sho-sensei-sentence-title" hidden>
@@ -751,7 +764,10 @@
   <script src="../japaneseReadingQuestions.js?v=1.0"></script>
   <script src="shoSenseiSentencePractice.js?v=1"></script>
   <script src="shoSenseiSentenceExam.js?v=1"></script>
-  <script src="../script.js?v=4.29"></script>
+  <script src="../japaneseVerbConjugation.js?v=jp05-1"></script>
+  <script src="../japaneseVerbPractice.js?v=jp06-1"></script>
+  <script src="verbPractice.js?v=jp07-1"></script>
+  <script src="../script.js?v=4.30"></script>
   <script src="kanaPractice.js?v=1.0"></script>
   <script src="hiraganaAudio.js?v=1.1"></script>
   <script src="hiraganaChartAudio.js?v=1.0"></script>
