@@ -210,6 +210,7 @@ const JAPANESE_MISTAKE_QUESTION_TYPES = Object.freeze({
   readingQuestion: { module: "reading", keyParts: ["module", "questionType", "relatedId", "itemId"] },
   listeningMeaning: { module: "listening", keyParts: ["module", "questionType", "itemId"] },
   sentenceComposition: { module: "grammar", keyParts: ["module", "questionType", "itemId"] },
+  verbConjugation: { module: "grammar", keyParts: ["module", "questionType", "itemId"] },
 });
 let japaneseMistakeBookMemoryRaw = null;
 let japaneseMistakeBookStorageFallback = false;
@@ -266,6 +267,11 @@ function normalizeJapaneseMistakeBookData(data) {
       correctAnswer: String(item.correctAnswer ?? ""),
       createdAt, updatedAt,
     };
+    if (questionType === "verbConjugation") {
+      ["verbWord", "verbKana", "verbForm", "verbFormLabel", "verbCorrectKana", "verbMeaning"].forEach((field) => {
+        if (item[field] !== undefined) normalized.itemsById[dedupeKey][field] = String(item[field] ?? "");
+      });
+    }
     if (questionType === "sentenceComposition") {
       ["questionId", "level", "before", "after", "starSlot", "completeSentence", "kana", "meaning", "explanation", "source", "selectedChunkId", "correctStarChunkId"].forEach((field) => {
         if (item[field] !== undefined) normalized.itemsById[dedupeKey][field] = String(item[field] ?? "");
@@ -284,13 +290,13 @@ function normalizeJapaneseMistakeBookData(data) {
 
 function readJapaneseMistakeBookRaw() {
   if (japaneseMistakeBookStorageFallback) return japaneseMistakeBookMemoryRaw;
-  try { return window.localStorage?.getItem(JAPANESE_MISTAKE_BOOK_KEY) ?? null; }
+  try { japaneseMistakeBookMemoryRaw = window.localStorage.getItem(JAPANESE_MISTAKE_BOOK_KEY); return japaneseMistakeBookMemoryRaw; }
   catch (error) { japaneseMistakeBookStorageFallback = true; return japaneseMistakeBookMemoryRaw; }
 }
 
 function writeJapaneseMistakeBookRaw(rawData) {
   if (japaneseMistakeBookStorageFallback) { japaneseMistakeBookMemoryRaw = rawData; return; }
-  try { window.localStorage?.setItem(JAPANESE_MISTAKE_BOOK_KEY, rawData); }
+  try { window.localStorage.setItem(JAPANESE_MISTAKE_BOOK_KEY, rawData); japaneseMistakeBookMemoryRaw = rawData; }
   catch (error) { japaneseMistakeBookStorageFallback = true; japaneseMistakeBookMemoryRaw = rawData; }
 }
 
@@ -330,7 +336,7 @@ function recordJapaneseMistake(payload, now = new Date()) {
     createdAt: existing?.createdAt || timestamp,
     updatedAt: timestamp,
   };
-  ["questionId", "level", "before", "after", "chunks", "starSlot", "correctOrder", "selectedChunkId", "correctStarChunkId", "completeSentence", "kana", "meaning", "explanation", "source"].forEach((field) => {
+  ["questionId", "level", "before", "after", "chunks", "starSlot", "correctOrder", "selectedChunkId", "correctStarChunkId", "completeSentence", "kana", "meaning", "explanation", "source", "verbWord", "verbKana", "verbForm", "verbFormLabel", "verbCorrectKana", "verbMeaning"].forEach((field) => {
     if (payload?.[field] !== undefined) book.itemsById[dedupeKey][field] = payload[field];
   });
   return writeJapaneseMistakeBook(book);
@@ -384,6 +390,7 @@ Object.assign(window, {
   writeJapaneseMistakeBook,
   createJapaneseMistakeDedupeKey,
   recordJapaneseMistake,
+  isJapaneseMistakeBookPersistent: () => !japaneseMistakeBookStorageFallback,
   hasJapaneseMistake,
   getAllJapaneseMistakeRecords,
   removeJapaneseMistake,
@@ -700,7 +707,7 @@ function updateModeButtonsForJapaneseTab() {
 function normalizeJapaneseView(view) {
   if (view === "vocab") return "vocabulary";
   if (japaneseKanaViews.has(view)) return view;
-  if (["home", "hiragana", "katakana", "hiraganaListening", "katakanaListening", "vocabulary", "grammar", "reading", "listening", "listeningMenu", "listeningPractice", "listeningQuiz", "reviewMenu", "vocabularyBook", "mistakeBook", "jlptMock"].includes(view)) return view;
+  if (["home", "hiragana", "katakana", "hiraganaListening", "katakanaListening", "vocabulary", "grammar", "reading", "listening", "listeningMenu", "listeningPractice", "listeningQuiz", "reviewMenu", "vocabularyBook", "mistakeBook", "verbPracticeResults", "jlptMock"].includes(view)) return view;
   return "home";
 }
 
@@ -719,7 +726,7 @@ function getJapaneseViewElement(view) {
   if (view === "vocabulary" || view === "grammar") return japaneseMainContent;
   if (view === "reading") return japaneseReadingPanel;
   if (["listening", "listeningMenu", "listeningPractice", "listeningQuiz"].includes(view)) return japaneseListeningPanel;
-  if (["reviewMenu", "vocabularyBook", "mistakeBook"].includes(view)) return japaneseReviewPanel;
+  if (["reviewMenu", "vocabularyBook", "mistakeBook", "verbPracticeResults"].includes(view)) return japaneseReviewPanel;
   if (view === "jlptMock") return japaneseJlptPanel;
   return japaneseHomeContent;
 }
@@ -727,7 +734,7 @@ function getJapaneseViewElement(view) {
 function renderJapaneseView(view) {
   const normalizedView = normalizeJapaneseView(view);
   const nextView = getJapaneseViewElement(normalizedView) ? normalizedView : "home";
-  const panelView = ["listeningMenu", "listeningPractice", "listeningQuiz"].includes(nextView) ? "listening" : (["reviewMenu", "vocabularyBook", "mistakeBook"].includes(nextView) ? "review" : nextView);
+  const panelView = ["listeningMenu", "listeningPractice", "listeningQuiz"].includes(nextView) ? "listening" : (["reviewMenu", "vocabularyBook", "mistakeBook", "verbPracticeResults"].includes(nextView) ? "review" : nextView);
   if (currentJapaneseView === "listeningPractice" && panelView !== "listening") resetJapaneseListeningPractice();
   if (currentJapaneseView === "listeningQuiz" && panelView !== "listening") cancelJapaneseListeningSpeech("quiz");
   if (japaneseHiraganaPanel) japaneseHiraganaPanel.hidden = panelView !== "hiragana";
@@ -802,7 +809,7 @@ async function switchJapaneseTab(tab) {
     initializeReadingPanel();
   } else if (normalizedTab === "listening" && typeof initializeListeningPanel === "function") {
     initializeListeningPanel();
-  } else if (["reviewMenu", "vocabularyBook", "mistakeBook"].includes(normalizedTab)) {
+  } else if (["reviewMenu", "vocabularyBook", "mistakeBook", "verbPracticeResults"].includes(normalizedTab)) {
     await renderJapaneseReviewView(normalizedTab);
   } else if (normalizedTab === "jlptMock") {
     renderJapaneseJlptPanel();
@@ -2499,7 +2506,7 @@ window.showJapaneseContentView = switchJapaneseTab;
 
 
 const JAPANESE_REVIEW_QUESTION_TYPE_LABELS = Object.freeze({
-  vocabularyMeaning: "單字測驗", grammarMeaning: "文法意思", grammarCloze: "文法填空", readingQuestion: "閱讀測驗", listeningMeaning: "聽力測驗", sentenceComposition: "句子重組",
+  vocabularyMeaning: "單字測驗", grammarMeaning: "文法意思", grammarCloze: "文法填空", readingQuestion: "閱讀測驗", listeningMeaning: "聽力測驗", sentenceComposition: "句子重組", verbConjugation: "動詞變化",
 });
 const JAPANESE_REVIEW_MODULE_LABELS = Object.freeze({ vocabulary: "單字", grammar: "文法", reading: "閱讀", listening: "聽力" });
 const JAPANESE_REVIEW_MODULE_ORDER = Object.freeze(["vocabulary", "grammar", "reading", "listening"]);
@@ -2539,6 +2546,7 @@ async function renderJapaneseReviewView(view) {
   if (view === "reviewMenu") return renderJapaneseReviewMenu();
   if (view === "vocabularyBook") return renderJapaneseVocabularyBookPage();
   if (view === "mistakeBook") return renderJapaneseMistakeBookPage();
+  if (view === "verbPracticeResults") return renderJapaneseVerbPracticeResults();
 }
 
 function renderJapaneseReviewMenu() {
@@ -2556,7 +2564,7 @@ function renderJapaneseReviewMenu() {
   header.append(title, count);
   const grid = document.createElement("div");
   grid.className = "entry-grid japanese-review-entry-grid";
-  [["01","生字本",`目前收藏總數：${counts.vocabulary}`,"查看生字本","vocabularyBook"],["02","錯題本",`目前錯題總數：${counts.mistakes}`,"查看錯題本","mistakeBook"]].forEach(([num,name,text,action,target]) => {
+  [["01","生字本",`目前收藏總數：${counts.vocabulary}`,"查看生字本","vocabularyBook"],["02","錯題本",`目前錯題總數：${counts.mistakes}`,"查看錯題本","mistakeBook"],["03","動詞變化學習紀錄",`已完成 ${window.JapaneseVerbPracticeHistory?.read().length ?? 0} 回`,"查看學習紀錄","verbPracticeResults"]].forEach(([num,name,text,action,target]) => {
     const card = createReviewButton("", "word-card entry-card japanese-main-entry-card review-menu-card", () => switchJapaneseTab(target));
     const n = Object.assign(document.createElement("span"), { className: "card-number", textContent: num });
     const h = Object.assign(document.createElement("h3"), { className: "entry-card-title", textContent: name });
@@ -2566,6 +2574,30 @@ function renderJapaneseReviewMenu() {
   });
   section.append(header, grid, createReviewButton("返回日文首頁", "secondary-button review-back-button", () => switchJapaneseTab("home")));
   japaneseReviewMenuView.replaceChildren(section);
+}
+
+function renderJapaneseVerbPracticeResults() {
+  const history = window.JapaneseVerbPracticeHistory;
+  const records = history?.read() || [];
+  const section = document.createElement("section"); section.className = "japanese-review-book";
+  const title = Object.assign(document.createElement("h2"), { textContent: "動詞變化學習紀錄" });
+  const count = Object.assign(document.createElement("p"), { className: "category-count", textContent: `完成 ${records.length} 回` });
+  const back = createReviewButton("返回複習中心", "secondary-button", () => switchJapaneseTab("reviewMenu"));
+  const notice = Object.assign(document.createElement("p"), { className: "review-storage-notice", textContent: !history?.isPersistent() ? "此瀏覽器目前無法永久保存，紀錄只保留到關閉頁面。" : "成績保存在此裝置的瀏覽器；不會跨裝置同步。" });
+  const list = document.createElement("div"); list.className = "mistake-book-list";
+  if (!records.length) list.appendChild(Object.assign(document.createElement("p"), { className: "empty-state", textContent: "尚無完成紀錄。完成一回動詞變化練習後，成績會顯示在這裡。" }));
+  records.forEach(r => {
+    const card = document.createElement("article"); card.className = "review-card";
+    appendReviewField(card,"完成時間",dateText(r.completedAt));
+    appendReviewField(card,"練習模式",r.mode === "choice" ? "四選一" : "自行輸入");
+    appendReviewField(card,"程度",r.filters.levels.join("、"));
+    appendReviewField(card,"動詞類別",r.filters.groups.map(g => window.JapaneseVerbPractice?.GROUPS.find(x=>x.id===g)?.label || g).join("、"));
+    appendReviewField(card,"變化形式",r.filters.forms.map(f => window.JapaneseVerbPractice?.FORMS.find(x=>x.id===f)?.label || f).join("、"));
+    appendReviewField(card,"成績",`共 ${r.total} 題，答對 ${r.correct} 題，答錯 ${r.incorrect} 題`);
+    appendReviewField(card,"正確率",r.accuracy+"%");
+    list.appendChild(card);
+  });
+  section.append(title,count,back,notice,list); japaneseReviewContent.replaceChildren(section);
 }
 
 function sourceLabel(source) { return source === "reading-lookup" ? "閱讀查字" : "單字練習"; }
@@ -2601,6 +2633,7 @@ function appendMistakeResolvedFields(card, record) {
   if (record.questionType === "readingQuestion") { const r=findReadingQuestion(record); if(r){found=true; appendReviewField(card,"readingSet.title",r.set.title); appendReviewField(card,"readingSet.level",r.set.level); appendReviewField(card,"readingSet.type",r.set.type); appendReviewField(card,"question.question",r.q.question); appendReviewField(card,"question.explanation",r.q.explanation);} }
   if (record.questionType === "listeningMeaning") { const e=findListeningById(record.itemId); if(e){found=true; ["japanese","kana","zh","level","category","question"].forEach(k=>appendReviewField(card,k,e[k]));} }
   if (record.questionType === "sentenceComposition") { found=true; appendSentenceCompositionMistakeFields(card, record); }
+  if (record.questionType === "verbConjugation") { found=true; appendReviewField(card,"動詞",record.verbWord); appendReviewField(card,"假名",record.verbKana); appendReviewField(card,"中文意思",record.verbMeaning); appendReviewField(card,"變化形式",record.verbFormLabel || record.verbForm); appendReviewField(card,"正解假名",record.verbCorrectKana); }
   if (!found) { appendReviewField(card,"狀態","此題已從題庫移除或目前無法載入"); ["module","questionType","itemId","relatedId"].forEach(k=>appendReviewField(card,k,record[k])); }
 }
 
